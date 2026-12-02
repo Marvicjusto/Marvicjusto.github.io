@@ -51,6 +51,239 @@ const CASE_STUDIES = {
   }
 };
 
+const CREATIVE_BRANDS = [
+  {
+    key: "sig",
+    shortName: "SIG Terra Nova",
+    tabLabel: "01 SIG Terra Nova",
+    kicker: "01 · Manual de Identidad & Arquitectura",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1a1a1a;border:1px solid rgba(127,255,0,0.45);font-weight:800;font-size:10px;color:#7FFF00">TN</span><span>SIG TERRA NOVA</span><span class="hw-brand-sub">IDENTIDAD VISUAL · 33 LÁMINAS</span>`,
+    chromeFile: "SIG_Terra_Nova_Manual.pdf",
+    title: "SIG Terra Nova Developments",
+    desc: "Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué, flota y vallas.",
+    image: "assets/brand-sig-01.jpg",
+    slides: [
+      "assets/brand-sig-01.jpg",
+      "assets/brand-sig-02.jpg",
+      "assets/brand-sig-03.jpg",
+      "assets/brand-sig-04.jpg",
+      "assets/brand-sig-05.jpg",
+      "assets/brand-sig-06.jpg"
+    ],
+    challenge:
+      "Unificar bajo una misma firma arquitectónica la identidad visual de un desarrollo residencial: desde señalética de obra, bordados de uniforme y rotación vehicular hasta piezas digitales.",
+    role:
+      "Conceptualización del logotipo, sistema tipográfico, recurso gráfico con curvas de nivel, aplicaciones físicas (vallas, lona, cascos, polo, vehículos) y guías para redes sociales.",
+    stack: ["Illustrator", "Photoshop", "Branding Inmobiliario", "Manual de 33 Págs"],
+    impact:
+      "Sistema sólido y replicable listo para imprenta, bordado industrial y pauta digital inmobiliaria sin pérdida de consistencia.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "viral",
+    shortName: "Viral Studio",
+    tabLabel: "02 Viral Studio",
+    kicker: "02 · Identidad Corporativa de Agencia",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#111216;border:1px solid rgba(230,57,70,0.6);font-weight:800;font-size:11px;color:#E63946">V</span><span>VIRAL STUDIO</span><span class="hw-brand-sub">AGENCIA DE MARKETING</span>`,
+    chromeFile: "Viral_Studio_Identidad.pdf",
+    title: "Viral · Agencia de Marketing Digital",
+    desc: "Manual vertical completo para agencia creativa: variaciones de isotipo con destello degradado, retícula de área de protección, usos incorrectos, merchandising, banners y kit social.",
+    image: "assets/brand-viral-01.jpg",
+    slides: [
+      "assets/brand-viral-01.jpg",
+      "assets/brand-viral-02.jpg",
+      "assets/brand-viral-03.jpg",
+      "assets/brand-viral-04.jpg",
+      "assets/brand-viral-05.jpg",
+      "assets/brand-viral-06.jpg"
+    ],
+    challenge:
+      "Construir una identidad versátil y memorable para agencia digital que funcionara tanto en fondos claros como oscuros, textiles, señalética de estudio y portadas multicanal.",
+    role:
+      "Diseño integral del sistema visual, grillas constructivas, paleta de gradientes, papelería corporativa, firmas de correo, merchandising y plantillas para redes.",
+    stack: ["Illustrator", "Photoshop", "Sistema de Marca", "Redes & Merch"],
+    impact:
+      "Identidad matriz utilizada activamente por la agencia para representar a más de 120 clientes en campañas digitales.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "miky",
+    shortName: "MIKY",
+    tabLabel: "03 MIKY",
+    kicker: "03 · Marca Personal & Merchandising",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E63946;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">BRANDING URBANO</span>`,
+    chromeFile: "MIKY_Identidad_Merch.pdf",
+    title: "MIKY — Identidad Urbana & Merchandising",
+    desc: "Wordmark de alto impacto visual sobre grilla roja, ilustración de personaje, vasos coleccionables, t-shirt serigrafiada y gorra bordada para creador urbano.",
+    image: "assets/brand-miky-01.jpg",
+    slides: [
+      "assets/brand-miky-01.jpg",
+      "assets/brand-miky-02.jpg"
+    ],
+    challenge:
+      "Dotar a un creador de contenido de una marca con fuerza street-wear que destacara en miniaturas, ropa, accesorios y contenido vertical con sello propio.",
+    role:
+      "Diseño tipográfico custom de logotipo, versión positivo/negativo con textura, dirección visual de personaje y montaje realista de línea de productos.",
+    stack: ["Illustrator", "Photoshop", "Tipografía Custom", "Merchandising"],
+    impact:
+      "Identidad de alto contraste lista para producción textil y posicionamiento visual en YouTube, Reels y TikTok.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "meggie",
+    shortName: "Meggie Rodríguez",
+    tabLabel: "04 Meggie",
+    kicker: "04 · Identidad Fitness & Personal Training",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E11D48;font-weight:800;font-size:10px;color:#fff">MR</span><span>MEGGIE RODRÍGUEZ</span><span class="hw-brand-sub">PERSONAL TRAINER</span>`,
+    chromeFile: "Meggie_Rodriguez_Branding.pdf",
+    title: "Meggie Rodríguez · Personal Trainer",
+    desc: "Monograma dinámico MR en cinta continua, versiones cromáticas y sistema tipográfico enérgico para marca personal de entrenamiento y vida fitness.",
+    image: "assets/brand-meggie-01.jpg",
+    slides: [
+      "assets/brand-meggie-01.jpg",
+      "assets/brand-meggie-02.jpg",
+      "assets/brand-meggie-03.jpg"
+    ],
+    challenge:
+      "Representar movimiento, disciplina y fuerza femenina mediante un isotipo memorable adaptable a ropa deportiva, flyers y reels de entrenamiento.",
+    role:
+      "Diseño de monograma caligráfico-vectorial MR, variaciones positivo/negativo, selección tipográfica, paleta carmesí/carbón y aplicaciones físicas.",
+    stack: ["Illustrator", "Photoshop", "Branding Personal", "Aplicaciones"],
+    impact:
+      "Marca cohesionada utilizada también en campañas de animación IA, portadas de Reels y material promocional deportivo.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "mingo",
+    shortName: "Mingo Hot-Dog",
+    tabLabel: "05 Mingo Hot-Dog",
+    kicker: "05 · Identidad Gastronómica & Mascota",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#591C2B;border:1px solid #C89B54;font-weight:800;font-size:10px;color:#F7F3E3">MH</span><span>MINGO HOT-DOG</span><span class="hw-brand-sub">DESDE 1998</span>`,
+    chromeFile: "Mingo_HotDog_Identidad.pdf",
+    title: "Mingo Hot-Dog · Tradición desde 1998",
+    desc: "Diseño de mascota ilustrada y emblema clásico con rótulo histórico, variaciones cromáticas en vino tinto, crema y dorado para empaques, menú y rótulos de comida rápida.",
+    image: "assets/brand-mingo-01.jpg",
+    slides: [
+      "assets/brand-mingo-01.jpg",
+      "assets/brand-mingo-02.jpg",
+      "assets/brand-mingo-03.jpg"
+    ],
+    challenge:
+      "Renovar una marca gastronómica con trayectoria desde 1998 manteniendo el carisma popular y logrando un emblema limpio para rótulos luminosos y redes.",
+    role:
+      "Ilustración vectorial de mascota, emblema tipográfico curvo, versiones a una tinta para empaques y guía visual de aplicación.",
+    stack: ["Illustrator", "Mascot Design", "Packaging", "Gastronomía"],
+    impact:
+      "Identidad con personalidad inmediata para puntos de venta físicos, envolturas y piezas promocionales.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "retro",
+    shortName: "Retro Profit",
+    tabLabel: "06 Retro Profit",
+    kicker: "06 · Marca Digital & Iconografía 3D",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:linear-gradient(135deg,#FF3D68,#F59E0B);font-weight:900;font-size:10px;color:#fff">RP</span><span>RETRO PROFIT</span><span class="hw-brand-sub">SISTEMA DIGITAL 3D</span>`,
+    chromeFile: "Retro_Profit_RP_Manual.pdf",
+    title: "Retro Profit (RP) · Academia & Trading",
+    desc: "Monograma geométrico RP, tipografía Outfit SemiBold, set de recursos e íconos 3D propios y aplicaciones en hoodies y promocionales para comunidad digital.",
+    image: "assets/brand-retro-01.jpg",
+    slides: [
+      "assets/brand-retro-01.jpg"
+    ],
+    challenge:
+      "Alejar una marca de comunidad financiera digital de la estética oscura genérica, creando un sistema vibrante con activos 3D propios para anuncios.",
+    role:
+      "Diseño del monograma RP, dirección cromática neón-retro, librería modular de elementos 3D y mockups de indumentaria y merchandising.",
+    stack: ["Illustrator", "Photoshop", "Activos 3D", "Identidad Digital"],
+    impact:
+      "Sistema visual listo para escalar creatividades en Meta Ads, miniaturas educativas y línea oficial de ropa.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "crimaya",
+    shortName: "Crimaya",
+    tabLabel: "07 Crimaya",
+    kicker: "07 · Identidad Logística & Corporativa",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1A2232;border:1px solid #5B8BD0;font-weight:800;font-size:10px;color:#5B8BD0">CR</span><span>CRIMAYA DOMINICANA</span><span class="hw-brand-sub">DISTRIBUCIÓN · LOGÍSTICA</span>`,
+    chromeFile: "Crimaya_Dominicana_Manual.pdf",
+    title: "Crimaya Dominicana · Distribución",
+    desc: "Isotipo funcional de caja en movimiento con flecha ascendente, sistema de contraste azul acero/marino y aplicaciones corporativas para distribuidora comercial.",
+    image: "assets/brand-crimaya-01.jpg",
+    slides: [
+      "assets/brand-crimaya-01.jpg",
+      "assets/brand-crimaya-02.jpg",
+      "assets/brand-crimaya-03.jpg"
+    ],
+    challenge:
+      "Proyectar confianza, dinamismo logístico y solidez B2B para una empresa dominicana de distribución de productos.",
+    role:
+      "Diseño de isotipo sintético en caja + flecha, variantes monocromáticas para sellos/empaques, tipografía geométrica y aplicaciones operativas.",
+    stack: ["Illustrator", "Identidad B2B", "Packaging", "Señalética"],
+    impact:
+      "Manual limpio aplicable a cajas de despacho, uniformes de reparto, facturas y presencia digital corporativa.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  }
+];
+
+const CREATIVO_ARC_STEPS = [
+  {
+    id: "visual",
+    color: "#31A8FF",
+    titleHtml: `Dirección visual en <span style="color:#31A8FF">Photoshop</span>`,
+    desc: "Mi base de 5 años en Artes Visuales y +120 clientes garantiza fotomontajes, retoque comercial y anuncios con cero estética genérica.",
+    toolsHtml: `<span class="brand-kw" style="color:#31A8FF">Photoshop</span> · Retoque · Dirección de Arte · Meta Ads`
+  },
+  {
+    id: "illustrator",
+    color: "#FF9A00",
+    titleHtml: `Branding y vectores en <span style="color:#FF9A00">Illustrator</span>`,
+    desc: "Construyo logotipos originales, monogramas, áreas de protección, papelería, bordados y manuales de identidad listos para imprenta o web.",
+    toolsHtml: `<span class="brand-kw" style="color:#FF9A00">Illustrator</span> · Logotipos · Manuales de Marca · Vectores`
+  },
+  {
+    id: "video",
+    color: "#9999FF",
+    titleHtml: `Edición y ritmo en <span style="color:#9999FF">Premiere Pro</span>`,
+    desc: "Convierto escenas generadas o rodadas en Reels y TikToks de alta retención: cortes rítmicos, subtítulos dinámicos, diseño sonoro y color.",
+    toolsHtml: `<span class="brand-kw" style="color:#9999FF">Premiere Pro</span> · Ritmo Comercial · Subtítulos · Reels`
+  },
+  {
+    id: "gemini",
+    color: "#4E8CFF",
+    titleHtml: `Cine comercial IA con <span style="color:#4E8CFF">Google Flow &amp; Higgsfield</span>`,
+    desc: "Dirijo planos macro, movimiento de cámara, consistencia de producto y secuencias publicitarias fotorrealistas que sustituyen rodajes costosos.",
+    toolsHtml: `<span class="brand-kw" style="color:#4E8CFF">Google Flow</span> · <span class="brand-kw" style="color:#8E75FF">Higgsfield</span> · Dirección IA`
+  },
+  {
+    id: "ia",
+    color: "#D97757",
+    titleHtml: `Guiones y flujo ágil con <span style="color:#D97757">Claude IA</span>`,
+    desc: "Uso IA con criterio humano para estructurar hooks de venta, variaciones de copy para pauta y prototipos interactivos de campaña.",
+    toolsHtml: `<span class="brand-kw" style="color:#D97757">Claude</span> · Hooks Publicitarios · Copy &amp; Concepto`
+  },
+  {
+    id: "figma",
+    color: "#F24E1E",
+    titleHtml: `Sistemas visuales en <span style="color:#F24E1E">Figma</span>`,
+    desc: "Organizo grillas de Instagram, carruseles editoriales, mockups digitales y vistas de campaña con componentes reutilizables para equipos.",
+    toolsHtml: `<span class="brand-kw" style="color:#F24E1E">Figma</span> · Carruseles · Design Systems · UI`
+  },
+  {
+    id: "firebase",
+    color: "#FFA000",
+    titleHtml: `Ecosistemas con <span style="color:#FFA000">Firebase</span>`,
+    desc: "Cuando una campaña creativa necesita captura de leads, catálogo vivo o tablero editorial, lo integro directo con la nube.",
+    toolsHtml: `<span class="brand-kw" style="color:#FFA000">Firebase</span> · Campañas Conectadas · Automatización`
+  },
+  {
+    id: "vercel",
+    color: "#FFFFFF",
+    titleHtml: `Despliegue web en <span style="color:#FFFFFF;text-decoration:underline;text-decoration-color:#E63946;text-underline-offset:5px">Vercel</span>`,
+    desc: "Publico landing pages y portafolios ligeros para que tu identidad y tus anuncios vendan desde un enlace rápido y medible.",
+    toolsHtml: `<span class="brand-kw" style="color:#FFFFFF">Vercel</span> · Landings de Campaña · Móvil &amp; PC`
+  }
+];
+
 const ARC_STEPS = [
   {
     id: "figma",
@@ -156,6 +389,40 @@ function initCurveGallery() {
   const statusIdx = document.getElementById("curveIdx");
   const statusTitle = document.getElementById("curveActiveTitle");
   const statusTag = document.getElementById("curveActiveTag");
+  const hasReels = panels.some((p) => p.classList.contains("reel-panel"));
+  const reelMuteBtn = document.getElementById("reelMuteBtn");
+  let reelsMuted = true;
+  let lastCenterPanelIdx = -1;
+
+  function syncActiveReelMedia(activeIdx, forcePlay = true) {
+    if (!hasReels) return;
+    panels.forEach((p, i) => {
+      const vid = p.querySelector(".reel-video");
+      if (!vid) return;
+      if (targetZoom === 1 && i === activeIdx) {
+        if (!vid.getAttribute("src") && vid.dataset.reelSrc) {
+          vid.src = vid.dataset.reelSrc;
+          vid.addEventListener("loadeddata", () => p.classList.add("is-video-ready"), { once: true });
+        }
+        vid.muted = reelsMuted;
+        if (forcePlay) {
+          const pr = vid.play();
+          p.classList.add("is-playing");
+          if (pr && typeof pr.catch === "function") {
+            pr.catch(() => {
+              vid.muted = true;
+              reelsMuted = true;
+              if (reelMuteBtn) reelMuteBtn.textContent = "Audio: Off";
+              vid.play().catch(() => {});
+            });
+          }
+        }
+      } else {
+        if (!vid.paused) vid.pause();
+        p.classList.remove("is-playing");
+      }
+    });
+  }
 
   // One-shot Sequential Fan-Out Entrance (Center card pops first, then pulls ±1, ±2, ±3 outward!)
   const instantReveal = window.innerHeight > 1400 || !("IntersectionObserver" in window);
@@ -442,6 +709,7 @@ function initCurveGallery() {
       if (st.bc !== nextBc) { st.bc = nextBc; panel.style.borderColor = nextBc; }
     });
 
+    lastCenterPanelIdx = closestIdx;
     const logicalIdx = closestIdx % origCount;
     if (logicalIdx !== lastCenterIdx) {
       lastCenterIdx = logicalIdx;
@@ -450,13 +718,14 @@ function initCurveGallery() {
       if (statusIdx) statusIdx.textContent = `0${logicalIdx + 1} / 0${origCount}`;
       if (statusTitle) statusTitle.textContent = (activePanel.dataset.label || "").replace(/^\d+\s*·\s*/, "");
       if (statusTag) statusTag.textContent = activePanel.dataset.tag || "";
+      if (hasReels && targetZoom === 1) syncActiveReelMedia(closestIdx, true);
     }
   }
 
   function step(dir) {
     const base = targetOffset !== null ? Math.round(targetOffset) : Math.round(offset);
     targetOffset = base + dir;
-    pauseDriftUntil = performance.now() + 8000;
+    pauseDriftUntil = performance.now() + (targetZoom === 1 ? 9999999 : 8000);
   }
 
   function setCameraZoom(active) {
@@ -473,7 +742,13 @@ function initCurveGallery() {
       pauseDriftUntil = performance.now() + 9999999;
       if (galSection) galSection.scrollIntoView({ behavior: "smooth", block: "center" });
       setTimeout(() => { if (targetZoom === 1) zoomSettledScrollY = window.scrollY; }, 680);
+      if (hasReels) {
+        const snapIdx = ((Math.round(offset) % n) + n) % n;
+        lastCenterPanelIdx = snapIdx;
+        syncActiveReelMedia(snapIdx, true);
+      }
     } else {
+      if (hasReels) syncActiveReelMedia(-1, false);
       pauseDriftUntil = performance.now() + 3600;
     }
   }
@@ -516,10 +791,33 @@ function initCurveGallery() {
   if (nextBtn) nextBtn.addEventListener("click", () => step(1));
   if (curveZoomBtn) curveZoomBtn.addEventListener("click", () => setCameraZoom(targetZoom === 0));
   if (freeResizeBtn) freeResizeBtn.addEventListener("click", () => { playSwitchClick(1640); setFreeResize(!freeResize); });
+  if (reelMuteBtn) {
+    reelMuteBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      reelsMuted = !reelsMuted;
+      reelMuteBtn.textContent = reelsMuted ? "Audio: Off" : "Audio: On";
+      reelMuteBtn.setAttribute("aria-pressed", String(!reelsMuted));
+      if (hasReels && targetZoom === 1 && lastCenterPanelIdx >= 0) {
+        const vid = panels[lastCenterPanelIdx]?.querySelector(".reel-video");
+        if (vid) {
+          vid.muted = reelsMuted;
+          if (vid.paused) vid.play().catch(() => {});
+        }
+      }
+    });
+  }
   if (cameraExitBtn) cameraExitBtn.addEventListener("click", () => setCameraZoom(false));
   if (cameraBackdrop) cameraBackdrop.addEventListener("click", () => {
     if (performance.now() < suppressBackdropUntil) return;
     setCameraZoom(false);
+  });
+  document.addEventListener("keydown", (e) => {
+    if (targetZoom !== 1) return;
+    const modal = document.getElementById("caseModal");
+    if (modal && modal.classList.contains("open")) return;
+    if (e.key === "Escape") setCameraZoom(false);
+    else if (e.key === "ArrowLeft") step(-1);
+    else if (e.key === "ArrowRight") step(1);
   });
 
   // Modo Libre Quick Preset Chips (Móvil / Barra / Desktop / Reset)
@@ -3515,6 +3813,25 @@ function initCurveGallery() {
 
       // 2) Active enlarged centered card controls/inputs/dial/sliders/chart -> live interaction ONLY when enlarged!
       if (targetZoom === 1 || freeResize) {
+        if (panel.classList.contains("reel-panel")) {
+          e.preventDefault();
+          e.stopPropagation();
+          const vid = panel.querySelector(".reel-video");
+          if (vid) {
+            if (!vid.getAttribute("src") && vid.dataset.reelSrc) {
+              vid.src = vid.dataset.reelSrc;
+              vid.addEventListener("loadeddata", () => panel.classList.add("is-video-ready"), { once: true });
+            }
+            if (vid.paused) {
+              vid.muted = reelsMuted;
+              vid.play().then(() => panel.classList.add("is-playing")).catch(() => {});
+            } else {
+              vid.pause();
+              panel.classList.remove("is-playing");
+            }
+          }
+          return;
+        }
         if (e.target.closest("[data-w-input], [data-w-dial-drag], [data-w-pay-slide], [data-w-fx-scrub], [data-w-m-scrub], [data-w-m-deck]")) {
           e.stopPropagation();
           pauseDriftUntil = performance.now() + 12000;
@@ -3535,7 +3852,7 @@ function initCurveGallery() {
       }
 
       // 3) Clicking centered card body at rest -> smoothly dolly 3D camera IN!
-      if (panel.classList.contains("ui-widget-panel")) {
+      if (panel.classList.contains("ui-widget-panel") || panel.classList.contains("reel-panel")) {
         e.preventDefault();
         e.stopPropagation();
         if (targetZoom === 0) setCameraZoom(true);
@@ -3684,10 +4001,12 @@ function initRadialArc() {
     ).join("");
   }
 
+  const arcStepsData = document.body.dataset.page === "creativo" ? CREATIVO_ARC_STEPS : ARC_STEPS;
+
   function updateText(logicalIndex) {
     if (logicalIndex === activeIndex) return;
     activeIndex = logicalIndex;
-    const data = ARC_STEPS[logicalIndex];
+    const data = arcStepsData[logicalIndex];
     if (!data) return;
     nodes.forEach((n) => n.classList.toggle("active", Number(n.dataset.stepIdx) === logicalIndex));
     if (mArcDots) {
@@ -3977,7 +4296,7 @@ function initRadialArc() {
 /* 3. Case Study Modal */
 let lastModalTriggerEl = null;
 function openCaseModal(caseKey) {
-  const data = CASE_STUDIES[caseKey];
+  const data = CASE_STUDIES[caseKey] || CREATIVE_BRANDS.find((b) => b.key === caseKey);
   const modal = document.getElementById("caseModal");
   if (!data || !modal) return;
 
@@ -4652,6 +4971,88 @@ function initHardwareShowcase() {
   updateLidAngle();
 }
 
+/* 6B. Vertical-Scroll Branding Manuals Showcase (creativo-ia.html) */
+function initBrandingShowcase() {
+  const stage = document.getElementById("brandScrollStage");
+  const viewport = document.getElementById("brandScrollViewport");
+  const feed = document.getElementById("brandScrollFeed");
+  if (!stage || !viewport || !feed || !CREATIVE_BRANDS.length) return;
+
+  const tabsWrap = document.getElementById("brandProjTabs");
+  const chromeFileEl = document.getElementById("brandChromeFile");
+  const progressEl = document.getElementById("brandScrollProgress");
+  const fadeHintEl = document.getElementById("brandScrollFade");
+  const brandLogoEl = document.getElementById("hwBrandLogo");
+  const counterEl = document.getElementById("hwCounter");
+  const titleEl = document.getElementById("hwTitle");
+  const descEl = document.getElementById("hwDesc");
+  const prevBtn = document.getElementById("hwPrevBtn");
+  const nextBtn = document.getElementById("hwNextBtn");
+  const modalBtn = document.getElementById("hwModalBtn");
+  const topBtn = document.getElementById("hwScrollTopBtn");
+
+  let activeIdx = 0;
+
+  if (tabsWrap && !tabsWrap.children.length) {
+    tabsWrap.innerHTML = CREATIVE_BRANDS.map(
+      (b, idx) => `<button type="button" class="proj-tab${idx === 0 ? " active" : ""}" data-brand-key="${b.key}">${b.tabLabel}</button>`
+    ).join("");
+  }
+
+  function updateScrollMeter() {
+    const maxScroll = Math.max(1, viewport.scrollHeight - viewport.clientHeight);
+    const ratio = Math.min(1, Math.max(0, viewport.scrollTop / maxScroll));
+    if (progressEl) progressEl.style.width = `${(ratio * 100).toFixed(1)}%`;
+    if (fadeHintEl) fadeHintEl.classList.toggle("is-end", viewport.scrollHeight <= viewport.clientHeight + 24 || ratio > 0.88);
+  }
+
+  function renderBrand(idx, resetScroll = true) {
+    const total = CREATIVE_BRANDS.length;
+    activeIdx = ((idx % total) + total) % total;
+    const brand = CREATIVE_BRANDS[activeIdx];
+
+    if (tabsWrap) {
+      tabsWrap.querySelectorAll("[data-brand-key]").forEach((btn) => {
+        btn.classList.toggle("active", btn.dataset.brandKey === brand.key);
+      });
+    }
+    if (chromeFileEl) chromeFileEl.textContent = brand.chromeFile;
+    if (brandLogoEl) brandLogoEl.innerHTML = brand.logoHtml;
+    if (counterEl) counterEl.textContent = `0${activeIdx + 1} / 0${total}`;
+    if (titleEl) titleEl.textContent = brand.title;
+    if (descEl) descEl.textContent = brand.desc;
+
+    feed.innerHTML = brand.slides
+      .map(
+        (src, sIdx) =>
+          `<img class="brand-sheet-img" src="${src}" alt="${brand.title} — lámina ${sIdx + 1}" width="960" loading="${sIdx === 0 ? "eager" : "lazy"}" decoding="async" />`
+      )
+      .join("");
+
+    if (resetScroll) viewport.scrollTop = 0;
+    requestAnimationFrame(updateScrollMeter);
+    const firstImg = feed.querySelector("img");
+    if (firstImg) firstImg.addEventListener("load", updateScrollMeter, { once: true });
+  }
+
+  if (tabsWrap) {
+    tabsWrap.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-brand-key]");
+      if (!btn) return;
+      const idx = CREATIVE_BRANDS.findIndex((b) => b.key === btn.dataset.brandKey);
+      if (idx >= 0) renderBrand(idx, true);
+    });
+  }
+  if (prevBtn) prevBtn.addEventListener("click", () => renderBrand(activeIdx - 1, true));
+  if (nextBtn) nextBtn.addEventListener("click", () => renderBrand(activeIdx + 1, true));
+  if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeIdx].key));
+  if (topBtn) topBtn.addEventListener("click", () => viewport.scrollTo({ top: 0, behavior: "smooth" }));
+
+  viewport.addEventListener("scroll", updateScrollMeter, { passive: true });
+  window.addEventListener("resize", updateScrollMeter);
+  renderBrand(0, true);
+}
+
 /* 7. True-Physics Elastic 8-Handle Figma Bounding Box (Straight Edge Stretch + Opposite-Corner Anchor!) */
 function initFigmaDeform() {
   const box = document.getElementById("figmaPhotoBox");
@@ -5181,6 +5582,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initPageIntro();
   initCurveGallery();
   initHardwareShowcase();
+  initBrandingShowcase();
   initRadialArc();
   initFigmaDeform();
   initKineticUI();
