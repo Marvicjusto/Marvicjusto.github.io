@@ -55,26 +55,25 @@ const CREATIVE_BRANDS = [
   {
     key: "sig",
     shortName: "SIG Terra Nova",
-    tabLabel: "01 SIG Terra Nova",
-    kicker: "01 · Manual de Identidad & Arquitectura",
+    kicker: "01 · Inmobiliaria & Urbanismo · 33 Láminas",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1a1a1a;border:1px solid rgba(127,255,0,0.45);font-weight:800;font-size:10px;color:#7FFF00">TN</span><span>SIG TERRA NOVA</span><span class="hw-brand-sub">IDENTIDAD VISUAL · 33 LÁMINAS</span>`,
-    chromeFile: "SIG_Terra_Nova_Manual.pdf",
+    swatches: ["#1A1A1A", "#7FFF00", "#C9CCCF", "#FFFFFF"],
     title: "SIG Terra Nova Developments",
     desc: "Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué, flota y vallas.",
     image: "assets/brand-sig-01.jpg",
-    slides: [
-      "assets/brand-sig-01.jpg",
-      "assets/brand-sig-02.jpg",
-      "assets/brand-sig-03.jpg",
-      "assets/brand-sig-04.jpg",
-      "assets/brand-sig-05.jpg",
-      "assets/brand-sig-06.jpg"
+    plates: [
+      { src: "assets/brand-sig-01.jpg", label: "Portada" },
+      { src: "assets/brand-sig-02.jpg", label: "Logotipo" },
+      { src: "assets/brand-sig-03.jpg", label: "Paleta" },
+      { src: "assets/brand-sig-04.jpg", label: "Papelería" },
+      { src: "assets/brand-sig-05.jpg", label: "Uniforme" },
+      { src: "assets/brand-sig-06.jpg", label: "Flota" }
     ],
     challenge:
       "Unificar bajo una misma firma arquitectónica la identidad visual de un desarrollo residencial: desde señalética de obra, bordados de uniforme y rotación vehicular hasta piezas digitales.",
     role:
       "Conceptualización del logotipo, sistema tipográfico, recurso gráfico con curvas de nivel, aplicaciones físicas (vallas, lona, cascos, polo, vehículos) y guías para redes sociales.",
-    stack: ["Illustrator", "Photoshop", "Branding Inmobiliario", "Manual de 33 Págs"],
+    stack: ["Logotipo Principal", "Paleta & Tipografía", "Uniformes & Bordado", "Vallas & Flota"],
     impact:
       "Sistema sólido y replicable listo para imprenta, bordado industrial y pauta digital inmobiliaria sin pérdida de consistencia.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -82,26 +81,25 @@ const CREATIVE_BRANDS = [
   {
     key: "viral",
     shortName: "Viral Studio",
-    tabLabel: "02 Viral Studio",
-    kicker: "02 · Identidad Corporativa de Agencia",
+    kicker: "02 · Agencia de Marketing Digital",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#111216;border:1px solid rgba(230,57,70,0.6);font-weight:800;font-size:11px;color:#E63946">V</span><span>VIRAL STUDIO</span><span class="hw-brand-sub">AGENCIA DE MARKETING</span>`,
-    chromeFile: "Viral_Studio_Identidad.pdf",
+    swatches: ["#DC3B3B", "#00A8E2", "#F84776", "#2A2A2A"],
     title: "Viral · Agencia de Marketing Digital",
     desc: "Manual vertical completo para agencia creativa: variaciones de isotipo con destello degradado, retícula de área de protección, usos incorrectos, merchandising, banners y kit social.",
     image: "assets/brand-viral-01.jpg",
-    slides: [
-      "assets/brand-viral-01.jpg",
-      "assets/brand-viral-02.jpg",
-      "assets/brand-viral-03.jpg",
-      "assets/brand-viral-04.jpg",
-      "assets/brand-viral-05.jpg",
-      "assets/brand-viral-06.jpg"
+    plates: [
+      { src: "assets/brand-viral-01.jpg", label: "Logo & Variaciones" },
+      { src: "assets/brand-viral-02.jpg", label: "Retícula & Paleta" },
+      { src: "assets/brand-viral-03.jpg", label: "Papelería & QR" },
+      { src: "assets/brand-viral-04.jpg", label: "Merchandising" },
+      { src: "assets/brand-viral-05.jpg", label: "Posts & Historias" },
+      { src: "assets/brand-viral-06.jpg", label: "Portadas & Firma" }
     ],
     challenge:
       "Construir una identidad versátil y memorable para agencia digital que funcionara tanto en fondos claros como oscuros, textiles, señalética de estudio y portadas multicanal.",
     role:
       "Diseño integral del sistema visual, grillas constructivas, paleta de gradientes, papelería corporativa, firmas de correo, merchandising y plantillas para redes.",
-    stack: ["Illustrator", "Photoshop", "Sistema de Marca", "Redes & Merch"],
+    stack: ["Variaciones Isotipo", "Retícula & Usos", "Merch & Textiles", "Kit Redes Sociales"],
     impact:
       "Identidad matriz utilizada activamente por la agencia para representar a más de 120 clientes en campañas digitales.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -109,22 +107,22 @@ const CREATIVE_BRANDS = [
   {
     key: "miky",
     shortName: "MIKY",
-    tabLabel: "03 MIKY",
-    kicker: "03 · Marca Personal & Merchandising",
+    kicker: "03 · Marca Urbana & Merchandising",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E63946;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">BRANDING URBANO</span>`,
-    chromeFile: "MIKY_Identidad_Merch.pdf",
+    swatches: ["#D92323", "#141414", "#F4F4F4", "#C88A5B"],
     title: "MIKY — Identidad Urbana & Merchandising",
     desc: "Wordmark de alto impacto visual sobre grilla roja, ilustración de personaje, vasos coleccionables, t-shirt serigrafiada y gorra bordada para creador urbano.",
     image: "assets/brand-miky-01.jpg",
-    slides: [
-      "assets/brand-miky-01.jpg",
-      "assets/brand-miky-02.jpg"
+    plates: [
+      { src: "assets/brand-miky-01.jpg", label: "Logo & Personaje" },
+      { src: "assets/brand-miky-02.jpg", label: "Vaso Colección" },
+      { src: "assets/brand-miky-03.jpg", label: "Ropa & Gorra" }
     ],
     challenge:
       "Dotar a un creador de contenido de una marca con fuerza street-wear que destacara en miniaturas, ropa, accesorios y contenido vertical con sello propio.",
     role:
       "Diseño tipográfico custom de logotipo, versión positivo/negativo con textura, dirección visual de personaje y montaje realista de línea de productos.",
-    stack: ["Illustrator", "Photoshop", "Tipografía Custom", "Merchandising"],
+    stack: ["Wordmark Custom", "Ilustración Mascota", "T-Shirts & Gorras", "Productos"],
     impact:
       "Identidad de alto contraste lista para producción textil y posicionamiento visual en YouTube, Reels y TikTok.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -132,23 +130,23 @@ const CREATIVE_BRANDS = [
   {
     key: "meggie",
     shortName: "Meggie Rodríguez",
-    tabLabel: "04 Meggie",
-    kicker: "04 · Identidad Fitness & Personal Training",
+    kicker: "04 · Fitness & Personal Training",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E11D48;font-weight:800;font-size:10px;color:#fff">MR</span><span>MEGGIE RODRÍGUEZ</span><span class="hw-brand-sub">PERSONAL TRAINER</span>`,
-    chromeFile: "Meggie_Rodriguez_Branding.pdf",
+    swatches: ["#F42535", "#2E2E2E", "#FFE7E9", "#FEF8F8"],
     title: "Meggie Rodríguez · Personal Trainer",
     desc: "Monograma dinámico MR en cinta continua, versiones cromáticas y sistema tipográfico enérgico para marca personal de entrenamiento y vida fitness.",
     image: "assets/brand-meggie-01.jpg",
-    slides: [
-      "assets/brand-meggie-01.jpg",
-      "assets/brand-meggie-02.jpg",
-      "assets/brand-meggie-03.jpg"
+    plates: [
+      { src: "assets/brand-meggie-01.jpg", label: "Logo & Variaciones" },
+      { src: "assets/brand-meggie-02.jpg", label: "Tipografía & Paleta" },
+      { src: "assets/brand-meggie-03.jpg", label: "Tarjetas & Carnets" },
+      { src: "assets/brand-meggie-04.jpg", label: "Hoodie & Gorra" }
     ],
     challenge:
       "Representar movimiento, disciplina y fuerza femenina mediante un isotipo memorable adaptable a ropa deportiva, flyers y reels de entrenamiento.",
     role:
       "Diseño de monograma caligráfico-vectorial MR, variaciones positivo/negativo, selección tipográfica, paleta carmesí/carbón y aplicaciones físicas.",
-    stack: ["Illustrator", "Photoshop", "Branding Personal", "Aplicaciones"],
+    stack: ["Monograma MR", "Paleta & Tipografía", "Carnets & Tarjetas", "Indumentaria"],
     impact:
       "Marca cohesionada utilizada también en campañas de animación IA, portadas de Reels y material promocional deportivo.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -156,23 +154,23 @@ const CREATIVE_BRANDS = [
   {
     key: "mingo",
     shortName: "Mingo Hot-Dog",
-    tabLabel: "05 Mingo Hot-Dog",
-    kicker: "05 · Identidad Gastronómica & Mascota",
+    kicker: "05 · Gastronomía · Desde 1998",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#591C2B;border:1px solid #C89B54;font-weight:800;font-size:10px;color:#F7F3E3">MH</span><span>MINGO HOT-DOG</span><span class="hw-brand-sub">DESDE 1998</span>`,
-    chromeFile: "Mingo_HotDog_Identidad.pdf",
+    swatches: ["#5D1C2F", "#C39457", "#F9F7D9", "#FEF8F8"],
     title: "Mingo Hot-Dog · Tradición desde 1998",
     desc: "Diseño de mascota ilustrada y emblema clásico con rótulo histórico, variaciones cromáticas en vino tinto, crema y dorado para empaques, menú y rótulos de comida rápida.",
     image: "assets/brand-mingo-01.jpg",
-    slides: [
-      "assets/brand-mingo-01.jpg",
-      "assets/brand-mingo-02.jpg",
-      "assets/brand-mingo-03.jpg"
+    plates: [
+      { src: "assets/brand-mingo-01.jpg", label: "Emblema & Mascota" },
+      { src: "assets/brand-mingo-02.jpg", label: "Tipografía & Paleta" },
+      { src: "assets/brand-mingo-03.jpg", label: "Tarjetas & Carnets" },
+      { src: "assets/brand-mingo-04.jpg", label: "Uniformes & Gorra" }
     ],
     challenge:
       "Renovar una marca gastronómica con trayectoria desde 1998 manteniendo el carisma popular y logrando un emblema limpio para rótulos luminosos y redes.",
     role:
       "Ilustración vectorial de mascota, emblema tipográfico curvo, versiones a una tinta para empaques y guía visual de aplicación.",
-    stack: ["Illustrator", "Mascot Design", "Packaging", "Gastronomía"],
+    stack: ["Mascot Design", "Emblema Clásico", "Papelería & Carnets", "Uniformes"],
     impact:
       "Identidad con personalidad inmediata para puntos de venta físicos, envolturas y piezas promocionales.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -180,21 +178,21 @@ const CREATIVE_BRANDS = [
   {
     key: "retro",
     shortName: "Retro Profit",
-    tabLabel: "06 Retro Profit",
-    kicker: "06 · Marca Digital & Iconografía 3D",
+    kicker: "06 · Academia Digital & Activos 3D",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:linear-gradient(135deg,#FF3D68,#F59E0B);font-weight:900;font-size:10px;color:#fff">RP</span><span>RETRO PROFIT</span><span class="hw-brand-sub">SISTEMA DIGITAL 3D</span>`,
-    chromeFile: "Retro_Profit_RP_Manual.pdf",
+    swatches: ["#FF2E63", "#111216", "#F59E0B", "#2DD4BF"],
     title: "Retro Profit (RP) · Academia & Trading",
     desc: "Monograma geométrico RP, tipografía Outfit SemiBold, set de recursos e íconos 3D propios y aplicaciones en hoodies y promocionales para comunidad digital.",
     image: "assets/brand-retro-01.jpg",
-    slides: [
-      "assets/brand-retro-01.jpg"
+    plates: [
+      { src: "assets/brand-retro-01.jpg", label: "Logo & Iconos 3D" },
+      { src: "assets/brand-retro-02.jpg", label: "Taza & Hoodie" }
     ],
     challenge:
       "Alejar una marca de comunidad financiera digital de la estética oscura genérica, creando un sistema vibrante con activos 3D propios para anuncios.",
     role:
       "Diseño del monograma RP, dirección cromática neón-retro, librería modular de elementos 3D y mockups de indumentaria y merchandising.",
-    stack: ["Illustrator", "Photoshop", "Activos 3D", "Identidad Digital"],
+    stack: ["Monograma RP", "Tipografía Outfit", "Pack Íconos 3D", "Merchandising"],
     impact:
       "Sistema visual listo para escalar creatividades en Meta Ads, miniaturas educativas y línea oficial de ropa.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -202,23 +200,23 @@ const CREATIVE_BRANDS = [
   {
     key: "crimaya",
     shortName: "Crimaya",
-    tabLabel: "07 Crimaya",
-    kicker: "07 · Identidad Logística & Corporativa",
+    kicker: "07 · Logística & Distribución B2B",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1A2232;border:1px solid #5B8BD0;font-weight:800;font-size:10px;color:#5B8BD0">CR</span><span>CRIMAYA DOMINICANA</span><span class="hw-brand-sub">DISTRIBUCIÓN · LOGÍSTICA</span>`,
-    chromeFile: "Crimaya_Dominicana_Manual.pdf",
+    swatches: ["#5D90CB", "#181C24", "#EDF4FB", "#F8F9FE"],
     title: "Crimaya Dominicana · Distribución",
     desc: "Isotipo funcional de caja en movimiento con flecha ascendente, sistema de contraste azul acero/marino y aplicaciones corporativas para distribuidora comercial.",
     image: "assets/brand-crimaya-01.jpg",
-    slides: [
-      "assets/brand-crimaya-01.jpg",
-      "assets/brand-crimaya-02.jpg",
-      "assets/brand-crimaya-03.jpg"
+    plates: [
+      { src: "assets/brand-crimaya-01.jpg", label: "Logo & Variaciones" },
+      { src: "assets/brand-crimaya-02.jpg", label: "Tipografía & Paleta" },
+      { src: "assets/brand-crimaya-03.jpg", label: "Tarjetas & Carnets" },
+      { src: "assets/brand-crimaya-04.jpg", label: "Uniformes & Gorra" }
     ],
     challenge:
       "Proyectar confianza, dinamismo logístico y solidez B2B para una empresa dominicana de distribución de productos.",
     role:
       "Diseño de isotipo sintético en caja + flecha, variantes monocromáticas para sellos/empaques, tipografía geométrica y aplicaciones operativas.",
-    stack: ["Illustrator", "Identidad B2B", "Packaging", "Señalética"],
+    stack: ["Isotipo B2B", "Sistema Acero", "Papelería & Carnets", "Uniformes"],
     impact:
       "Manual limpio aplicable a cajas de despacho, uniformes de reparto, facturas y presencia digital corporativa.",
     liveUrl: "https://www.behance.net/marvicjusto"
@@ -4971,17 +4969,20 @@ function initHardwareShowcase() {
   updateLidAngle();
 }
 
-/* 6B. Vertical-Scroll Branding Manuals Showcase (creativo-ia.html) */
+/* 6B. Double Editorial Spread + Fullscreen Reader Lightbox (creativo-ia.html) */
 function initBrandingShowcase() {
   const stage = document.getElementById("brandScrollStage");
-  const viewport = document.getElementById("brandScrollViewport");
-  const feed = document.getElementById("brandScrollFeed");
-  if (!stage || !viewport || !feed || !CREATIVE_BRANDS.length) return;
+  const mainImg = document.getElementById("brandMainPlate");
+  if (!stage || !mainImg || !CREATIVE_BRANDS.length) return;
 
-  const tabsWrap = document.getElementById("brandProjTabs");
-  const chromeFileEl = document.getElementById("brandChromeFile");
-  const progressEl = document.getElementById("brandScrollProgress");
-  const fadeHintEl = document.getElementById("brandScrollFade");
+  const platePrevBtn = document.getElementById("brandPlatePrev");
+  const plateNextBtn = document.getElementById("brandPlateNext");
+  const plateBadge = document.getElementById("brandPlateCounter");
+  const expandBtn = document.getElementById("brandExpandBtn");
+  const kickerEl = document.getElementById("brandIndustryKicker");
+  const swatchesEl = document.getElementById("brandSwatches");
+  const thumbsEl = document.getElementById("brandThumbs");
+  const delivEl = document.getElementById("brandDeliverables");
   const brandLogoEl = document.getElementById("hwBrandLogo");
   const counterEl = document.getElementById("hwCounter");
   const titleEl = document.getElementById("hwTitle");
@@ -4989,68 +4990,143 @@ function initBrandingShowcase() {
   const prevBtn = document.getElementById("hwPrevBtn");
   const nextBtn = document.getElementById("hwNextBtn");
   const modalBtn = document.getElementById("hwModalBtn");
-  const topBtn = document.getElementById("hwScrollTopBtn");
+  const fullViewBtn = document.getElementById("hwScrollTopBtn");
 
-  let activeIdx = 0;
+  const lbEl = document.getElementById("brandLightbox");
+  const lbCounter = document.getElementById("lbCounter");
+  const lbTitle = document.getElementById("lbTitle");
+  const lbFeed = document.getElementById("lbFeed");
+  const lbScroll = document.getElementById("lbScroll");
+  const lbCloseBtn = document.getElementById("lbCloseBtn");
 
-  if (tabsWrap && !tabsWrap.children.length) {
-    tabsWrap.innerHTML = CREATIVE_BRANDS.map(
-      (b, idx) => `<button type="button" class="proj-tab${idx === 0 ? " active" : ""}" data-brand-key="${b.key}">${b.tabLabel}</button>`
-    ).join("");
-  }
+  let activeBrandIdx = 0;
+  let activePlateIdx = 0;
 
-  function updateScrollMeter() {
-    const maxScroll = Math.max(1, viewport.scrollHeight - viewport.clientHeight);
-    const ratio = Math.min(1, Math.max(0, viewport.scrollTop / maxScroll));
-    if (progressEl) progressEl.style.width = `${(ratio * 100).toFixed(1)}%`;
-    if (fadeHintEl) fadeHintEl.classList.toggle("is-end", viewport.scrollHeight <= viewport.clientHeight + 24 || ratio > 0.88);
-  }
-
-  function renderBrand(idx, resetScroll = true) {
-    const total = CREATIVE_BRANDS.length;
-    activeIdx = ((idx % total) + total) % total;
-    const brand = CREATIVE_BRANDS[activeIdx];
-
-    if (tabsWrap) {
-      tabsWrap.querySelectorAll("[data-brand-key]").forEach((btn) => {
-        btn.classList.toggle("active", btn.dataset.brandKey === brand.key);
+  function selectPlate(plateIdx) {
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    const totalP = brand.plates.length;
+    activePlateIdx = ((plateIdx % totalP) + totalP) % totalP;
+    const plate = brand.plates[activePlateIdx];
+    mainImg.src = plate.src;
+    mainImg.alt = `${brand.title} — ${plate.label}`;
+    if (plateBadge) plateBadge.textContent = `0${activePlateIdx + 1} / 0${totalP} · ${plate.label}`;
+    if (thumbsEl) {
+      thumbsEl.querySelectorAll(".brand-thumb-card").forEach((card, i) => {
+        card.classList.toggle("active", i === activePlateIdx);
       });
     }
-    if (chromeFileEl) chromeFileEl.textContent = brand.chromeFile;
+  }
+
+  function renderBrand(idx) {
+    const total = CREATIVE_BRANDS.length;
+    activeBrandIdx = ((idx % total) + total) % total;
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+
+    if (kickerEl) kickerEl.textContent = brand.kicker;
     if (brandLogoEl) brandLogoEl.innerHTML = brand.logoHtml;
-    if (counterEl) counterEl.textContent = `0${activeIdx + 1} / 0${total}`;
+    if (counterEl) counterEl.textContent = `0${activeBrandIdx + 1} / 0${total}`;
     if (titleEl) titleEl.textContent = brand.title;
     if (descEl) descEl.textContent = brand.desc;
 
-    feed.innerHTML = brand.slides
-      .map(
-        (src, sIdx) =>
-          `<img class="brand-sheet-img" src="${src}" alt="${brand.title} — lámina ${sIdx + 1}" width="960" loading="${sIdx === 0 ? "eager" : "lazy"}" decoding="async" />`
-      )
-      .join("");
+    if (swatchesEl) {
+      swatchesEl.innerHTML = brand.swatches
+        .map(
+          (hex) =>
+            `<button type="button" class="brand-swatch-btn" data-hex="${hex}" title="Copiar ${hex}">` +
+            `<span class="brand-swatch-fill" style="background:${hex}"></span>` +
+            `<span class="brand-swatch-hex">${hex}</span>` +
+            `</button>`
+        )
+        .join("");
+    }
 
-    if (resetScroll) viewport.scrollTop = 0;
-    requestAnimationFrame(updateScrollMeter);
-    const firstImg = feed.querySelector("img");
-    if (firstImg) firstImg.addEventListener("load", updateScrollMeter, { once: true });
+    if (thumbsEl) {
+      thumbsEl.innerHTML = brand.plates
+        .map(
+          (p, pIdx) =>
+            `<button type="button" class="brand-thumb-card${pIdx === 0 ? " active" : ""}" data-plate-idx="${pIdx}">` +
+            `<img src="${p.src}" alt="${p.label}" loading="lazy" decoding="async" />` +
+            `<span class="brand-thumb-cap">${p.label}</span>` +
+            `</button>`
+        )
+        .join("");
+    }
+
+    if (delivEl) {
+      delivEl.innerHTML = brand.stack.map((s) => `<span class="stack-chip">${s}</span>`).join("");
+    }
+
+    selectPlate(0);
   }
 
-  if (tabsWrap) {
-    tabsWrap.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-brand-key]");
+  function openBrandLightbox() {
+    if (!lbEl || !lbFeed) return;
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    if (lbCounter) lbCounter.textContent = `0${activeBrandIdx + 1} / 0${CREATIVE_BRANDS.length}`;
+    if (lbTitle) lbTitle.textContent = brand.title;
+    lbFeed.classList.toggle("is-slides", brand.key === "sig");
+    lbFeed.innerHTML = brand.plates
+      .map((p, idx) => `<img src="${p.src}" alt="${brand.title} — ${p.label}" data-lb-idx="${idx}" loading="${idx <= 1 ? "eager" : "lazy"}" />`)
+      .join("");
+    lbEl.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (lbScroll) lbScroll.scrollTop = 0;
+    const targetImg = lbFeed.querySelector(`[data-lb-idx="${activePlateIdx}"]`);
+    if (targetImg && activePlateIdx > 0) {
+      requestAnimationFrame(() => targetImg.scrollIntoView({ behavior: "instant", block: "start" }));
+    }
+    if (lbCloseBtn) requestAnimationFrame(() => lbCloseBtn.focus());
+  }
+
+  function closeBrandLightbox() {
+    if (!lbEl || lbEl.hidden) return;
+    lbEl.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  if (thumbsEl) {
+    thumbsEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-plate-idx]");
       if (!btn) return;
-      const idx = CREATIVE_BRANDS.findIndex((b) => b.key === btn.dataset.brandKey);
-      if (idx >= 0) renderBrand(idx, true);
+      selectPlate(Number(btn.dataset.plateIdx));
     });
   }
-  if (prevBtn) prevBtn.addEventListener("click", () => renderBrand(activeIdx - 1, true));
-  if (nextBtn) nextBtn.addEventListener("click", () => renderBrand(activeIdx + 1, true));
-  if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeIdx].key));
-  if (topBtn) topBtn.addEventListener("click", () => viewport.scrollTo({ top: 0, behavior: "smooth" }));
+  if (swatchesEl) {
+    swatchesEl.addEventListener("click", async (e) => {
+      const btn = e.target.closest("[data-hex]");
+      if (!btn) return;
+      const hex = btn.dataset.hex;
+      try {
+        await navigator.clipboard.writeText(hex);
+        const lbl = btn.querySelector(".brand-swatch-hex");
+        if (lbl) {
+          lbl.textContent = "✓ Copiado";
+          setTimeout(() => { lbl.textContent = hex; }, 1200);
+        }
+      } catch {}
+    });
+  }
 
-  viewport.addEventListener("scroll", updateScrollMeter, { passive: true });
-  window.addEventListener("resize", updateScrollMeter);
-  renderBrand(0, true);
+  if (platePrevBtn) platePrevBtn.addEventListener("click", () => selectPlate(activePlateIdx - 1));
+  if (plateNextBtn) plateNextBtn.addEventListener("click", () => selectPlate(activePlateIdx + 1));
+  if (prevBtn) prevBtn.addEventListener("click", () => renderBrand(activeBrandIdx - 1));
+  if (nextBtn) nextBtn.addEventListener("click", () => renderBrand(activeBrandIdx + 1));
+  if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeBrandIdx].key));
+  if (expandBtn) expandBtn.addEventListener("click", openBrandLightbox);
+  if (fullViewBtn) fullViewBtn.addEventListener("click", openBrandLightbox);
+  mainImg.addEventListener("click", openBrandLightbox);
+
+  if (lbCloseBtn) lbCloseBtn.addEventListener("click", closeBrandLightbox);
+  if (lbEl) {
+    lbEl.addEventListener("click", (e) => {
+      if (e.target === lbEl || e.target === lbScroll) closeBrandLightbox();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && lbEl && !lbEl.hidden) closeBrandLightbox();
+  });
+
+  renderBrand(0);
 }
 
 /* 7. True-Physics Elastic 8-Handle Figma Bounding Box (Straight Edge Stretch + Opposite-Corner Anchor!) */

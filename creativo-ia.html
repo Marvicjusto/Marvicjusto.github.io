@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=57" />
+  <link rel="stylesheet" href="styles.css?v=58" />
 </head>
 <body class="is-ready" data-page="creativo">
   <a href="#main-content" class="skip-link">Saltar al contenido</a>
@@ -398,40 +398,53 @@
     </section>
 
     <!-- ================================================================
-         IDENTIDAD VISUAL & BRANDING (Scroll vertical directo por marca)
+         IDENTIDAD VISUAL & BRANDING (Pliego Editorial + Dossier + Lightbox)
          ================================================================ -->
     <section id="casos" class="section brand-cases-section">
       <div class="container">
         <div class="section-head reveal" style="margin-bottom: 18px;">
           <div>
             <h2 class="section-title">Identidad <span class="serif-italic">visual</span>.</h2>
-            <p class="section-subtitle">
-              Manuales y sistemas de marca completos de clientes reales. Elige una marca y desliza hacia abajo para explorar cada pieza.
-            </p>
           </div>
         </div>
 
-        <div class="device-toolbar brand-toolbar reveal" role="region" aria-label="Selector de identidades visuales">
-          <div id="brandProjTabs" class="proj-tabs" role="tablist" aria-label="Marcas disponibles"></div>
-        </div>
+        <div id="brandScrollStage" class="brand-spread reveal">
+          <!-- Left Column: Crisp Artwork Stage (Zero clipping, full visual breathing room) -->
+          <div id="brandCanvasWrap" class="brand-canvas">
+            <img id="brandMainPlate" class="brand-main-plate" src="assets/brand-sig-01.jpg" alt="SIG Terra Nova — Lámina 1" />
+            <button type="button" id="brandPlatePrev" class="brand-canvas-nav prev" aria-label="Lámina anterior">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" id="brandPlateNext" class="brand-canvas-nav next" aria-label="Siguiente lámina">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+            <div class="brand-canvas-bar">
+              <span id="brandPlateCounter" class="brand-plate-badge">01 / 06 · PORTADA</span>
+              <button type="button" id="brandExpandBtn" class="brand-expand-chip" aria-label="Abrir manual completo en scroll">
+                <span>Ampliar manual</span>
+                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              </button>
+            </div>
+          </div>
 
-        <div id="brandScrollStage" class="brand-scroll-stage reveal">
-          <div class="brand-viewer-chrome">
-            <div class="brand-chrome-file">
-              <span class="brand-chrome-dot" aria-hidden="true"></span>
-              <span id="brandChromeFile">SIG_Terra_Nova_Manual.pdf</span>
+          <!-- Right Column: Architectural Brand Dossier -->
+          <aside class="brand-dossier" aria-label="Ficha y láminas de identidad">
+            <div class="brand-dossier-head">
+              <span id="brandIndustryKicker" class="brand-dossier-kicker">01 · INMOBILIARIA &amp; URBANISMO</span>
             </div>
-            <span class="brand-chrome-hint">↓ Scroll vertical para ver todo el manual</span>
-          </div>
-          <div class="brand-scroll-track-bar" aria-hidden="true">
-            <div id="brandScrollProgress" class="brand-scroll-progress"></div>
-          </div>
-          <div id="brandScrollViewport" class="brand-scroll-viewport" tabindex="0" aria-label="Visor vertical del manual de marca">
-            <div id="brandScrollFeed" class="brand-scroll-feed"></div>
-            <div id="brandScrollFade" class="brand-scroll-fade" aria-hidden="true">
-              <span>↓ Desliza dentro para seguir viendo</span>
+            <div class="brand-dossier-block">
+              <div class="brand-dossier-lbl">Paleta de color</div>
+              <div id="brandSwatches" class="brand-swatches"></div>
             </div>
-          </div>
+            <div class="brand-dossier-block brand-dossier-thumbs-block">
+              <div class="brand-dossier-lbl">Explorar láminas</div>
+              <div id="brandThumbs" class="brand-thumbs-grid"></div>
+            </div>
+            <div class="brand-dossier-block brand-dossier-deliv">
+              <div class="brand-dossier-lbl">Sistema entregado</div>
+              <div id="brandDeliverables" class="brand-deliv-tags"></div>
+            </div>
+          </aside>
         </div>
 
         <!-- Unified Swiss Editorial Control & Caption Strip -->
@@ -463,7 +476,7 @@
                 Ver ficha completa
               </button>
               <button type="button" id="hwScrollTopBtn" class="btn btn-oli-secondary">
-                Subir al inicio ↑
+                Ver manual ↗
               </button>
             </div>
           </div>
@@ -663,6 +676,23 @@
     </div>
   </div>
 
-  <script src="app.js?v=57"></script>
+  <!-- Fullscreen Behance-Style Manual Reader Lightbox -->
+  <div id="brandLightbox" class="brand-lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="brand-lb-bar">
+      <div class="brand-lb-meta">
+        <span id="lbCounter" class="brand-lb-idx">01 / 07</span>
+        <strong id="lbTitle">SIG Terra Nova Developments</strong>
+      </div>
+      <button type="button" id="lbCloseBtn" class="cz-exit-btn" aria-label="Cerrar visor completo">
+        <span>Cerrar (Esc)</span>
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+      </button>
+    </div>
+    <div id="lbScroll" class="brand-lb-scroll">
+      <div id="lbFeed" class="brand-lb-feed"></div>
+    </div>
+  </div>
+
+  <script src="app.js?v=58"></script>
 </body>
 </html>
