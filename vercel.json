@@ -1,0 +1,8 @@
+{
+  "cleanUrls": true,
+  "trailingSlash": false,
+  "rewrites": [
+    { "source": "/web-ui", "destination": "/web-ui.html" },
+    { "source": "/creativo-ia", "destination": "/creativo-ia.html" }
+  ]
+}

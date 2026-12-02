@@ -1,0 +1,1522 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Marvic Justo — Diseño Web, UI (Figma) &amp; Sistemas con IA</title>
+  <meta name="description" content="Portafolio de Diseño Web, UI en Figma y sistemas funcionales con IA, Firebase y Vercel por Marvic Justo Calderón. Casos reales en producción." />
+  <meta name="theme-color" content="#08090c" />
+  <link rel="canonical" href="https://marvic-justo.vercel.app/" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%2308090c'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%23e63946' stroke-width='3'/%3E%3Cpath d='M16 46V18h7l9 14 9-14h7v28h-6.5V28.5L33.5 41h-3L22.5 28.5V46H16z' fill='%23f3f1ec'/%3E%3C/svg%3E" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://marvic-justo.vercel.app/" />
+  <meta property="og:title" content="Marvic Justo Calderón — Diseño Web, UI (Figma) &amp; Sistemas con IA" />
+  <meta property="og:description" content="Interfaces limpias en Figma y páginas web funcionales en producción con IA, Firebase y Vercel." />
+  <meta property="og:image" content="https://marvic-justo.vercel.app/assets/og-cover.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Marvic Justo Calderón — Diseño Web, UI &amp; IA" />
+  <meta name="twitter:description" content="Casos reales interactivos en producción · Figma · Firebase · Vercel." />
+  <meta name="twitter:image" content="https://marvic-justo.vercel.app/assets/og-cover.jpg" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Marvic Justo Calderón",
+    "jobTitle": "Diseñador Web & UI (Figma)",
+    "url": "https://marvic-justo.vercel.app/",
+    "email": "mailto:calderonjustomarvic@gmail.com",
+    "sameAs": [
+      "https://www.linkedin.com/in/marvic-justo-calderon-0907b238a",
+      "https://www.behance.net/marvicjusto"
+    ]
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css?v=55" />
+</head>
+<body class="is-ready">
+  <a href="#main-content" class="skip-link">Saltar al contenido</a>
+  <div class="ambient-layer" aria-hidden="true">
+    <div class="orb orb-1"></div>
+    <div class="orb orb-2"></div>
+    <div class="orb orb-3"></div>
+  </div>
+
+  <!-- Pure Architectural Swiss Editorial Grid Navbar (Zero clashing round pills) -->
+  <header class="editorial-nav">
+    <nav class="nav-grid" aria-label="Navegación principal">
+      <a href="#portada" class="nav-cell nav-brand">
+        <span>MARVIC JUSTO <span class="brand-accent">CALDERÓN</span></span>
+      </a>
+      <a href="#portada" class="nav-cell nav-link active">Perfil</a>
+      <a href="#galeria" class="nav-cell nav-link">UI Lab</a>
+      <a href="#casos" class="nav-cell nav-link">Caso</a>
+      <a href="#proceso" class="nav-cell nav-link">Proceso</a>
+      <a href="#contacto" class="nav-cell nav-link">Contacto</a>
+      <button type="button" id="mNavToggle" class="nav-cell nav-menu-btn" aria-expanded="false" aria-controls="mNavDrawer" aria-label="Abrir menú de secciones">
+        <span>Menú</span>
+        <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </button>
+      <a href="cv/Marvic_Justo_CV_Web_UI_IA.pdf" target="_blank" rel="noopener noreferrer" class="nav-cell nav-cell-accent">CV PDF ↗</a>
+    </nav>
+    <div id="mNavDrawer" class="nav-mobile-drawer" hidden>
+      <a href="#portada" class="nav-m-link active">Perfil</a>
+      <a href="#galeria" class="nav-m-link">UI Lab</a>
+      <a href="#proceso" class="nav-m-link">Proceso</a>
+      <a href="#contacto" class="nav-m-link">Contacto</a>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- ================================================================
+         EDITORIAL ZINE PAPER-GRID COVER + DOUBLE TORN-PAPER BRIDGE
+         ================================================================ -->
+    <div id="portada" class="zine-stage">
+      <div class="zine-cover-drop">
+        <section class="zine-cover" aria-label="Portada editorial Marvic Justo">
+      <div class="zine-inner">
+        <div class="zine-masthead">
+          <div class="zine-top-row">
+            <span>Web &amp; UI Designer / IA</span>
+            <span>2026</span>
+          </div>
+          <h1 class="zine-wordmark" aria-label="PORTFOLIO — Marvic Justo Calderón">
+            <span>PORTF</span>
+            <span id="mascotHeadWrap" class="zine-o-wrap" title="Arrastra o gira mi cabeza">
+              <img id="mascotHeadImg" src="assets/mascot-ink-o.png" alt="Marvic Justo — Ilustración editorial" class="zine-ink-o" draggable="false" />
+              <span class="zine-sig-wrap" aria-hidden="true">
+                <svg width="24" height="28" viewBox="0 0 28 32" fill="none" stroke="#202229" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 29C10 26 7 18 9.5 8" />
+                  <path d="M5.5 12L9.5 7.5L13.5 12" />
+                </svg>
+                <span class="zine-sig">Marvic J.</span>
+              </span>
+            </span>
+            <span>LIO</span>
+          </h1>
+          <div class="zine-glyphs" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.2 6.8L20 4.5l-3.3 5.8L23 12l-6.3 1.7L20 19.5l-5.8-3.3L12 23l-2.2-6.8L4 19.5l3.3-5.8L1 12l6.3-1.7L4 4.5l5.8 3.3z"/></svg>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1c1.2 6.2 4.8 9.8 11 11-6.2 1.2-9.8 4.8-11 11-1.2-6.2-4.8-9.8-11-11 6.2-1.2 9.8-4.8 11-11z"/></svg>
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6.2" r="4.2"/><circle cx="17.8" cy="12" r="4.2"/><circle cx="12" cy="17.8" r="4.2"/><circle cx="6.2" cy="12" r="4.2"/><rect x="9.5" y="9.5" width="5" height="5"/></svg>
+          </div>
+        </div>
+
+        <div class="zine-body-grid">
+          <!-- Left: Interactive Elastic 8-Handle Figma Selection Box -->
+          <div id="figmaPhotoBox" class="zine-figma-photo" title="Arrastra los nodos rojos para deformar">
+            <span class="zh zh-tl" data-handle="tl"></span><span class="zh zh-tc" data-handle="tc"></span><span class="zh zh-tr" data-handle="tr"></span>
+            <span class="zh zh-ml" data-handle="ml"></span><span class="zh zh-mr" data-handle="mr"></span>
+            <span class="zh zh-bl" data-handle="bl"></span><span class="zh zh-bc" data-handle="bc"></span><span class="zh zh-br" data-handle="br"></span>
+            <img src="assets/mascot-full.jpg" alt="Marvic Justo — Mascota 3D Diseñador Web y UI" draggable="false" />
+            <span id="figmaDimPill" class="zine-dim-pill">244 × 372</span>
+          </div>
+
+          <!-- Center: HOLA + Bio + Above-the-fold CTA + Formación -->
+          <div class="zine-center-col">
+            <div class="zine-bio-block">
+              <div class="zine-hello">HOLA</div>
+              <p class="zine-lead">Soy Marvic Justo <span class="brand-accent">Calderón</span>.</p>
+              <p class="zine-copy">
+                Diseño interfaces limpias en <strong class="brand-accent">Figma</strong> y las llevo a páginas web y sistemas funcionales en <strong>Firebase y Vercel</strong> con flujos asistidos por IA.
+              </p>
+              <p class="zine-copy zine-copy-extra">
+                Uno 5 años de formación en Artes Visuales con <strong class="brand-accent">más de 120 clientes</strong> atendidos para entregar productos claros, rápidos y listos para <strong class="brand-accent">producción</strong>.
+              </p>
+            </div>
+            <div class="zine-hero-ctas">
+              <a href="#casos" class="btn-zine-solid pc-only-cta">Ver caso ↓</a>
+              <a href="#galeria" class="btn-zine-solid m-only-cta">Ver UI Lab ↓</a>
+              <a href="#contacto" class="btn-zine-outline">Contactar</a>
+            </div>
+
+            <div class="zine-edu-block m-tab-panel" data-m-panel="edu">
+              <h2 class="zine-subhead">Formación</h2>
+              <div class="zine-entry">
+                <div class="zine-entry-title">Tecnología en Multimedia (Estudios cursados)</div>
+                <div class="zine-entry-sub">ITLA · 2019</div>
+              </div>
+              <div class="zine-entry">
+                <div class="zine-entry-title">Artes Visuales (5 años)</div>
+                <div class="zine-entry-sub">Escuela de Artes / Cámara de Comercio · 2011 – 2016</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Mobile-Only Segmented Tabs (Hidden on PC -> Keeps 1 Screen = 1 Post on Mobile!) -->
+          <div class="m-profile-tabs" role="tablist" aria-label="Perfil rápido">
+            <button type="button" class="m-tab-btn active" data-m-tab="skills" role="tab" aria-selected="true">Skills</button>
+            <button type="button" class="m-tab-btn" data-m-tab="exp" role="tab" aria-selected="false">Experiencia</button>
+            <button type="button" class="m-tab-btn" data-m-tab="edu" role="tab" aria-selected="false">Formación</button>
+          </div>
+
+          <!-- Right: 3x2 App Icons + Experience -->
+          <div class="zine-right-col">
+            <div class="zine-skills-block m-tab-panel m-tab-active" data-m-panel="skills">
+              <h2 class="zine-subhead">Skills</h2>
+              <div class="zine-skill-grid" aria-label="Herramientas principales">
+                <div class="app-tile t-figma" title="Figma">
+                  <svg viewBox="0 0 38 57" fill="none"><path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5z" fill="#1ABCFE"/><path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></svg>
+                </div>
+                <div class="app-tile t-ps" title="Adobe Photoshop">
+                  <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#001E36"/><path d="M54 164.1V61.2c0-.7.3-1.1 1-1.1 1.7 0 3.3 0 5.6-.1 2.4-.1 4.9-.1 7.6-.2 2.7-.1 5.6-.1 8.7-.2 3.1-.1 6.1-.1 9.1-.1 8.2 0 15 1 20.6 3.1 5 1.7 9.6 4.5 13.4 8.2 3.2 3.2 5.7 7.1 7.3 11.4 1.5 4.2 2.3 8.5 2.3 13 0 8.6-2 15.7-6 21.3-4 5.6-9.6 9.8-16.1 12.2-6.8 2.5-14.3 3.4-22.5 3.4-2.4 0-4 0-5-.1-1-.1-2.4-.1-4.3-.1v32.1c.1.7-.4 1.3-1.1 1.4h-19.2c-.8 0-1.2-.4-1.2-1.3zm21.8-84.7v33.6c1.4.1 2.7.2 3.9.2h5.3c3.9 0 7.8-.6 11.5-1.8 3.2-.9 6-2.8 8.2-5.3 2.1-2.5 3.1-5.9 3.1-10.3.1-3.1-.7-6.2-2.3-8.9-1.7-2.6-4.1-4.6-7-5.7-3.7-1.5-7.7-2.1-11.8-2-2.6 0-4.9 0-6.8.1-2-.1-3.4 0-4.1.1zm116.7 27.6c-3-1.6-6.2-2.7-9.6-3.4-3.7-.8-7.4-1.3-11.2-1.3-2-.1-4.1.2-6 .7-1.3.3-2.4 1-3.1 2-.5.8-.8 1.8-.8 2.7 0 .9.4 1.8 1 2.6.9 1.1 2.1 2 3.4 2.7 2.3 1.2 4.7 2.3 7.1 3.3 5.4 1.8 10.6 4.3 15.4 7.3 3.3 2.1 6 4.9 7.9 8.3 1.6 3.2 2.4 6.7 2.3 10.2.1 4.7-1.3 9.4-3.9 13.3-2.8 4-6.7 7.1-11.2 8.9-4.9 2.1-10.9 3.2-18.1 3.2-4.6 0-9.1-.4-13.6-1.3-3.5-.6-7-1.7-10.2-3.2-.7-.4-1.2-1.1-1.1-1.9v-17.4c0-.3.1-.7.4-.9.3-.2.6-.1.9.1 3.9 2.3 8 3.9 12.4 4.9 3.8 1 7.8 1.5 11.8 1.5 3.8 0 6.5-.5 8.3-1.4 1.6-.7 2.7-2.4 2.7-4.2 0-1.4-.8-2.7-2.4-4-1.6-1.3-4.9-2.8-9.8-4.7-5.1-1.8-9.8-4.2-14.2-7.2-3.1-2.2-5.7-5.1-7.4-8.5-1.5-3.2-2.3-6.7-2.3-10.2 0-4.3 1.2-8.4 3.4-12.1 2.5-4 6.2-7.2 10.5-9.2 4.7-2.4 10.6-3.5 17.7-3.5 4.1 0 8.3.3 12.4.9 3 .4 5.9 1.2 8.6 2.3.4.1.8.5 1 .9.1.4.2.8.2 1.2v16.3c0 .4-.2.8-.5 1-.9.2-1.4.2-1.8 0z" fill="#31A8FF"/></svg>
+                </div>
+                <div class="app-tile t-ai" title="Adobe Illustrator">
+                  <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#330000"/><path d="M116 140.4H78.8l-7.6 23.5c-.2.9-1 1.5-1.9 1.4H50.5c-1.1 0-1.4-.6-1.1-1.8l32.2-92.7c.3-1 .6-2.1 1-3.3.4-2.1.6-4.3.6-6.5-.1-.5.3-1 .8-1.1h25.4c.8 0 1.2.3 1.3.8l36.5 103c.3 1.1 0 1.6-1 1.6h-20.9c-.7.1-1.4-.4-1.6-1.1l-7.7-23.8zm-31.4-20.3h25.4c-.6-2.1-1.4-4.6-2.3-7.2-.9-2.7-1.8-5.6-2.7-8.6-1-3.1-1.9-6.1-2.9-9.2-1-3.1-1.9-6-2.7-8.9-.8-2.8-1.5-5.4-2.2-7.8h-.2c-.9 4.3-2 8.6-3.4 12.9-1.5 4.8-3 9.8-4.6 14.8-1.4 5.1-2.9 9.8-4.4 14zm91.3-42.6c-3.3.1-6.5-1.2-8.9-3.5-2.3-2.4-3.5-5.7-3.4-9-.1-3.4 1.2-6.6 3.6-8.9 2.4-2.3 5.6-3.5 8.9-3.5 3.9 0 6.9 1.2 9.1 3.5 2.2 2.4 3.4 5.6 3.3 8.9.1 3.3-1.1 6.6-3.4 9-2.4 2.3-5.7 3.6-9.2 3.5zm-11.2 86.2V86.4c0-1 .4-1.4 1.3-1.4h19.8c.9 0 1.3.5 1.3 1.4v77.3c0 1.1-.4 1.6-1.3 1.6h-19.6c-1 0-1.5-.6-1.5-1.6z" fill="#FF9A00"/></svg>
+                </div>
+                <div class="app-tile t-pr" title="Adobe Premiere Pro">
+                  <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#00005B"/><path d="M57 164.1V61.2c0-.7.3-1.1 1-1.1 1.7 0 3.3 0 5.6-.1 2.4-.1 4.9-.1 7.6-.2 2.7-.1 5.6-.1 8.7-.2 3.1-.1 6.1-.1 9.1-.1 8.2 0 15 1 20.6 3.1 5 1.7 9.6 4.5 13.4 8.2 3.2 3.2 5.7 7.1 7.3 11.4 1.5 4.2 2.3 8.5 2.3 13 0 8.6-2 15.7-6 21.3-4 5.6-9.6 9.8-16.1 12.2-6.8 2.5-14.3 3.4-22.5 3.4-2.4 0-4 0-5-.1-1-.1-2.4-.1-4.3-.1v32.1c.1.7-.4 1.3-1.1 1.4H58.2c-.8 0-1.2-.4-1.2-1.3zm21.8-84.7v33.6c1.4.1 2.7.2 3.9.2h5.3c3.9 0 7.8-.6 11.5-1.8 3.2-.9 6-2.8 8.2-5.3 2.1-2.5 3.1-5.9 3.1-10.3.1-3.1-.7-6.2-2.3-8.9-1.7-2.6-4.1-4.6-7-5.7-3.7-1.5-7.7-2.1-11.8-2-2.6 0-4.9 0-6.8.1-2-.1-3.4 0-4.1.1zm68.1 5.6h17.5c1 0 1.8.7 2.1 1.6.3.8.5 1.6.6 2.5.2 1 .4 2.1.5 3.1.1 1.1.2 2.3.2 3.6 3-3.5 6.6-6.4 10.7-8.6 4.6-2.6 9.9-3.9 15.2-3.9.7-.1 1.3.4 1.4 1.1v19.5c0 .8-.5 1.1-1.6 1.1-3.6-.1-7.3.2-10.8 1-2.9.6-5.7 1.5-8.4 2.7-1.9.9-3.7 2.1-5.1 3.7v51.7c0 1-.4 1.4-1.3 1.4h-19.5c-.8.1-1.5-.4-1.6-1.2v-55.8c0-2.4 0-4.9-.1-7.5-.1-2.6-.1-5.2-.2-7.8 0-2.2-.2-4.4-.4-6.7-.1-.5.2-1 .7-1.1 0-.1.1-.1.1-.1z" fill="#9999FF"/></svg>
+                </div>
+                <div class="app-tile t-firebase" title="Firebase">
+                  <svg viewBox="0 0 32 32" fill="none"><path d="M6.4 24.4L10.3 3.2c.2-.9 1.4-1.1 1.8-.3l3.9 7.4L6.4 24.4z" fill="#FFA000"/><path d="M25.6 24.4L23 8.1c-.1-.8-1.1-1.1-1.7-.5L6.4 24.4l8.4 4.7c.7.4 1.6.4 2.3 0l8.5-4.7z" fill="#FFCA28"/><path d="M16 10.3l-2.6-5c-.4-.8-1.6-.6-1.8.3L6.4 24.4l9.6-14.1z" fill="#F57F17"/><path d="M16 10.3L6.4 24.4 21.3 7.6l-2.4-4.2c-.5-.8-1.6-.6-1.9.3l-1 6.6z" fill="#FF8F00" opacity=".45"/></svg>
+                </div>
+                <div class="app-tile t-vercel" title="Vercel">
+                  <svg viewBox="0 0 76 65" fill="none"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z" fill="#FFFFFF"/></svg>
+                </div>
+              </div>
+            </div>
+
+            <div class="zine-exp-block m-tab-panel" data-m-panel="exp">
+              <h2 class="zine-subhead">Experiencia</h2>
+              <div class="zine-exp-item">
+                <div class="zine-exp-year">2024 – Actualidad</div>
+                <div class="zine-exp-role">Diseñador Web, UI &amp; Creativo IA</div>
+                <div class="zine-exp-org">Viral Studio Media YM (+120 clientes)</div>
+              </div>
+              <div class="zine-exp-item">
+                <div class="zine-exp-year">2025 – 2026</div>
+                <div class="zine-exp-role">Community Manager &amp; Multimedia</div>
+                <div class="zine-exp-org">El Dorado Water Park</div>
+              </div>
+              <div class="zine-exp-item">
+                <div class="zine-exp-year">2021 – 2023</div>
+                <div class="zine-exp-role">Gerente (Ascendido desde Diseñador)</div>
+                <div class="zine-exp-org">AE Marketing</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+        </section>
+      </div>
+
+      <!-- Double Torn-Paper Transition Bridge -> Dark 3D Carousel -->
+      <div id="zineBridge" class="zine-tear-bridge" aria-hidden="true">
+        <div class="zine-dark-band">
+          <div class="zine-tilted-strip">
+            <svg width="46" height="46" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.2 6.8L20 4.5l-3.3 5.8L23 12l-6.3 1.7L20 19.5l-5.8-3.3L12 23l-2.2-6.8L4 19.5l3.3-5.8L1 12l6.3-1.7L4 4.5l5.8 3.3z"/></svg>
+            <svg width="40" height="40" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1c1.2 6.2 4.8 9.8 11 11-6.2 1.2-9.8 4.8-11 11-1.2-6.2-4.8-9.8-11-11 6.2-1.2 9.8-4.8 11-11z"/></svg>
+            <svg width="44" height="44" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6.2" r="4.2"/><circle cx="17.8" cy="12" r="4.2"/><circle cx="12" cy="17.8" r="4.2"/><circle cx="6.2" cy="12" r="4.2"/><rect x="9.5" y="9.5" width="5" height="5"/></svg>
+            <span id="projectsTypewriter" data-text="PROYECTOS">PROYECTOS</span>
+          </div>
+        </div>
+        <img src="assets/mascot-bust.png" alt="" class="zine-bust-cutout" />
+        <img src="assets/tear-cap-obsidian.png" alt="" class="zine-bottom-tear-cap" />
+      </div>
+    </div>
+
+    <!-- ================================================================
+         HERO WITH FULL-BLEED 7-PANEL 3D CONCAVE CYLINDER (Exact Oli Studio)
+         ================================================================ -->
+    <section id="galeria" class="hero-stage">
+      <svg class="optical-svg-defs" aria-hidden="true" focusable="false">
+        <defs>
+          <filter id="lensChromaLeft" x="-12%" y="-8%" width="124%" height="116%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="blur" />
+            <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r" />
+            <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g" />
+            <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b" />
+            <feOffset in="r" dx="-3.6" dy="0" result="rShift" />
+            <feOffset in="b" dx="3.6" dy="0" result="bShift" />
+            <feBlend in="rShift" in2="g" mode="screen" result="rg" />
+            <feBlend in="rg" in2="bShift" mode="screen" result="rgb" />
+            <feComposite in="rgb" in2="blur" operator="in" />
+          </filter>
+          <filter id="lensChromaRight" x="-12%" y="-8%" width="124%" height="116%" color-interpolation-filters="sRGB">
+            <feGaussianBlur in="SourceGraphic" stdDeviation="2.8" result="blur" />
+            <feColorMatrix in="blur" type="matrix" values="1 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 1 0" result="r" />
+            <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 1 0 0 0  0 0 0 0 0  0 0 0 1 0" result="g" />
+            <feColorMatrix in="blur" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 1 0 0  0 0 0 1 0" result="b" />
+            <feOffset in="r" dx="3.6" dy="0" result="rShift" />
+            <feOffset in="b" dx="-3.6" dy="0" result="bShift" />
+            <feBlend in="rShift" in2="g" mode="screen" result="rg" />
+            <feBlend in="rg" in2="bShift" mode="screen" result="rgb" />
+            <feComposite in="rgb" in2="blur" operator="in" />
+          </filter>
+        </defs>
+      </svg>
+      <!-- Real 3D Camera Focus Backdrop + Floating HUD -->
+      <div id="cameraFocusBackdrop" class="camera-focus-backdrop" aria-hidden="true"></div>
+      <div id="cameraZoomHud" class="camera-zoom-hud" aria-hidden="true">
+        <span class="cz-hint">Toca lados para cambiar · ESC salir</span>
+        <div id="freePresetBar" class="cz-presets" role="group" aria-label="Tamaños adaptables">
+          <button type="button" class="cz-pre" data-free-preset="mobile">Móvil</button>
+          <button type="button" class="cz-pre" data-free-preset="bar">Barra</button>
+          <button type="button" class="cz-pre" data-free-preset="desk">Desktop</button>
+          <button type="button" class="cz-pre" data-free-preset="reset">Reset</button>
+        </div>
+        <button type="button" id="freeResizeBtn" class="cz-free-btn" aria-pressed="false" title="Activar manejo libre para estirar, agrandar o aplastar la UI">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="4" width="16" height="16" rx="1" stroke-dasharray="3 2"/><path d="M9 15l6-6M15 13V9h-4"/></svg>
+          <span>Modo Libre</span>
+        </button>
+        <button type="button" id="cameraExitBtn" class="cz-exit-btn" aria-label="Salir del enfoque 3D">
+          <span>Salir</span>
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+        </button>
+      </div>
+
+      <!-- Full-Bleed 7-Panel 3D Concave Gallery -->
+      <div class="curve-gallery-wrap">
+        <!-- Figma-Style Free-Resize Interactive Bounding Frame (Active in Modo Libre) -->
+        <div id="freeResizeFrame" class="free-resize-frame" aria-hidden="true">
+          <div id="freeDimBadge" class="free-dim-badge">372 × 570 · CARD</div>
+          <span class="fr-edge fr-n" data-fr="n"></span>
+          <span class="fr-edge fr-s" data-fr="s"></span>
+          <span class="fr-edge fr-e" data-fr="e"></span>
+          <span class="fr-edge fr-w" data-fr="w"></span>
+          <span class="fr-node fr-tl" data-fr="tl"></span>
+          <span class="fr-node fr-tr" data-fr="tr"></span>
+          <span class="fr-node fr-bl" data-fr="bl"></span>
+          <span class="fr-node fr-br" data-fr="br"></span>
+        </div>
+        <div id="curveGallery" class="curve-gallery" aria-label="Galería interactiva 3D de 5 arquetipos UI">
+          <!-- 01 · EDITORIAL 2-SCREEN MUSIC APP (6 Adaptive Form Factors + SVG Morph + Cover Focus + Swipe Deck) -->
+          <article class="curve-panel ui-widget-panel w-music" data-slot="-3" data-widget="music" data-screen="player" data-filter="all" data-playing="false" data-track="0" data-liked="false" data-shuffle="false" data-repeat="off" data-cover-only="false" data-label="01 · Editorial Audio UI" data-tag="6 Formatos · Morph SVG · Onda Real">
+            <div class="wm-ambient" aria-hidden="true"></div>
+            <div class="w-inner wm-shell">
+              <!-- PURE COVER-ONLY AMBIENT VIEW (iOS 18 Progressive Blur + Editorial Inset Footer!) -->
+              <div class="wm-cover-focus" aria-hidden="true">
+                <img class="wm-cf-art" data-m-focus-art src="assets/album-cover-1.jpg" alt="" draggable="false" />
+                <div class="wm-cf-blur" aria-hidden="true"></div>
+                <button type="button" class="wm-cf-tap" data-w-ctrl="m-cover" aria-label="Volver a controles del reproductor"></button>
+                <button type="button" class="wm-top-ico wm-cf-close" data-w-ctrl="m-cover" aria-label="Salir de vista solo portada" title="Volver al reproductor">
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg>
+                </button>
+                <div class="wm-cf-scrim">
+                  <div class="wm-cf-top">
+                    <div class="wm-cf-meta">
+                      <strong data-m-cf-title>Midnight Velvet</strong>
+                      <span data-m-cf-artist>Soren Vale · 76 BPM</span>
+                    </div>
+                    <div class="wm-cf-actions">
+                      <button type="button" class="wm-like wm-cf-like" data-w-ctrl="m-like" aria-pressed="false" aria-label="Guardar pista en favoritos">
+                        <span class="wm-like-ring" aria-hidden="true"></span>
+                        <span class="wm-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                        <svg class="ico-h-off" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        <svg class="ico-h-on" width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                      </button>
+                      <button type="button" class="wm-play wm-cf-play" data-w-ctrl="m-play" aria-label="Reproducir Midnight Velvet">
+                        <svg class="wm-morph-ico" width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                          <path class="mp-a" d="M 7 5 L 13.5 8.75 L 13.5 15.25 L 7 19 Z"/>
+                          <path class="mp-b" d="M 13.4 8.7 L 19 12 L 19 12 L 13.4 15.3 Z"/>
+                        </svg>
+                      </button>
+                    </div>
+                  </div>
+                  <div class="wm-cf-track-wrap">
+                    <div class="wm-cf-track" data-w-m-scrub title="Arrastra o toca para adelantar">
+                      <span class="wm-cf-track-fill" data-m-edge-fill></span>
+                    </div>
+                    <div class="wm-cf-times">
+                      <span data-m-cur>00:00</span>
+                      <span data-m-dur>01:20</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="wm-screens">
+                <!-- SCREEN 1: BROWSE / BIBLIOTECA -->
+                <div class="wm-screen wm-screen-browse">
+                  <div class="wmb-head">
+                    <strong class="wmb-title">Browse</strong>
+                    <button type="button" class="wm-top-ico" data-w-ctrl="m-screen" data-val="player" aria-label="Ir a Now Playing" title="Ver reproductor">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><g transform="translate(-0.7 0.5)"><path d="M9.5 17.5V6l10.5-1.7v11.2"/><circle cx="6.8" cy="17.5" r="2.6"/><circle cx="17.3" cy="15.7" r="2.6"/></g></svg>
+                    </button>
+                  </div>
+
+                  <div class="wmb-pills" role="group" aria-label="Filtrar género">
+                    <button type="button" class="wmb-pill active" data-w-ctrl="m-filter" data-val="all">All</button>
+                    <button type="button" class="wmb-pill" data-w-ctrl="m-filter" data-val="chill">Chill</button>
+                    <button type="button" class="wmb-pill" data-w-ctrl="m-filter" data-val="ambient">Ambient</button>
+                    <button type="button" class="wmb-pill" data-w-ctrl="m-filter" data-val="deep">Deep</button>
+                  </div>
+
+                  <div class="wmb-lbl">Albums</div>
+                  <div class="wmb-albums">
+                    <button type="button" class="wmb-alb active" data-w-ctrl="m-pick" data-val="0" data-m-alb="0" data-genre="chill" aria-label="Midnight Velvet">
+                      <img src="assets/album-cover-1.jpg" alt="Midnight Velvet" draggable="false" />
+                    </button>
+                    <button type="button" class="wmb-alb" data-w-ctrl="m-pick" data-val="1" data-m-alb="1" data-genre="ambient" aria-label="Solar Drift">
+                      <img src="assets/album-cover-2.jpg" alt="Solar Drift" draggable="false" />
+                    </button>
+                    <button type="button" class="wmb-alb" data-w-ctrl="m-pick" data-val="2" data-m-alb="2" data-genre="deep" aria-label="Prism Nocturne">
+                      <img src="assets/album-cover-3.jpg" alt="Prism Nocturne" draggable="false" />
+                    </button>
+                  </div>
+
+                  <div class="wmb-lbl-row">
+                    <span class="wmb-lbl">Tracks</span>
+                    <span class="wmb-count" data-m-count>3 tracks</span>
+                  </div>
+                  <div class="wmb-tracks">
+                    <button type="button" class="wmb-row active" data-w-ctrl="m-pick" data-val="0" data-m-row="0" data-genre="chill">
+                      <img src="assets/album-cover-1.jpg" alt="" class="wmb-thumb" draggable="false" />
+                      <span class="wmb-rmeta"><strong>Midnight Velvet</strong><small>Soren Vale</small></span>
+                      <span class="wmb-rright"><i class="wmb-eq-mini"><span></span><span></span><span></span></i><em class="wmb-dur">01:20</em></span>
+                    </button>
+                    <button type="button" class="wmb-row" data-w-ctrl="m-pick" data-val="1" data-m-row="1" data-genre="ambient">
+                      <img src="assets/album-cover-2.jpg" alt="" class="wmb-thumb" draggable="false" />
+                      <span class="wmb-rmeta"><strong>Solar Drift</strong><small>Elena Vance</small></span>
+                      <span class="wmb-rright"><i class="wmb-eq-mini"><span></span><span></span><span></span></i><em class="wmb-dur">01:12</em></span>
+                    </button>
+                    <button type="button" class="wmb-row" data-w-ctrl="m-pick" data-val="2" data-m-row="2" data-genre="deep">
+                      <img src="assets/album-cover-3.jpg" alt="" class="wmb-thumb" draggable="false" />
+                      <span class="wmb-rmeta"><strong>Prism Nocturne</strong><small>Kaelen Voss</small></span>
+                      <span class="wmb-rright"><i class="wmb-eq-mini"><span></span><span></span><span></span></i><em class="wmb-dur">01:24</em></span>
+                    </button>
+                  </div>
+
+                  <!-- Floating Dark Frosted Glass Capsule Mini-Player with Subtle Progress Hairline -->
+                  <div class="wmb-mini-pill" data-w-ctrl="m-screen" data-val="player" title="Abrir Now Playing">
+                    <img class="wmb-mini-art" data-m-mini-art src="assets/album-cover-1.jpg" alt="" draggable="false" />
+                    <div class="wmb-mini-info">
+                      <strong data-m-mini-title>Midnight Velvet</strong>
+                      <span data-m-mini-artist>Soren Vale</span>
+                    </div>
+                    <button type="button" class="wmb-mini-play" data-w-ctrl="m-play" aria-label="Reproducir o pausar">
+                      <svg class="wm-morph-ico" width="12" height="12" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                        <path class="mp-a" d="M 7 5 L 13.5 8.75 L 13.5 15.25 L 7 19 Z"/>
+                        <path class="mp-b" d="M 13.4 8.7 L 19 12 L 19 12 L 13.4 15.3 Z"/>
+                      </svg>
+                    </button>
+                    <span class="wmb-mini-prog" aria-hidden="true"><i data-m-edge-fill></i></span>
+                  </div>
+                </div>
+
+                <!-- SCREEN 2: NOW PLAYING -->
+                <div class="wm-screen wm-screen-player">
+                  <div class="wm-top-bar">
+                    <button type="button" class="wm-top-ico" data-w-ctrl="m-screen" data-val="browse" aria-label="Volver a Biblioteca" title="Biblioteca">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9.5 6 5.5 6-5.5"/></svg>
+                    </button>
+                    <span class="wm-top-title">Now Playing</span>
+                    <button type="button" class="wm-top-ico wm-cover-btn" data-w-ctrl="m-cover" aria-pressed="false" aria-label="Ver solo portada" title="Expandir solo portada">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+                    </button>
+                  </div>
+
+                  <div class="wm-player-body">
+                    <!-- Tactile Swipeable Horizontal Cover Deck (Drag/Flick Left-Right or Click Center for Pure Cover View!) -->
+                    <div class="wm-deck-viewport" data-w-m-deck title="Desliza para cambiar o toca la portada para verla sola">
+                      <button type="button" class="wm-deck-card" data-m-deck="0" data-pos="0" data-val="0" aria-label="Midnight Velvet — tocar para ampliar portada">
+                        <img src="assets/album-cover-1.jpg" alt="Midnight Velvet" draggable="false" />
+                      </button>
+                      <button type="button" class="wm-deck-card" data-m-deck="1" data-pos="1" data-val="1" aria-label="Solar Drift">
+                        <img src="assets/album-cover-2.jpg" alt="Solar Drift" draggable="false" />
+                      </button>
+                      <button type="button" class="wm-deck-card" data-m-deck="2" data-pos="-1" data-val="2" aria-label="Prism Nocturne">
+                        <img src="assets/album-cover-3.jpg" alt="Prism Nocturne" draggable="false" />
+                      </button>
+                    </div>
+
+                    <div class="wm-meta-col">
+                      <div class="wm-head-row">
+                        <div class="wm-info" data-m-info>
+                          <strong class="wm-title" data-m-title>Midnight Velvet</strong>
+                          <span class="wm-artist" data-m-artist>Soren Vale · 76 BPM</span>
+                        </div>
+                        <button type="button" class="wm-like" data-w-ctrl="m-like" aria-pressed="false" aria-label="Guardar pista en favoritos">
+                          <span class="wm-like-ring" aria-hidden="true"></span>
+                          <span class="wm-sparks" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span>
+                          <svg class="ico-h-off" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                          <svg class="ico-h-on" width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg>
+                        </button>
+                      </div>
+
+                      <!-- True Fixed Song Acoustic Waveform + Rauno Feedback-First Hover Lift & Live Scrub Time Tooltip -->
+                      <div class="wm-wave-block">
+                        <span class="wm-scrub-tip" data-m-tip aria-hidden="true">00:00</span>
+                        <div class="wm-wave" data-w-m-scrub data-m-wave title="Arrastra o toca para adelantar la canción"></div>
+                        <div class="wm-time-foot">
+                          <span class="wm-t" data-m-cur>00:00</span>
+                          <span class="wm-t" data-m-dur>01:20</span>
+                        </div>
+                      </div>
+
+                      <div class="wm-controls">
+                        <button type="button" class="wm-sub-btn wm-shuf-btn" data-w-ctrl="m-shuffle" aria-pressed="false" aria-label="Shuffle">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m18 14 4 4-4 4"/><path d="m18 2 4 4-4 4"/><path d="M2 18h1.973a4 4 0 0 0 3.3-1.7l5.454-8.6a4 4 0 0 1 3.3-1.7H22"/><path d="M2 6h1.972a4 4 0 0 1 3.6 2.2"/><path d="M22 18h-6.041a4 4 0 0 1-3.3-1.8l-.359-.45"/></svg>
+                        </button>
+                        <button type="button" class="wm-btn wm-prev-btn" data-w-ctrl="m-step" data-val="-1" aria-label="Previous track">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M6 6h2v12H6zm3.5 6 8.5 6V6z"/></svg>
+                        </button>
+                        <button type="button" class="wm-play" data-w-ctrl="m-play" aria-label="Play Midnight Velvet">
+                          <span class="wm-play-ring" aria-hidden="true"></span>
+                          <svg class="wm-morph-ico" width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                            <path class="mp-a" d="M 7 5 L 13.5 8.75 L 13.5 15.25 L 7 19 Z"/>
+                            <path class="mp-b" d="M 13.4 8.7 L 19 12 L 19 12 L 13.4 15.3 Z"/>
+                          </svg>
+                        </button>
+                        <button type="button" class="wm-btn wm-next-btn" data-w-ctrl="m-step" data-val="1" aria-label="Next track">
+                          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M16 6h2v12h-2zM6 18l8.5-6L6 6z"/></svg>
+                        </button>
+                        <button type="button" class="wm-sub-btn wm-rep-btn" data-w-ctrl="m-repeat" aria-pressed="false" aria-label="Repeat off">
+                          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m17 2 4 4-4 4"/><path d="M3 11v-1a4 4 0 0 1 4-4h14"/><path d="m7 22-4-4 4-4"/><path d="M21 13v1a4 4 0 0 1-4 4H3"/></svg>
+                          <span class="wm-rep-one" aria-hidden="true">1</span>
+                        </button>
+                      </div>
+
+                      <div class="wm-foot-row">
+                        <button type="button" class="wm-bib-pill" data-w-ctrl="m-step" data-val="1" data-m-upnext title="Jump to next track">
+                          <span class="wm-up-k" data-m-upk>Up Next</span>
+                          <span class="wm-up-dot" aria-hidden="true">·</span>
+                          <span class="wm-up-v" data-m-upv>Solar Drift</span>
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Adaptive Scrubbable Bottom Hairline Progress Bar (Active in Dynamic Island / Compact Bar / Square MiniPlayer) -->
+                  <div class="wm-edge-prog" data-w-m-scrub title="Arrastra o toca para adelantar">
+                    <span class="wm-edge-fill" data-m-edge-fill></span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- 04 (INITIAL CENTER HERO!) · SMART CLIMATE (R2-A Precision Thermal Ruler · Bone Paper #F2F0EB + Rising Watercolor Atmosphere) -->
+          <article class="curve-panel ui-widget-panel w-dial" data-slot="0" data-widget="dial" data-screen="control" data-mode="eco" data-zone="eco" data-temp="21" data-on="true" data-eco-night="true" data-label="02 · Smart Climate" data-tag="Regla Vernier · Atmósfera viva · Multi-zona">
+            <!-- Rising Organic Watercolor Thermal Mist (Zero AI rings, Zero snow/ember clichés) -->
+            <div class="wd-mist" aria-hidden="true"></div>
+
+            <div class="w-inner wd-inner">
+              <div class="wd-panes">
+                <!-- PANE 1: ATMOSPHERIC VERNIER CONTROLLER -->
+                <section class="wd-pane wd-pane-ctrl" aria-label="Control de clima por habitación">
+                  <!-- Top Room + House Location Header (Single entry to Zonas) -->
+                  <header class="wd-head">
+                    <button type="button" class="wd-room-btn" data-w-ctrl="dial-screen" data-val="zones" aria-label="Abrir zonas de la casa">
+                      <span class="wd-room-name" data-dial-room>Sala Principal</span>
+                      <span class="wd-room-chev" aria-hidden="true">⌄</span>
+                    </button>
+                    <div class="wd-loc" data-dial-loc>Casa · Planta 2 · Santo Domingo</div>
+                  </header>
+
+                  <!-- Hero Ultra-Light Architectural Readout -->
+                  <div class="wd-hero">
+                    <div class="wd-state-lbl" data-dial-sub>Eco · Brisa serena</div>
+                    <div class="wd-temp" data-dial-temp>21°</div>
+                    <div class="wd-amb" data-dial-amb>Actual 22° · 48% HR</div>
+                  </div>
+
+                  <!-- Center Tactile Braun/Leica Vernier Thermal Ruler (Linear Drag + Wheel + −/+) -->
+                  <div class="wd-ruler-card">
+                    <div class="wd-ruler-main">
+                      <button type="button" class="wd-step" data-w-ctrl="dial-step" data-val="-1" aria-label="Bajar 1 grado">
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                      </button>
+                      <div class="wd-ruler-track" data-w-dial-drag role="slider" tabindex="0" aria-label="Regla térmica de temperatura" aria-valuemin="16" aria-valuemax="30" aria-valuenow="21" aria-valuetext="21 grados">
+                        <div class="wd-ticks-row" data-dial-ticks aria-hidden="true"></div>
+                        <span class="wd-delta-bar" data-dial-delta aria-hidden="true"></span>
+                        <span class="wd-amb-pin" data-dial-amb-pin aria-hidden="true"></span>
+                        <span class="wd-needle" data-dial-needle aria-hidden="true"></span>
+                        <div class="wd-scale-nums" aria-hidden="true">
+                          <span style="left:0%">16°</span>
+                          <span style="left:28.57%">20°</span>
+                          <span style="left:57.14%">24°</span>
+                          <span style="left:85.71%">28°</span>
+                          <span style="left:100%">30°</span>
+                        </div>
+                      </div>
+                      <button type="button" class="wd-step" data-w-ctrl="dial-step" data-val="1" aria-label="Subir 1 grado">
+                        <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                      </button>
+                    </div>
+                    <div class="wd-ruler-foot">
+                      <span data-dial-obj>Objetivo <strong>21°</strong></span>
+                      <span data-dial-diff>Ambiente 22° · Δ −1°</span>
+                    </div>
+                  </div>
+
+                  <!-- Secondary Thermal Mode Pill (Reference slot: Frío · Eco · Calor) -->
+                  <div class="wd-modes" role="group" aria-label="Modo térmico">
+                    <button type="button" class="wd-m" data-w-ctrl="dial-mode" data-val="cool">Frío</button>
+                    <button type="button" class="wd-m active" data-w-ctrl="dial-mode" data-val="eco">Eco</button>
+                    <button type="button" class="wd-m" data-w-ctrl="dial-mode" data-val="heat">Calor</button>
+                  </div>
+
+                  <!-- Compact Square / Bar Stepper Capsule (Surfaced in 240x240 & Compact Bars) -->
+                  <div class="wd-mini-bar">
+                    <button type="button" class="wd-mb-step" data-w-ctrl="dial-step" data-val="-1" aria-label="Bajar 1 grado">
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                    </button>
+                    <button type="button" class="wd-mb-mode" data-w-ctrl="dial-cycle-mode" data-dial-mb-mode>Eco</button>
+                    <button type="button" class="wd-mb-step" data-w-ctrl="dial-step" data-val="1" aria-label="Subir 1 grado">
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                    </button>
+                  </div>
+
+                  <!-- Bottom Frosted Glass Power Circle over Rising Watercolor Mist -->
+                  <div class="wd-bot-fog">
+                    <button type="button" class="wd-fog-btn" data-w-ctrl="dial-pwr" aria-label="Encender o poner clima en reposo" aria-pressed="true">
+                      <svg class="wd-fog-ico wd-ico-breeze" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M4 10c2.2-1.6 4.6-1.6 6.8 0s4.6 1.6 6.8 0M4 14.5c2.2-1.6 4.6-1.6 6.8 0s4.6 1.6 6.8 0" /></svg>
+                      <svg class="wd-fog-ico wd-ico-pwr" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10" /><path d="M18.4 6.6a9 9 0 1 1-12.77.04" /></svg>
+                    </button>
+                    <div class="wd-fog-lbl" data-dial-fog-lbl>Clima activo · 12 min</div>
+                  </div>
+
+                  <!-- Floating Inset Progress Track (?v=44 Rule #9: Shown in Island/Bar/Square) -->
+                  <div class="wd-edge-prog" aria-hidden="true"><span class="wd-edge-fill" data-dial-edge-fill></span></div>
+                </section>
+
+                <!-- PANE 2: ZONAS DE LA CASA + HORARIO ECO NOCTURNO (Full screen on zones + Live Right 46% in Split Desktop!) -->
+                <section class="wd-pane wd-pane-zones" aria-label="Zonas de la casa">
+                  <header class="wd-head wd-z-head">
+                    <button type="button" class="wd-room-btn" data-w-ctrl="dial-screen" data-val="control" aria-label="Volver al controlador">
+                      <span class="wd-room-name">Zonas de la Casa</span>
+                      <span class="wd-room-chev" aria-hidden="true">⌃</span>
+                    </button>
+                    <div class="wd-loc">Casa · 3 habitaciones · Santo Domingo</div>
+                  </header>
+
+                  <div class="wd-z-list" data-dial-zlist></div>
+
+                  <button type="button" class="wd-eco-row" data-w-ctrl="dial-eco-night" role="switch" aria-checked="true">
+                    <span class="wd-eco-copy">
+                      <strong>Horario Eco Nocturno</strong>
+                      <small>Todos los días · 23:00 → 19°</small>
+                    </span>
+                    <span class="wd-eco-sw" aria-hidden="true"><i></i></span>
+                  </button>
+
+                  <div class="wd-bot-fog wd-z-bot">
+                    <button type="button" class="wd-fog-btn" data-w-ctrl="dial-screen" data-val="control" aria-label="Volver a habitación">
+                      <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5m6 6-6-6 6-6" /></svg>
+                    </button>
+                    <div class="wd-fog-lbl" data-dial-back-lbl>Volver a Sala Principal</div>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </article>
+
+          <!-- 05 · BOOKING + STAY PASS (R2 Warm Sand Hospitality · Real Photography · 0-CLS Warm Skeleton · Perforated Stay Pass) -->
+          <article class="curve-panel ui-widget-panel w-booking" data-slot="1" data-widget="booking" data-screen="listing" data-loading="false" data-photo="0" data-liked="false" data-nights="2" data-guests="2" data-booked="false" data-nfc="false" data-label="03 · Booking + Stay Pass" data-tag="Warm Sand · 0-CLS Skeleton · Stay Pass">
+            <div class="w-inner wb-inner">
+              <div class="wb-panes">
+                <!-- PANE 1: WARM SAND LISTING + ORGANIC 0-CLS SKELETON -->
+                <section class="wb-pane wb-pane-listing" aria-label="Reserva Villa Coral Suite">
+                  <!-- Real Sunlit Villa Photo Carousel + 7-Stop Exponential Scrim -->
+                  <div class="wb-photo" data-bk-photo>
+                    <img class="wb-photo-img" data-bk-img src="assets/villa-coral-1.jpg" alt="Villa Coral Suite Cap Cana" draggable="false" />
+                    <div class="wb-photo-scrim" aria-hidden="true"></div>
+                    <div class="wb-sk-overlay wb-sk-photo" aria-hidden="true"></div>
+
+                    <div class="wb-photo-top">
+                      <span class="wb-rating">★ 4.94</span>
+                      <button type="button" class="wb-heart" data-w-ctrl="bk-like" aria-label="Guardar en favoritos" aria-pressed="false">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z" /></svg>
+                      </button>
+                    </div>
+
+                    <div class="wb-photo-mid">
+                      <button type="button" class="wb-pnav" data-w-ctrl="bk-photo" data-val="-1" aria-label="Foto anterior">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
+                      </button>
+                      <button type="button" class="wb-pnav" data-w-ctrl="bk-photo" data-val="1" aria-label="Siguiente foto">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
+                      </button>
+                    </div>
+
+                    <div class="wb-photo-bot">
+                      <span class="wb-loc" data-bk-plabel>Terraza Mar · Cap Cana</span>
+                      <span class="wb-pdots" data-bk-pdots><i class="active"></i><i></i><i></i></span>
+                    </div>
+                  </div>
+
+                  <!-- Listing Info & Controls -->
+                  <div class="wb-meta-wrap">
+                    <div class="wb-info-row">
+                      <div class="wb-title-col">
+                        <div class="wb-title">Villa Coral Suite</div>
+                        <div class="wb-sub" data-bk-tax>14–16 Nov · Incl. 12% imp.</div>
+                        <div class="wb-island-sub" data-bk-isub>$414 · 2n</div>
+                      </div>
+                      <div class="wb-guests" aria-label="Huéspedes">
+                        <button type="button" class="wb-gbtn" data-w-ctrl="bk-guests" data-val="-1" aria-label="Menos huéspedes">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M5 12h14"/></svg>
+                        </button>
+                        <span data-bk-gval>2</span>
+                        <button type="button" class="wb-gbtn" data-w-ctrl="bk-guests" data-val="1" aria-label="Más huéspedes">
+                          <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>
+                        </button>
+                      </div>
+                    </div>
+
+                    <div class="wb-nights" role="group" aria-label="Elegir noches">
+                      <button type="button" class="wb-n active" data-w-ctrl="bk-nights" data-val="2"><span class="wb-n-spin" aria-hidden="true"></span><span class="wb-n-full">2 noches</span><span class="wb-n-short">2n</span></button>
+                      <button type="button" class="wb-n" data-w-ctrl="bk-nights" data-val="3"><span class="wb-n-spin" aria-hidden="true"></span><span class="wb-n-full">3 noches</span><span class="wb-n-short">3n</span></button>
+                      <button type="button" class="wb-n" data-w-ctrl="bk-nights" data-val="5"><span class="wb-n-spin" aria-hidden="true"></span><span class="wb-n-full">5 noches</span><span class="wb-n-short">5n</span></button>
+                    </div>
+                  </div>
+
+                  <!-- Footer Price + Primary Crimson CTA -->
+                  <div class="wb-foot">
+                    <div class="wb-price">
+                      <strong data-bk-total>$414</strong>
+                      <span data-bk-total-lbl> total</span>
+                    </div>
+                    <button type="button" class="wb-pass-chip" data-w-ctrl="bk-screen" data-val="pass">Ver pase</button>
+                    <button type="button" class="wb-cta" data-w-ctrl="bk-book" data-bk-cta>Reservar</button>
+                    <button type="button" class="wb-island-go" data-w-ctrl="bk-book" aria-label="Reservar Villa Coral">→</button>
+                  </div>
+                </section>
+
+                <!-- PANE 2: PAPER STAY PASS CONFIRMADO (Full screen on pass + Live Right 49% in Split Desktop!) -->
+                <section class="wb-pane wb-pane-pass" aria-label="Pase de estancia confirmado">
+                  <div class="wb-pass-top">
+                    <div class="wb-pass-thumb">
+                      <img src="assets/villa-coral-1.jpg" alt="Miniatura Villa Coral" draggable="false" />
+                    </div>
+                    <div class="wb-pass-head-copy">
+                      <strong>Villa Coral Suite</strong>
+                      <small>Cap Cana · RD</small>
+                    </div>
+                    <button type="button" class="wb-pass-back" data-w-ctrl="bk-screen" data-val="listing" aria-label="Volver al alojamiento">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="6 9 12 15 18 9" /></svg>
+                    </button>
+                  </div>
+
+                  <div class="wb-pass-perf" aria-hidden="true"><span></span></div>
+
+                  <div class="wb-stamp-row">
+                    <span class="wb-pass-kicker">STAY PASS · CAP CANA</span>
+                    <span class="wb-ink-stamp" data-bk-stamp>VISTA PREVIA</span>
+                  </div>
+
+                  <div class="wb-dates-grid">
+                    <div class="wb-date-col">
+                      <span class="wb-micro">CHECK-IN</span>
+                      <strong>14 NOV</strong>
+                      <small>15:00</small>
+                    </div>
+                    <span class="wb-date-arrow" aria-hidden="true">→</span>
+                    <div class="wb-date-col is-r">
+                      <span class="wb-micro">CHECK-OUT</span>
+                      <strong data-bk-checkout>16 NOV</strong>
+                      <small>11:00</small>
+                    </div>
+                  </div>
+
+                  <div class="wb-pass-div" aria-hidden="true"></div>
+
+                  <div class="wb-pass-meta3">
+                    <div><span class="wb-micro">CÓDIGO</span><strong data-bk-code>VC-8492</strong></div>
+                    <div><span class="wb-micro">HUÉSPEDES</span><strong data-bk-pg>2</strong></div>
+                    <div><span class="wb-micro">TOTAL</span><strong data-bk-ptot>$414</strong></div>
+                  </div>
+
+                  <div class="wb-pass-details">
+                    <div class="wb-pass-drow"><span>Suite</span><strong>Terraza Mar · Planta 2</strong></div>
+                    <div class="wb-pass-drow"><span>Acceso</span><strong data-bk-access>Incluido al confirmar</strong></div>
+                    <div class="wb-pass-drow"><span>Cancelación</span><strong class="is-ok">Gratis hasta 12 Nov</strong></div>
+                  </div>
+
+                  <div class="wb-pass-foot">
+                    <svg class="wb-barcode" viewBox="0 0 112 24" shape-rendering="crispEdges" aria-hidden="true">
+                      <rect x="0" y="0" width="2" height="24"/><rect x="4" y="0" width="1" height="24"/><rect x="7" y="0" width="3" height="24"/>
+                      <rect x="12" y="0" width="1" height="24"/><rect x="15" y="0" width="2" height="24"/><rect x="20" y="0" width="1" height="24"/>
+                      <rect x="23" y="0" width="3" height="24"/><rect x="28" y="0" width="2" height="24"/><rect x="33" y="0" width="1" height="24"/>
+                      <rect x="36" y="0" width="2" height="24"/><rect x="41" y="0" width="3" height="24"/><rect x="46" y="0" width="1" height="24"/>
+                      <rect x="50" y="0" width="2" height="24"/><rect x="54" y="0" width="1" height="24"/><rect x="58" y="0" width="3" height="24"/>
+                      <rect x="63" y="0" width="2" height="24"/><rect x="68" y="0" width="1" height="24"/><rect x="72" y="0" width="2" height="24"/>
+                      <rect x="77" y="0" width="3" height="24"/><rect x="82" y="0" width="1" height="24"/><rect x="86" y="0" width="2" height="24"/>
+                      <rect x="91" y="0" width="1" height="24"/><rect x="95" y="0" width="3" height="24"/><rect x="100" y="0" width="2" height="24"/>
+                      <rect x="105" y="0" width="1" height="24"/><rect x="109" y="0" width="3" height="24"/>
+                    </svg>
+                    <button type="button" class="wb-nfc-pill" data-w-ctrl="bk-nfc" aria-pressed="false">
+                      <span class="wb-nfc-dot" aria-hidden="true"></span>
+                      <span data-bk-nfc-lbl>Llave digital · Lista</span>
+                    </button>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </article>
+
+          <!-- 06 · GRÁFICA SCRUB & FX (R2 Swiss Porcelain Light · Mercury × Stripe × Wise · 1:1 ViewBox Spline · 6.8px Optical Privacy) -->
+          <article class="curve-panel ui-widget-panel w-fintech-light" data-slot="2" data-widget="fx" data-screen="chart" data-cur="USD" data-tf="1M" data-hidden="false" data-neg="false" data-scrubbing="false" data-label="04 · Gráfica Scrub &amp; FX" data-tag="Scrub 1:1 · Blur 6.8px · Conversor FX">
+            <div class="w-inner wfx-inner">
+              <div class="wfx-panes">
+                <!-- PANE 1: SWISS PORCELAIN SCRUB CHART -->
+                <section class="wfx-pane wfx-pane-chart" aria-label="Tesorería y gráfica FX">
+                  <header class="wfx-top">
+                    <button type="button" class="wfx-acct-pill" data-w-ctrl="fx-cycle-cur" aria-label="Cambiar divisa de cuenta">
+                      <span class="wfx-acct-dot" aria-hidden="true"></span>
+                      <span class="wfx-acct-pre">Treasury ·</span>
+                      <strong data-fx-cur-lbl>USD</strong>
+                    </button>
+                    <button type="button" class="wfx-eye-btn" data-w-ctrl="fx-hide" aria-label="Ocultar o revelar saldo" aria-pressed="false">
+                      <svg class="wfx-ico-eye" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
+                      <svg class="wfx-ico-eye-off" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" /><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" /><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" /><line x1="2" y1="2" x2="22" y2="22" /></svg>
+                    </button>
+                  </header>
+
+                  <div class="wfx-hero">
+                    <button type="button" class="wfx-ts-btn" data-w-ctrl="fx-unhide" data-fx-ts>HOY · 26 NOV · 14:30</button>
+                    <div class="wfx-bal-row">
+                      <div class="wfx-amount" data-fx-amount><span data-fx-int>$56,475</span><span class="wfx-cents" data-fx-cents>.80</span></div>
+                      <span class="wfx-delta" data-fx-delta>↗ +4.67% · +$2,519.00</span>
+                    </div>
+                  </div>
+
+                  <!-- White Porcelain Chart Surface + Dynamic 1:1 SVG ViewBox -->
+                  <div class="wfx-chart-card">
+                    <div class="wfx-chart-box" data-w-fx-scrub title="Pasa el cursor o arrastra para inspeccionar puntos">
+                      <div class="wfx-tip" data-fx-tip aria-hidden="true">
+                        <strong data-fx-tip-val>$55,120.40</strong><span class="wfx-tip-dt" data-fx-tip-dt> · 19 Nov</span>
+                      </div>
+                      <div class="wfx-bounds" aria-hidden="true">
+                        <span data-fx-bmax></span>
+                        <span data-fx-bmin></span>
+                      </div>
+                      <svg class="wfx-spark" data-fx-svg viewBox="0 0 210 100" fill="none" aria-hidden="true">
+                        <defs>
+                          <linearGradient id="wfxGradPos" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#047857" stop-opacity="0.16" />
+                            <stop offset="100%" stop-color="#047857" stop-opacity="0" />
+                          </linearGradient>
+                          <linearGradient id="wfxGradNeg" x1="0" y1="0" x2="0" y2="1">
+                            <stop offset="0%" stop-color="#B91C1C" stop-opacity="0.16" />
+                            <stop offset="100%" stop-color="#B91C1C" stop-opacity="0" />
+                          </linearGradient>
+                          <clipPath id="wfxClipPast">
+                            <rect data-fx-clip-rect x="0" y="0" width="210" height="100" />
+                          </clipPath>
+                        </defs>
+                        <line class="wfx-base" data-fx-base x1="0" y1="80" x2="210" y2="80" stroke="rgba(15,17,23,0.12)" stroke-width="1" stroke-dasharray="2.5 3" />
+                        <path class="wfx-area" data-fx-area d="" fill="url(#wfxGradPos)" />
+                        <path class="wfx-line-rest" data-fx-line-rest d="" stroke="rgba(15,17,23,0.22)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" />
+                        <path class="wfx-line-past" data-fx-line-past d="" clip-path="url(#wfxClipPast)" stroke="#047857" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" />
+                        <line class="wfx-cross" data-fx-cross-v x1="200" y1="18" x2="200" y2="92" stroke="rgba(15,17,23,0.22)" stroke-width="1" stroke-dasharray="2.5 2.5" opacity="0" />
+                        <line class="wfx-cross" data-fx-cross-h x1="0" y1="40" x2="210" y2="40" stroke="rgba(15,17,23,0.14)" stroke-width="1" stroke-dasharray="2.5 2.5" opacity="0" />
+                        <circle class="wfx-ring" data-fx-ring cx="200" cy="40" r="6.2" fill="none" stroke="rgba(15,17,23,0.12)" stroke-width="1" />
+                        <circle class="wfx-dot" data-fx-dot cx="200" cy="40" r="4" fill="#047857" stroke="#ffffff" stroke-width="2.2" />
+                      </svg>
+                    </div>
+                    <div class="wfx-tf-row" role="group" aria-label="Rango temporal">
+                      <button type="button" class="wfx-tf" data-w-ctrl="fx-tf" data-val="1D">1D</button>
+                      <button type="button" class="wfx-tf" data-w-ctrl="fx-tf" data-val="1W">1W</button>
+                      <button type="button" class="wfx-tf active" data-w-ctrl="fx-tf" data-val="1M">1M</button>
+                      <button type="button" class="wfx-tf" data-w-ctrl="fx-tf" data-val="1Y">1Y</button>
+                    </div>
+                  </div>
+
+                  <!-- Multi-Currency Selector -->
+                  <div class="wfx-cur-tabs" role="group" aria-label="Divisa principal">
+                    <button type="button" class="wfx-cur-tab active" data-w-ctrl="fx" data-val="USD">USD</button>
+                    <button type="button" class="wfx-cur-tab" data-w-ctrl="fx" data-val="EUR">EUR</button>
+                    <button type="button" class="wfx-cur-tab" data-w-ctrl="fx" data-val="GBP">GBP</button>
+                  </div>
+
+                  <!-- Single Unambiguous Footer Entry to Screen 2 -->
+                  <button type="button" class="wfx-foot-btn" data-w-ctrl="fx-screen" data-val="convert">
+                    <span class="wfx-foot-rate" data-fx-rate>1 USD = 0.92 EUR</span>
+                    <strong class="wfx-foot-cta">Conversor FX →</strong>
+                  </button>
+
+                  <!-- Compact Bar / Strip Right Controls (Hidden in standard card, surfaced in <=195px bars!) -->
+                  <div class="wfx-bar-right">
+                    <button type="button" class="wfx-bar-cur" data-w-ctrl="fx-cycle-cur">
+                      <span class="wfx-acct-dot" aria-hidden="true"></span>
+                      <strong data-fx-bar-cur>USD</strong>
+                    </button>
+                    <button type="button" class="wfx-eye-btn wfx-bar-eye" data-w-ctrl="fx-hide" aria-label="Privacidad" aria-pressed="false">
+                      <svg class="wfx-ico-eye" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12z" /><circle cx="12" cy="12" r="3" /></svg>
+                      <svg class="wfx-ico-eye-off" width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9.88 9.88a3 3 0 1 0 4.24 4.24" /><path d="M10.73 5.08A10.43 10.43 0 0 1 12 5c7 0 10 7 10 7a13.16 13.16 0 0 1-1.67 2.68" /><path d="M6.61 6.61A13.526 13.526 0 0 0 2 12s3 7 10 7a9.74 9.74 0 0 0 5.39-1.61" /><line x1="2" y1="2" x2="22" y2="22" /></svg>
+                    </button>
+                  </div>
+
+                  <!-- Floating Inset Progress Bar (?v=44 Rule #9: Shown in Island & Compact Bars) -->
+                  <div class="wfx-edge-prog" aria-hidden="true"><span class="wfx-edge-fill" data-fx-edge-fill></span></div>
+                </section>
+
+                <!-- PANE 2: CONVERSOR & FX + CUENTAS MULTI-DIVISA (100% Español · Live Right 44% in Split Desktop!) -->
+                <section class="wfx-pane wfx-pane-conv" aria-label="Conversor de divisas y cuentas multi-divisa">
+                  <header class="wfx-conv-top">
+                    <button type="button" class="wfx-back-btn" data-w-ctrl="fx-screen" data-val="chart" aria-label="Volver a la gráfica">
+                      <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5m6 6-6-6 6-6"/></svg>
+                    </button>
+                    <strong class="wfx-conv-title">Conversor &amp; FX</strong>
+                    <span class="wfx-live-pill"><i></i>En vivo</span>
+                  </header>
+
+                  <div class="wfx-conv-card">
+                    <div class="wfx-conv-meta">
+                      <span>Envías</span>
+                      <div class="wfx-presets" role="group" aria-label="Montos rápidos">
+                        <button type="button" class="wfx-pre" data-w-ctrl="fx-amt" data-val="1000">$1k</button>
+                        <button type="button" class="wfx-pre active" data-w-ctrl="fx-amt" data-val="10000">$10k</button>
+                        <button type="button" class="wfx-pre" data-w-ctrl="fx-amt" data-val="50000">$50k</button>
+                      </div>
+                    </div>
+                    <div class="wfx-conv-val-row">
+                      <button type="button" class="wfx-ccy-chip" data-w-ctrl="fx-from" aria-label="Cambiar divisa de origen">
+                        <span class="wfx-ccy-ico is-dark" data-fx-from-sym>$</span>
+                        <strong data-fx-from-code>USD</strong>
+                      </button>
+                      <strong class="wfx-conv-num" data-fx-from-val>$10,000.00</strong>
+                    </div>
+
+                    <div class="wfx-conv-div">
+                      <button type="button" class="wfx-swap-btn" data-w-ctrl="fx-swap" aria-label="Intercambiar divisas">
+                        <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 15 5 5 5-5"/><path d="m7 9 5-5 5 5"/></svg>
+                      </button>
+                    </div>
+
+                    <div class="wfx-conv-meta">
+                      <span>Recibes</span>
+                      <span class="wfx-conv-inst">Liquidación instantánea</span>
+                    </div>
+                    <div class="wfx-conv-val-row">
+                      <button type="button" class="wfx-ccy-chip" data-w-ctrl="fx-to" aria-label="Cambiar divisa de destino">
+                        <span class="wfx-ccy-ico is-em" data-fx-to-sym>€</span>
+                        <strong data-fx-to-code>EUR</strong>
+                      </button>
+                      <strong class="wfx-conv-num" data-fx-to-val>€9,200.00</strong>
+                    </div>
+
+                    <div class="wfx-conv-foot">
+                      <span data-fx-conv-rate>1 USD = 0.9200 EUR · Interbancario</span>
+                      <strong class="is-ok">0% comisión</strong>
+                    </div>
+                  </div>
+
+                  <!-- Exact Reconciled Multi-Currency Vaults (58% + 27% + 15% = 100% = $56,475.80) -->
+                  <div class="wfx-vaults">
+                    <div class="wfx-v-head">
+                      <span>CUENTAS MULTI-DIVISA</span>
+                      <strong data-fx-vtotal>Total $56,475.80</strong>
+                    </div>
+                    <div class="wfx-v-list">
+                      <button type="button" class="wfx-v-row active" data-w-ctrl="fx" data-val="USD">
+                        <div class="wfx-v-top">
+                          <span class="wfx-v-name"><strong>USD</strong> · Treasury</span>
+                          <strong class="wfx-v-amt">$32,755.96</strong>
+                        </div>
+                        <div class="wfx-v-bar-row">
+                          <span class="wfx-v-track"><i style="width: 58%; background: #047857;"></i></span>
+                          <span class="wfx-v-pct">58%</span>
+                        </div>
+                      </button>
+                      <button type="button" class="wfx-v-row" data-w-ctrl="fx" data-val="EUR">
+                        <div class="wfx-v-top">
+                          <span class="wfx-v-name"><strong>EUR</strong> · SEPA Pro</span>
+                          <strong class="wfx-v-amt">€14,028.59</strong>
+                        </div>
+                        <div class="wfx-v-bar-row">
+                          <span class="wfx-v-track"><i style="width: 27%; background: #059669;"></i></span>
+                          <span class="wfx-v-pct">27%</span>
+                        </div>
+                      </button>
+                      <button type="button" class="wfx-v-row" data-w-ctrl="fx" data-val="GBP">
+                        <div class="wfx-v-top">
+                          <span class="wfx-v-name"><strong>GBP</strong> · Faster Pay</span>
+                          <strong class="wfx-v-amt">£6,692.38</strong>
+                        </div>
+                        <div class="wfx-v-bar-row">
+                          <span class="wfx-v-track"><i style="width: 15%; background: #475569;"></i></span>
+                          <span class="wfx-v-pct">15%</span>
+                        </div>
+                      </button>
+                    </div>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </article>
+
+          <!-- 07 · FIGMA TOKENS & X-RAY (R2-B Swiss Specimen & Live Contrast Lab · Paper-First · Auto-Ink WCAG · CSS/JSON/Figma Exporter) -->
+          <article class="curve-panel ui-widget-panel w-tokens-dark" data-slot="3" data-widget="tokens" data-screen="lab" data-theme="light" data-rad="12" data-accent="amber" data-status="ready" data-spec="true" data-autoink="true" data-fmt="css" data-label="05 · Figma Tokens &amp; X-Ray" data-tag="Specimen · Auto-Ink WCAG · Export CSS/JSON">
+            <div class="w-inner wtk-inner">
+              <div class="wtk-panes">
+                <!-- PANE 1: SWISS SPECIMEN + LIVE sRGB CONTRAST LAB -->
+                <section class="wtk-pane wtk-pane-lab" aria-label="Laboratorio de tokens y contraste WCAG">
+                  <!-- Top Swiss Header -->
+                  <header class="wtk-top">
+                    <span class="wtk-brand">
+                      <i class="wtk-brand-sq" aria-hidden="true"></i>
+                      <strong>TOKEN LAB</strong>
+                    </span>
+                    <div class="wtk-theme-tabs" role="group" aria-label="Tema de tokens">
+                      <button type="button" class="wtk-th-btn active" data-w-ctrl="tk-theme" data-val="light">Paper</button>
+                      <button type="button" class="wtk-th-btn" data-w-ctrl="tk-theme" data-val="dark">Dark</button>
+                      <button type="button" class="wtk-th-btn" data-w-ctrl="tk-theme" data-val="hc">HC</button>
+                    </div>
+                  </header>
+
+                  <!-- Compact Strip / Island Header & Ratio Pill (Hidden in standard card, shown in <=195px bars!) -->
+                  <div class="wtk-island-top">
+                    <span class="wtk-aa-tile" data-tk-aa-tile>Aa</span>
+                    <div class="wtk-isl-copy">
+                      <strong data-tk-isl-ratio>6.18:1</strong>
+                      <small data-tk-isl-sub>Auto-Ink</small>
+                    </div>
+                    <span class="wtk-grade-pill is-pass" data-tk-isl-grade>AA</span>
+                  </div>
+
+                  <!-- Block 1: Live Specimen Card + Real Dynamic X-Ray Redlines -->
+                  <div class="wtk-spec-block">
+                    <div class="wtk-sub-bar">
+                      <span class="wtk-micro">SPECIMEN · ACTIONCARD</span>
+                      <button type="button" class="wtk-spec-btn" data-w-ctrl="tk-spec" aria-label="Alternar cotas Figma SPEC" aria-pressed="true">
+                        <i aria-hidden="true"></i><span>SPEC ⊞</span>
+                      </button>
+                    </div>
+
+                    <div class="wtk-specimen" data-tk-specimen>
+                      <span class="wtk-xray xt-pad" aria-hidden="true">p: 12</span>
+                      <span class="wtk-xray xt-rad" data-tk-xrad aria-hidden="true">r: 12</span>
+                      <span class="wtk-xray xt-gap" aria-hidden="true">gap: 10</span>
+
+                      <div class="wtk-sp-head">
+                        <div class="wtk-sp-copy">
+                          <strong>Release v2.4</strong>
+                          <small data-tk-sp-sub>Design System · Auto-Ink</small>
+                        </div>
+                        <button type="button" class="wtk-status-pill is-ready" data-w-ctrl="tk-status" data-tk-pill aria-label="Cambiar estado de componente">• Ready</button>
+                      </div>
+
+                      <div class="wtk-sp-actions">
+                        <button type="button" class="wtk-cta-pri" data-w-ctrl="tk-cycle-acc" data-tk-cta-pri>Publish Tokens</button>
+                        <button type="button" class="wtk-cta-sec" data-w-ctrl="tk-screen" data-val="export">Docs</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Block 2: Live sRGB WCAG Contrast Lab (Auto-Ink 3.19 FAIL -> 6.18 AA!) -->
+                  <div class="wtk-lab-block">
+                    <div class="wtk-sub-bar">
+                      <span class="wtk-micro">AUDITORÍA WCAG SRGB</span>
+                      <button type="button" class="wtk-auto-sw" data-w-ctrl="tk-autoink" role="switch" aria-checked="true">
+                        <span>Auto-Ink</span>
+                        <span class="wtk-sw-track" aria-hidden="true"><i></i></span>
+                      </button>
+                    </div>
+
+                    <div class="wtk-cmp-grid">
+                      <div class="wtk-cmp-card is-fail" data-tk-cmp-raw>
+                        <div class="wtk-cmp-top">
+                          <span data-tk-raw-lbl>#FFF / Ámbar</span>
+                          <b class="wtk-badge is-fail" data-tk-raw-badge>FAIL</b>
+                        </div>
+                        <strong class="wtk-cmp-num" data-tk-raw-ratio>3.19:1</strong>
+                      </div>
+                      <span class="wtk-cmp-arr" aria-hidden="true">→</span>
+                      <div class="wtk-cmp-card is-pass" data-tk-cmp-res>
+                        <div class="wtk-cmp-top">
+                          <span data-tk-res-lbl>#0A0B0E Auto</span>
+                          <b class="wtk-badge is-pass" data-tk-res-badge>AA</b>
+                        </div>
+                        <strong class="wtk-cmp-num" data-tk-res-ratio>6.18:1</strong>
+                      </div>
+                    </div>
+
+                    <div class="wtk-lab-note" data-tk-note>Blanco falla AA (&lt;4.5:1) sobre #D97706 → tinta #0A0B0E.</div>
+
+                    <div class="wtk-meter-wrap">
+                      <div class="wtk-meter-track" aria-hidden="true"><span class="wtk-meter-fill" data-tk-meter-fill></span></div>
+                      <div class="wtk-meter-ticks">
+                        <span>1.0</span><span>3.0 Large</span><strong data-tk-meter-aa>4.5 AA ✓</strong><span>7.0 AAA</span>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Block 3: Swiss 2-Column Matrix (ACENTO | RADIO) -->
+                  <div class="wtk-matrix">
+                    <div class="wtk-mat-cell">
+                      <span class="wtk-micro">ACENTO</span>
+                      <div class="wtk-swatches" role="group" aria-label="Color de acento">
+                        <button type="button" class="wtk-sw sw-red" data-w-ctrl="tk-acc" data-val="red" aria-label="Rojo #E63946"></button>
+                        <button type="button" class="wtk-sw sw-blue" data-w-ctrl="tk-acc" data-val="blue" aria-label="Azul #2563EB"></button>
+                        <button type="button" class="wtk-sw sw-green" data-w-ctrl="tk-acc" data-val="green" aria-label="Verde #059669"></button>
+                        <button type="button" class="wtk-sw sw-amber active" data-w-ctrl="tk-acc" data-val="amber" aria-label="Ámbar #D97706"></button>
+                      </div>
+                    </div>
+                    <div class="wtk-mat-cell is-rad">
+                      <span class="wtk-micro">RADIO</span>
+                      <div class="wtk-rad-group" role="group" aria-label="Radio de borde">
+                        <button type="button" class="wtk-rad-btn" data-w-ctrl="tk-rad" data-val="0">0</button>
+                        <button type="button" class="wtk-rad-btn active" data-w-ctrl="tk-rad" data-val="12">12</button>
+                        <button type="button" class="wtk-rad-btn" data-w-ctrl="tk-rad" data-val="24">24</button>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Compact Bar / Strip Action Row (Hidden in standard card, shown in <=195px bars!) -->
+                  <div class="wtk-bar-foot">
+                    <span class="wtk-bar-meta" data-tk-bar-meta>#D97706 · r:12px</span>
+                    <div class="wtk-bar-btns">
+                      <button type="button" class="wtk-spec-btn wtk-bar-spec" data-w-ctrl="tk-spec">SPEC</button>
+                      <button type="button" class="wtk-bar-copy" data-w-ctrl="tk-copy" data-tk-bar-copy>Copiar CSS</button>
+                    </div>
+                  </div>
+
+                  <!-- Single Unambiguous Footer Entry to Screen 2 -->
+                  <button type="button" class="wtk-foot-btn" data-w-ctrl="tk-screen" data-val="export">
+                    <strong>Exportar Tokens</strong>
+                    <span class="wtk-foot-fmts">CSS · JSON · Figma →</span>
+                  </button>
+                </section>
+
+                <!-- PANE 2: MULTI-FORMAT EXPORTER (CSS / JSON / FIGMA · Live Right 49% in Split Desktop!) -->
+                <section class="wtk-pane wtk-pane-export" aria-label="Exportador de tokens CSS, JSON y Figma">
+                  <header class="wtk-exp-top">
+                    <button type="button" class="wtk-back-btn" data-w-ctrl="tk-screen" data-val="lab">← Lab</button>
+                    <strong class="wtk-exp-title">INSPECTOR · :ROOT</strong>
+                    <div class="wtk-fmt-tabs" role="group" aria-label="Formato de salida">
+                      <button type="button" class="wtk-fmt-btn active" data-w-ctrl="tk-fmt" data-val="css">CSS</button>
+                      <button type="button" class="wtk-fmt-btn" data-w-ctrl="tk-fmt" data-val="json">JSON</button>
+                      <button type="button" class="wtk-fmt-btn" data-w-ctrl="tk-fmt" data-val="figma">Figma</button>
+                    </div>
+                  </header>
+
+                  <!-- 2x2 Tactile Chromatic Token Tiles -->
+                  <div class="wtk-tiles-wrap">
+                    <span class="wtk-micro" data-tk-tiles-kicker>TOKENS DE COLOR · PAPER</span>
+                    <div class="wtk-tiles">
+                      <div class="wtk-tile">
+                        <i class="wtk-t-sq" data-tk-sq-surf></i>
+                        <div><small>surface</small><strong data-tk-hex-surf>#FFFFFF</strong></div>
+                      </div>
+                      <div class="wtk-tile">
+                        <i class="wtk-t-sq" data-tk-sq-ink></i>
+                        <div><small>ink-primary</small><strong data-tk-hex-ink>#111216</strong></div>
+                      </div>
+                      <div class="wtk-tile">
+                        <i class="wtk-t-sq" data-tk-sq-acc></i>
+                        <div><small>accent-solid</small><strong data-tk-hex-acc>#D97706</strong></div>
+                      </div>
+                      <div class="wtk-tile">
+                        <i class="wtk-t-sq" data-tk-sq-on></i>
+                        <div><small data-tk-on-lbl>accent-ink · Auto</small><strong data-tk-hex-on>#0A0B0E</strong></div>
+                      </div>
+                    </div>
+                  </div>
+
+                  <!-- Compact Split Auto-Ink Banner (Visible in Split Desktop Workbench) -->
+                  <div class="wtk-split-banner" data-tk-split-banner>
+                    <button type="button" class="wtk-auto-sw wtk-split-auto" data-w-ctrl="tk-autoink" role="switch" aria-checked="true" title="Alternar Auto-Ink">
+                      <span>Auto-Ink</span>
+                      <span class="wtk-sw-track" aria-hidden="true"><i></i></span>
+                    </button>
+                    <span class="is-pass" data-tk-sb-res>→ Auto #0A0B0E · 6.18 AA</span>
+                  </div>
+
+                  <!-- Live W3C Token Output Table -->
+                  <div class="wtk-out-wrap">
+                    <div class="wtk-out-head">
+                      <span class="wtk-micro">SALIDA LISTA · W3C TOKENS</span>
+                      <span class="wtk-out-pill" data-tk-out-pill>AA 6.18:1 · AAA 18.7:1</span>
+                    </div>
+                    <div class="wtk-out-list" data-tk-out-list></div>
+                  </div>
+
+                  <!-- Dual Copy Actions -->
+                  <div class="wtk-exp-foot">
+                    <button type="button" class="wtk-copy-pri" data-w-ctrl="tk-copy" data-tk-copy-lbl>Copiar CSS</button>
+                    <button type="button" class="wtk-copy-sec" data-w-ctrl="tk-copy-json" data-tk-json-lbl>JSON ↓</button>
+                  </div>
+                </section>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="curve-status-bar" aria-live="polite">
+          <div class="curve-status-text">
+            <span id="curveIdx" class="curve-status-idx">02 / 05</span>
+            <strong id="curveActiveTitle">Smart Climate</strong>
+            <span id="curveActiveTag">Regla Vernier · Atmósfera viva · Multi-zona</span>
+          </div>
+          <div class="curve-nav-mini">
+            <button type="button" id="curveZoomBtn" class="icon-btn-sm icon-btn-zoom" aria-label="Acercar o alejar cámara 3D" title="Acercar cámara 3D">
+              <svg class="ico-z-in" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
+              <svg class="ico-z-out" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 14h6v6M20 10h-6V4M14 10l7-7M10 14l-7 7"/></svg>
+            </button>
+            <button type="button" id="curvePrev" class="icon-btn-sm" aria-label="Widget anterior">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            </button>
+            <button type="button" id="curveNext" class="icon-btn-sm" aria-label="Widget siguiente">
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         APPLE-STYLE STICKY SCROLL-SCRUBBED 3D MACBOOK PRO <-> IPHONE 16 PRO
+         ================================================================ -->
+    <section id="casos" class="section cases-section">
+      <div class="container">
+        <div class="section-head reveal" style="margin-bottom: 18px;">
+          <div>
+            <h2 class="section-title">Pruébalo <span class="serif-italic">en vivo</span>.</h2>
+          </div>
+        </div>
+
+        <div id="laptopScrollTrack" class="laptop-scroll-track">
+          <div class="laptop-sticky-view">
+            <!-- Smooth Zoom Cinema Backdrop -->
+            <div id="laptopZoomBackdrop" class="laptop-zoom-backdrop" aria-hidden="true"></div>
+
+            <!-- Centered Peek-a-boo 3D Stage (Click Peeking Device to Swap Smoothly!) -->
+            <div id="hardwareStage" class="hardware-stage" data-mode="laptop">
+              <!-- Device A: Dual-Sided 3D MacBook Pro Clamshell -->
+              <div id="laptopWrap" class="device-laptop-wrap">
+                <div class="device-peek-cover" data-set-mode="laptop" title="Cambiar a vista Laptop (Horizontal)"></div>
+                <!-- Hand-Drawn Sketch Outward (Expand) / Inward (Minimize) Arrows Above MacBook — Zero Box! -->
+                <button type="button" id="macZoomBtn" class="mac-hand-zoom" aria-label="Ampliar o alejar vista" title="Ampliar o alejar vista del portátil">
+                  <svg class="ico-expand" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16.5 11.5C18.5 9.2 21 7 23.5 4.8" />
+                    <path d="M18.2 4.6C20.3 4.3 22.1 4.4 23.8 4.7C23.5 6.4 23.5 8.2 23.8 10.1" />
+                    <path d="M11.5 16.5C9.4 18.8 7 21 4.5 23.2" />
+                    <path d="M9.8 23.4C7.7 23.7 5.9 23.6 4.2 23.3C4.5 21.6 4.5 19.8 4.2 17.9" />
+                  </svg>
+                  <svg class="ico-shrink" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23.5 4.5C21 6.8 18.5 9.2 16 12" />
+                    <path d="M21.4 12.2C19.4 12.4 17.6 12.3 15.8 12.1C16 10.3 16.1 8.5 15.8 6.6" />
+                    <path d="M4.5 23.5C7 21.2 9.5 18.8 12 16" />
+                    <path d="M6.6 15.8C8.6 15.6 10.4 15.7 12.2 15.9C12 17.7 11.9 19.5 12.2 21.4" />
+                  </svg>
+                </button>
+                <div class="mac-lid-stage">
+                  <div id="macLid" class="mac-lid">
+                    <div class="mac-lid-front">
+                      <div class="mac-notch"><span class="mac-camera"></span></div>
+                      <div class="mac-screen">
+                        <div class="mac-chrome-bar">
+                          <div class="mac-dots"><span id="macCloseDot"></span><span></span><span></span></div>
+                          <div id="macUrlPill" class="mac-url-pill">corales-de-cucama.vercel.app</div>
+                          <span style="width: 36px;"></span>
+                        </div>
+                        <div id="macProgressBar" class="mac-progress-bar" aria-hidden="true"></div>
+                        <div id="macViewport" class="mac-screen-viewport">
+                          <iframe id="laptopFrame" class="mac-iframe-scaler" data-src="https://corales-de-cucama.vercel.app" title="Vista interactiva Horizontal en Laptop" loading="lazy"></iframe>
+                          <div id="macNavCurtain" class="mac-nav-curtain" aria-hidden="true">
+                            <div class="mac-newtab-box">
+                              <span id="macCurtainUrl" class="mac-curtain-url"></span>
+                              <span id="macEnterBadge" class="mac-enter-badge">↵ ENTER</span>
+                            </div>
+                          </div>
+                          <div id="macSleepOverlay" class="mac-sleep-overlay" aria-hidden="true">
+                            <div id="macSleepClock" class="mac-sleep-clock">9:41</div>
+                            <div id="macSleepProject" class="mac-sleep-proj">Corales App UI</div>
+                          </div>
+                        </div>
+                        <div id="macGhostCursor" class="mac-ghost-cursor" aria-hidden="true">
+                          <svg width="20" height="20" viewBox="0 0 22 22" fill="none"><path d="M3 2l14.5 7.8-6.4 1.9L9.2 18 3 2z" fill="#ffffff" stroke="#08090c" stroke-width="1.5" stroke-linejoin="miter"/></svg>
+                          <span class="mac-ghost-ripple"></span>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mac-lid-back" aria-hidden="true">
+                      <span class="mac-lid-logo" style="font-size: 20px; letter-spacing: 0.08em;">MARVIC JUSTO <span class="brand-accent">CALDERÓN</span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mac-base"><div class="mac-thumb-groove"></div></div>
+                <div class="mac-shadow"></div>
+              </div>
+
+              <!-- Device B: Titanium iPhone 16 Pro (OLED Sleep Screen with Real Live Device Time -> Wakes Smoothly on Click!) -->
+              <div class="device-phone-wrap">
+                <div class="iphone-chassis">
+                  <div class="device-peek-cover" data-set-mode="mobile" title="Ver en móvil"></div>
+                  <div class="iphone-screen">
+                    <div class="iphone-status-bar" aria-hidden="true">
+                      <span id="iphoneStatusTime">9:41</span>
+                      <div class="iphone-island"><span class="iphone-island-cam"></span></div>
+                      <span>5G</span>
+                    </div>
+                    <!-- Mobile-Only Frameless Browser Bar (Hidden on PC — Eliminates Double-Notch on Real Phones!) -->
+                    <div class="m-live-bar" aria-hidden="true">
+                      <div class="mac-dots"><span></span><span></span><span></span></div>
+                      <span id="mobileUrlPill" class="m-live-url">corales-de-cucama.vercel.app</span>
+                      <span class="m-live-dot"></span>
+                    </div>
+                    <div class="iphone-viewport">
+                      <iframe id="phoneFrame" class="iphone-iframe-scaler" data-src="https://corales-de-cucama.vercel.app" title="Vista interactiva Vertical en Móvil" loading="lazy"></iframe>
+                      <div id="phoneNavOverlay" class="phone-nav-overlay" aria-hidden="true">
+                        <div id="phoneProgressBar" class="phone-progress-bar"></div>
+                        <div class="phone-safari-card">
+                          <div id="phoneUrlBox" class="phone-url-box">
+                            <span id="phoneUrlTyping" class="phone-url-typing"></span>
+                          </div>
+                          <div id="phoneGoBtn" class="phone-go-btn">Ir ↵</div>
+                        </div>
+                      </div>
+                      <div class="iphone-sleep-overlay" aria-hidden="true">
+                        <div id="iphoneSleepClock" class="iphone-sleep-clock">9:41</div>
+                        <div id="iphoneSleepProject" class="iphone-sleep-proj">Corales App UI</div>
+                        <span class="iphone-sleep-cta">Tocar para despertar ↗</span>
+                      </div>
+                    </div>
+                    <div id="phoneTouchDot" class="phone-touch-dot" aria-hidden="true"></div>
+                    <div class="iphone-bottom-bar" aria-hidden="true"><div class="iphone-home-bar"></div></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Unified Swiss Editorial Control & Caption Strip (Brand Logo + Prev/Next + Horizontal/Vertical + Actions) -->
+            <div class="hardware-caption">
+              <div class="hw-bar-top">
+                <div id="hwBrandLogo" class="hw-brand-logo" aria-label="Marca del proyecto"></div>
+                <div class="hw-controls-right">
+                  <div class="hw-pager" aria-label="Cambiar proyecto" hidden>
+                    <button type="button" id="hwPrevBtn" class="hw-pager-btn" aria-label="Proyecto anterior">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <span id="hwCounter" class="hw-pager-count">01 / 03</span>
+                    <button type="button" id="hwNextBtn" class="hw-pager-btn" aria-label="Proyecto siguiente">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                  </div>
+                  <div class="device-toggle" role="group" aria-label="Cambiar dispositivo">
+                    <button type="button" id="modeLaptopBtn" class="device-toggle-btn active" data-set-mode="laptop">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="12" rx="2"/><path d="M2 20h20"/></svg>
+                      <span>Horizontal</span>
+                    </button>
+                    <button type="button" id="modeMobileBtn" class="device-toggle-btn" data-set-mode="mobile">
+                      <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="6" y="2" width="12" height="20" rx="2.5"/><path d="M11 18h2"/></svg>
+                      <span>Vertical</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hw-bar-main">
+                <div class="hardware-caption-info">
+                  <h3 id="hwTitle" class="hardware-caption-title">Corales de Cucama Residences</h3>
+                  <p id="hwDesc" class="hardware-caption-desc">
+                    Sistema visual limpio de 5 pantallas consistentes con jerarquía editorial clara, navegación inferior ergonómica y prototipo navegable real en producción.
+                  </p>
+                </div>
+                <div class="hardware-caption-actions">
+                  <button type="button" id="hwModalBtn" class="btn btn-oli-primary">
+                    Ver ficha completa
+                  </button>
+                  <a id="hwLiveLink" href="https://corales-de-cucama.vercel.app" target="_blank" rel="noopener" class="btn btn-oli-secondary">
+                    Abrir en vivo ↗
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         INTERACTIVE PHYSICS WHEEL OF FORTUNE (Grabbable Spinnable 360° Roulette!)
+         ================================================================ -->
+    <section id="proceso" class="section arc-section">
+      <div class="container">
+        <div class="reveal">
+          <h2 class="section-title">De la idea en Figma al producto <span class="serif-italic">desplegado</span>.</h2>
+        </div>
+
+        <div id="wheelStage" class="arc-stage reveal">
+          <div class="arc-pointer" aria-hidden="true"></div>
+          <svg class="arc-orbit-svg" viewBox="0 0 920 486" fill="none" preserveAspectRatio="xMidYMid meet" aria-hidden="true">
+            <path d="M 116 402 A 344 322 0 0 1 804 402" stroke="rgba(255,255,255,0.09)" stroke-width="1" stroke-dasharray="4 7" />
+          </svg>
+          <div id="arcNodes" class="arc-nodes" aria-label="Pasos del flujo de trabajo">
+            <button type="button" class="arc-node n-figma active" aria-label="Figma" title="Figma">
+              <svg viewBox="0 0 38 57" fill="none"><path d="M19 28.5A9.5 9.5 0 1 1 28.5 19 9.5 9.5 0 0 1 19 28.5z" fill="#1ABCFE"/><path d="M9.5 47.5A9.5 9.5 0 0 1 19 38v9.5a9.5 9.5 0 0 1-9.5 0z" fill="#0ACF83"/><path d="M19 0v19h9.5a9.5 9.5 0 1 0 0-19H19z" fill="#FF7262"/><path d="M0 9.5A9.5 9.5 0 0 0 9.5 19H19V0H9.5A9.5 9.5 0 0 0 0 9.5z" fill="#F24E1E"/><path d="M0 28.5A9.5 9.5 0 0 0 9.5 38H19V19H9.5A9.5 9.5 0 0 0 0 28.5z" fill="#A259FF"/></svg>
+            </button>
+            <button type="button" class="arc-node n-ia" aria-label="Claude · Construcción IA" title="Claude · Human-First IA">
+              <svg viewBox="0 0 24 24" fill="none"><path fill="#FFFFFF" d="m4.7144 15.9555 4.7174-2.6471.079-.2307-.079-.1275h-.2307l-.7893-.0486-2.6956-.0729-2.3375-.0971-2.2646-.1214-.5707-.1215-.5343-.7042.0546-.3522.4797-.3218.686.0608 1.5179.1032 2.2767.1578 1.6514.0972 2.4468.255h.3886l.0546-.1579-.1336-.0971-.1032-.0972L6.973 9.8356l-2.55-1.6879-1.3356-.9714-.7225-.4918-.3643-.4614-.1578-1.0078.6557-.7225.8803.0607.2246.0607.8925.686 1.9064 1.4754 2.4893 1.8336.3643.3035.1457-.1032.0182-.0728-.164-.2733-1.3539-2.4467-1.445-2.4893-.6435-1.032-.17-.6194c-.0607-.255-.1032-.4674-.1032-.7285L6.287.1335 6.6997 0l.9957.1336.419.3642.6192 1.4147 1.0018 2.2282 1.5543 3.0296.4553.8985.2429.8318.091.255h.1579v-.1457l.1275-1.706.2368-2.0947.2307-2.6957.0789-.7589.3764-.9107.7468-.4918.5828.2793.4797.686-.0668.4433-.2853 1.8517-.5586 2.9021-.3643 1.9429h.2125l.2429-.2429.9835-1.3053 1.6514-2.0643.7286-.8196.85-.9046.5464-.4311h1.0321l.759 1.1293-.34 1.1657-1.0625 1.3478-.8804 1.1414-1.2628 1.7-.7893 1.36.0729.1093.1882-.0183 2.8535-.607 1.5421-.2794 1.8396-.3157.8318.3886.091.3946-.3278.8075-1.967.4857-2.3072.4614-3.4364.8136-.0425.0304.0486.0607 1.5482.1457.6618.0364h1.621l3.0175.2247.7892.522.4736.6376-.079.4857-1.2142.6193-1.6393-.3886-3.825-.9107-1.3113-.3279h-.1822v.1093l1.0929 1.0686 2.0035 1.8092 2.5075 2.3314.1275.5768-.3218.4554-.34-.0486-2.2039-1.6575-.85-.7468-1.9246-1.621h-.1275v.17l.4432.6496 2.3436 3.5214.1214 1.0807-.17.3521-.6071.2125-.6679-.1214-1.3721-1.9246L14.38 17.959l-1.1414-1.9428-.1397.079-.674 7.2552-.3156.3703-.7286.2793-.6071-.4614-.3218-.7468.3218-1.4753.3886-1.9246.3157-1.53.2853-1.9004.17-.6314-.0121-.0425-.1397.0182-1.4328 1.9672-2.1796 2.9446-1.7243 1.8456-.4128.164-.7164-.3704.0667-.6618.4008-.5889 2.386-3.0357 1.4389-1.882.929-1.0868-.0062-.1579h-.0546l-6.3385 4.1164-1.1293.1457-.4857-.4554.0608-.7467.2307-.2429 1.9064-1.3114Z"/></svg>
+            </button>
+            <button type="button" class="arc-node n-gemini" aria-label="Google Gemini" title="Google Gemini · Flujos IA">
+              <svg viewBox="0 0 24 24" fill="none"><defs><linearGradient id="gemGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse"><stop offset="0%" stop-color="#4E8CFF"/><stop offset="55%" stop-color="#8E75FF"/><stop offset="100%" stop-color="#D96570"/></linearGradient></defs><path fill="url(#gemGrad)" d="M11.04 19.32Q12 21.51 12 24q0-2.49.93-4.68.96-2.19 2.58-3.81t3.81-2.55Q21.51 12 24 12q-2.49 0-4.68-.93a12.3 12.3 0 0 1-3.81-2.58 12.3 12.3 0 0 1-2.58-3.81Q12 2.49 12 0q0 2.49-.96 4.68-.93 2.19-2.55 3.81a12.3 12.3 0 0 1-3.81 2.58Q2.49 12 0 12q2.49 0 4.68.96 2.19.93 3.81 2.55t2.55 3.81"/></svg>
+            </button>
+            <button type="button" class="arc-node n-firebase" aria-label="Firebase" title="Firebase">
+              <svg viewBox="0 0 32 32" fill="none"><path d="M6.4 24.4L10.3 3.2c.2-.9 1.4-1.1 1.8-.3l3.9 7.4L6.4 24.4z" fill="#FFA000"/><path d="M25.6 24.4L23 8.1c-.1-.8-1.1-1.1-1.7-.5L6.4 24.4l8.4 4.7c.7.4 1.6.4 2.3 0l8.5-4.7z" fill="#FFCA28"/><path d="M16 10.3l-2.6-5c-.4-.8-1.6-.6-1.8.3L6.4 24.4l9.6-14.1z" fill="#F57F17"/><path d="M16 10.3L6.4 24.4 21.3 7.6l-2.4-4.2c-.5-.8-1.6-.6-1.9.3l-1 6.6z" fill="#FF8F00" opacity=".45"/></svg>
+            </button>
+            <button type="button" class="arc-node n-vercel" aria-label="Vercel" title="Vercel">
+              <svg viewBox="0 0 76 65" fill="none"><path d="M37.5274 0L75.0548 65H0L37.5274 0Z" fill="#0B0C0F"/></svg>
+            </button>
+            <button type="button" class="arc-node n-ps" aria-label="Adobe Photoshop" title="Adobe Photoshop">
+              <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#001E36"/><path d="M54 164.1V61.2c0-.7.3-1.1 1-1.1 1.7 0 3.3 0 5.6-.1 2.4-.1 4.9-.1 7.6-.2 2.7-.1 5.6-.1 8.7-.2 3.1-.1 6.1-.1 9.1-.1 8.2 0 15 1 20.6 3.1 5 1.7 9.6 4.5 13.4 8.2 3.2 3.2 5.7 7.1 7.3 11.4 1.5 4.2 2.3 8.5 2.3 13 0 8.6-2 15.7-6 21.3-4 5.6-9.6 9.8-16.1 12.2-6.8 2.5-14.3 3.4-22.5 3.4-2.4 0-4 0-5-.1-1-.1-2.4-.1-4.3-.1v32.1c.1.7-.4 1.3-1.1 1.4h-19.2c-.8 0-1.2-.4-1.2-1.3zm21.8-84.7v33.6c1.4.1 2.7.2 3.9.2h5.3c3.9 0 7.8-.6 11.5-1.8 3.2-.9 6-2.8 8.2-5.3 2.1-2.5 3.1-5.9 3.1-10.3.1-3.1-.7-6.2-2.3-8.9-1.7-2.6-4.1-4.6-7-5.7-3.7-1.5-7.7-2.1-11.8-2-2.6 0-4.9 0-6.8.1-2-.1-3.4 0-4.1.1zm116.7 27.6c-3-1.6-6.2-2.7-9.6-3.4-3.7-.8-7.4-1.3-11.2-1.3-2-.1-4.1.2-6 .7-1.3.3-2.4 1-3.1 2-.5.8-.8 1.8-.8 2.7 0 .9.4 1.8 1 2.6.9 1.1 2.1 2 3.4 2.7 2.3 1.2 4.7 2.3 7.1 3.3 5.4 1.8 10.6 4.3 15.4 7.3 3.3 2.1 6 4.9 7.9 8.3 1.6 3.2 2.4 6.7 2.3 10.2.1 4.7-1.3 9.4-3.9 13.3-2.8 4-6.7 7.1-11.2 8.9-4.9 2.1-10.9 3.2-18.1 3.2-4.6 0-9.1-.4-13.6-1.3-3.5-.6-7-1.7-10.2-3.2-.7-.4-1.2-1.1-1.1-1.9v-17.4c0-.3.1-.7.4-.9.3-.2.6-.1.9.1 3.9 2.3 8 3.9 12.4 4.9 3.8 1 7.8 1.5 11.8 1.5 3.8 0 6.5-.5 8.3-1.4 1.6-.7 2.7-2.4 2.7-4.2 0-1.4-.8-2.7-2.4-4-1.6-1.3-4.9-2.8-9.8-4.7-5.1-1.8-9.8-4.2-14.2-7.2-3.1-2.2-5.7-5.1-7.4-8.5-1.5-3.2-2.3-6.7-2.3-10.2 0-4.3 1.2-8.4 3.4-12.1 2.5-4 6.2-7.2 10.5-9.2 4.7-2.4 10.6-3.5 17.7-3.5 4.1 0 8.3.3 12.4.9 3 .4 5.9 1.2 8.6 2.3.4.1.8.5 1 .9.1.4.2.8.2 1.2v16.3c0 .4-.2.8-.5 1-.9.2-1.4.2-1.8 0z" fill="#31A8FF"/></svg>
+            </button>
+            <button type="button" class="arc-node n-ai" aria-label="Adobe Illustrator" title="Adobe Illustrator · Branding & Vectores">
+              <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#330000"/><path d="M116 140.4H78.8l-7.6 23.5c-.2.9-1 1.5-1.9 1.4H50.5c-1.1 0-1.4-.6-1.1-1.8l32.2-92.7c.3-1 .6-2.1 1-3.3.4-2.1.6-4.3.6-6.5-.1-.5.3-1 .8-1.1h25.4c.8 0 1.2.3 1.3.8l36.5 103c.3 1.1 0 1.6-1 1.6h-20.9c-.7.1-1.4-.4-1.6-1.1l-7.7-23.8zm-31.4-20.3h25.4c-.6-2.1-1.4-4.6-2.3-7.2-.9-2.7-1.8-5.6-2.7-8.6-1-3.1-1.9-6.1-2.9-9.2-1-3.1-1.9-6-2.7-8.9-.8-2.8-1.5-5.4-2.2-7.8h-.2c-.9 4.3-2 8.6-3.4 12.9-1.5 4.8-3 9.8-4.6 14.8-1.4 5.1-2.9 9.8-4.4 14zm91.3-42.6c-3.3.1-6.5-1.2-8.9-3.5-2.3-2.4-3.5-5.7-3.4-9-.1-3.4 1.2-6.6 3.6-8.9 2.4-2.3 5.6-3.5 8.9-3.5 3.9 0 6.9 1.2 9.1 3.5 2.2 2.4 3.4 5.6 3.3 8.9.1 3.3-1.1 6.6-3.4 9-2.4 2.3-5.7 3.6-9.2 3.5zm-11.2 86.2V86.4c0-1 .4-1.4 1.3-1.4h19.8c.9 0 1.3.5 1.3 1.4v77.3c0 1.1-.4 1.6-1.3 1.6h-19.6c-1 0-1.5-.6-1.5-1.6z" fill="#FF9A00"/></svg>
+            </button>
+            <button type="button" class="arc-node n-pr" aria-label="Adobe Premiere Pro" title="Adobe Premiere Pro · Video IA">
+              <svg viewBox="0 0 240 234" fill="none"><rect width="240" height="234" rx="42" fill="#00005B"/><path d="M57 164.1V61.2c0-.7.3-1.1 1-1.1 1.7 0 3.3 0 5.6-.1 2.4-.1 4.9-.1 7.6-.2 2.7-.1 5.6-.1 8.7-.2 3.1-.1 6.1-.1 9.1-.1 8.2 0 15 1 20.6 3.1 5 1.7 9.6 4.5 13.4 8.2 3.2 3.2 5.7 7.1 7.3 11.4 1.5 4.2 2.3 8.5 2.3 13 0 8.6-2 15.7-6 21.3-4 5.6-9.6 9.8-16.1 12.2-6.8 2.5-14.3 3.4-22.5 3.4-2.4 0-4 0-5-.1-1-.1-2.4-.1-4.3-.1v32.1c.1.7-.4 1.3-1.1 1.4H58.2c-.8 0-1.2-.4-1.2-1.3zm21.8-84.7v33.6c1.4.1 2.7.2 3.9.2h5.3c3.9 0 7.8-.6 11.5-1.8 3.2-.9 6-2.8 8.2-5.3 2.1-2.5 3.1-5.9 3.1-10.3.1-3.1-.7-6.2-2.3-8.9-1.7-2.6-4.1-4.6-7-5.7-3.7-1.5-7.7-2.1-11.8-2-2.6 0-4.9 0-6.8.1-2-.1-3.4 0-4.1.1zm68.1 5.6h17.5c1 0 1.8.7 2.1 1.6.3.8.5 1.6.6 2.5.2 1 .4 2.1.5 3.1.1 1.1.2 2.3.2 3.6 3-3.5 6.6-6.4 10.7-8.6 4.6-2.6 9.9-3.9 15.2-3.9.7-.1 1.3.4 1.4 1.1v19.5c0 .8-.5 1.1-1.6 1.1-3.6-.1-7.3.2-10.8 1-2.9.6-5.7 1.5-8.4 2.7-1.9.9-3.7 2.1-5.1 3.7v51.7c0 1-.4 1.4-1.3 1.4h-19.5c-.8.1-1.5-.4-1.6-1.2v-55.8c0-2.4 0-4.9-.1-7.5-.1-2.6-.1-5.2-.2-7.8 0-2.2-.2-4.4-.4-6.7-.1-.5.2-1 .7-1.1 0-.1.1-.1.1-.1z" fill="#9999FF"/></svg>
+            </button>
+          </div>
+
+          <div class="arc-center-card">
+            <h3 id="arcTitle" class="arc-center-title">Diseño UI humano en <span style="color:#F24E1E">Figma</span></h3>
+            <p id="arcDesc" class="arc-center-desc">
+              Criterio visual, arquitectura UX, jerarquía tipográfica y vistas PC + móvil diseñadas a mano en Figma antes de construir.
+            </p>
+            <div id="arcTools" class="arc-center-tools"><span class="brand-kw" style="color:#F24E1E">Figma</span> · Auto Layout · Componentes · Prototipos</div>
+          </div>
+        </div>
+        <!-- Mobile-Only Thumb Navigation Bar for the 8-Tool Curved Arch (Hidden on PC!) -->
+        <div class="m-arc-controls" aria-label="Cambiar herramienta">
+          <button type="button" id="mArcPrev" class="m-arc-btn" aria-label="Herramienta anterior">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+          </button>
+          <div id="mArcDots" class="m-arc-dots" aria-hidden="true"></div>
+          <button type="button" id="mArcNext" class="m-arc-btn" aria-label="Siguiente herramienta">
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+          </button>
+        </div>
+        <p class="wheel-hint">Arrastra el arco · o jala cualquier ícono</p>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         BOOKEND ZINE PAPER-GRID CONTACT + FOOTER (Mirrors Paper Hero)
+         ================================================================ -->
+    <div id="contacto" class="zine-footer-drop">
+      <div class="zine-footer-sheet">
+        <div class="zine-footer-inner">
+          <div class="zine-close-head">
+            <div class="zine-top-row">
+              <span>Contacto Directo</span>
+              <span>2026</span>
+            </div>
+            <h2 class="zine-close-wordmark">HABLEMOS</h2>
+            <div class="zine-glyphs" style="margin: 18px auto 0;" aria-hidden="true">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1l2.2 6.8L20 4.5l-3.3 5.8L23 12l-6.3 1.7L20 19.5l-5.8-3.3L12 23l-2.2-6.8L4 19.5l3.3-5.8L1 12l6.3-1.7L4 4.5l5.8 3.3z"/></svg>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 1c1.2 6.2 4.8 9.8 11 11-6.2 1.2-9.8 4.8-11 11-1.2-6.2-4.8-9.8-11-11 6.2-1.2 9.8-4.8 11-11z"/></svg>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="6.2" r="4.2"/><circle cx="17.8" cy="12" r="4.2"/><circle cx="12" cy="17.8" r="4.2"/><circle cx="6.2" cy="12" r="4.2"/><rect x="9.5" y="9.5" width="5" height="5"/></svg>
+            </div>
+          </div>
+
+          <div class="zine-contact-grid">
+            <div>
+              <h3 class="zine-contact-lead">Listo para sumarme a tu <span class="brand-accent">equipo</span>.</h3>
+              <p class="zine-contact-copy">
+                Horario ideal para Latinoamérica, España y EE. UU. hispano. Escríbeme por correo, LinkedIn o WhatsApp y respondo <strong class="brand-accent">el mismo día</strong>.
+              </p>
+              <div class="zine-cta-row">
+                <button type="button" class="btn-ink" data-copy-email>
+                  <span>Copiar correo</span>
+                  <small data-copy-sub style="font-family: var(--font-mono); font-size: 10px; opacity: 0.85;">@gmail</small>
+                </button>
+                <a href="cv/Marvic_Justo_CV_Web_UI_IA.pdf" target="_blank" rel="noopener noreferrer" class="btn-ink-outline">
+                  Descargar CV (PDF)
+                </a>
+              </div>
+            </div>
+
+            <div class="zine-contact-list">
+              <button type="button" class="zine-contact-row zine-contact-dup" data-copy-email>
+                <span class="zine-contact-left">
+                  <svg class="zine-contact-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20 4H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4-8 5-8-5V6l8 5 8-5v2z"/></svg>
+                  <span>calderonjustomarvic@gmail.com</span>
+                </span>
+                <small data-copy-label>Copiar</small>
+              </button>
+              <a class="zine-contact-row" href="https://www.linkedin.com/in/marvic-justo-calderon-0907b238a" target="_blank" rel="noopener noreferrer">
+                <span class="zine-contact-left">
+                  <svg class="zine-contact-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/></svg>
+                  <span>linkedin.com/in/marvic-justo-calderon-0907b238a</span>
+                </span>
+                <small>LinkedIn ↗</small>
+              </a>
+              <a class="zine-contact-row" href="https://www.behance.net/marvicjusto" target="_blank" rel="noopener noreferrer">
+                <span class="zine-contact-left">
+                  <svg class="zine-contact-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M8.84 10.89c1.27-.44 1.98-1.41 1.98-2.72 0-2.16-1.66-3.17-4.18-3.17H1.5v13.99h5.4c2.8 0 4.54-1.37 4.54-3.83 0-1.91-.96-3.59-2.6-4.27zM4.18 7.22h2.25c1.08 0 1.77.41 1.77 1.39 0 .97-.68 1.4-1.77 1.4H4.18V7.22zm2.42 9.52H4.18v-3.28h2.54c1.25 0 2.02.52 2.02 1.67 0 1.24-.81 1.61-2.14 1.61zm8.41-9.78h5.35V5.48h-5.35v1.48zm2.72 1.48c-3.04 0-5.12 2.13-5.12 5.33 0 3.31 2.08 5.29 5.25 5.29 2.38 0 4.02-1.09 4.71-3.14h-2.5c-.32.8-.99 1.18-2.06 1.18-1.58 0-2.55-.84-2.68-2.46h7.48c.08-.49.11-.99.11-1.48 0-2.85-1.98-4.72-5.19-4.72zm-2.37 4.21c.15-1.36 1.03-2.25 2.39-2.25 1.39 0 2.24.84 2.42 2.25h-4.81z"/></svg>
+                  <span>behance.net/marvicjusto</span>
+                </span>
+                <small>Behance ↗</small>
+              </a>
+              <a class="zine-contact-row" href="https://wa.me/18293437487" target="_blank" rel="noopener noreferrer">
+                <span class="zine-contact-left">
+                  <svg class="zine-contact-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.82 9.82 0 0 0 12.04 2zm5.8 14.07c-.24.69-1.42 1.31-1.96 1.39-.5.07-1.13.1-1.82-.11-.42-.14-.96-.31-1.66-.61-2.91-1.26-4.81-4.2-4.96-4.39-.14-.19-1.18-1.57-1.18-3s.75-2.13 1.01-2.42c.27-.29.58-.36.77-.36h.56c.18 0 .42-.07.66.5.24.58.82 2 .89 2.15.07.14.12.31.02.5-.1.19-.14.31-.29.48-.14.17-.3.38-.43.51-.14.14-.29.3-.13.59.17.29.75 1.23 1.61 2 1.11.99 2.04 1.3 2.33 1.44.29.14.46.12.63-.07.17-.19.72-.84.91-1.13.19-.29.39-.24.65-.14.27.1 1.69.8 1.98.94.29.14.48.22.55.34.08.12.08.69-.16 1.38z"/></svg>
+                  <span>+1 (829) 343-7487</span>
+                </span>
+                <small>WhatsApp ↗</small>
+              </a>
+              <a class="zine-contact-row zine-contact-dup" href="cv/Marvic_Justo_CV_Web_UI_IA.pdf" target="_blank" rel="noopener noreferrer">
+                <span class="zine-contact-left">
+                  <svg class="zine-contact-ico" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8l-6-6zm2 16H8v-2h8v2zm0-4H8v-2h8v2zm-3-5V3.5L18.5 9H13z"/></svg>
+                  <span>Marvic_Justo_CV_Web_UI_IA.pdf</span>
+                </span>
+                <small>CV PDF ↗</small>
+              </a>
+            </div>
+          </div>
+
+          <footer class="zine-footer-bar">
+            <span>© 2026 Marvic Justo Calderón · Diseño Web, UI &amp; Sistemas IA</span>
+            <span class="zine-footer-sig">Santo Domingo · Remoto · Marvic J.</span>
+          </footer>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Case Study Deep-Dive Modal -->
+  <div id="caseModal" class="modal-backdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-panel">
+      <div class="modal-top">
+        <div>
+          <div id="modalKicker" class="section-kicker" style="margin-bottom: 2px;">Caso</div>
+          <h3 id="modalTitle" style="font-family: var(--font-display); font-size: 20px;">Proyecto</h3>
+        </div>
+        <div class="modal-top-actions">
+          <a id="modalTopLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-top-cta">
+            <span>Ver en vivo</span>
+            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+          <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Cerrar">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
+          </button>
+        </div>
+      </div>
+      <div class="modal-body">
+        <img id="modalImg" class="modal-hero-img" alt="" />
+        <div id="modalStack" class="case-stack"></div>
+        <div class="modal-grid">
+          <div class="modal-block">
+            <h4>El Reto</h4>
+            <p id="modalChallenge"></p>
+          </div>
+          <div class="modal-block">
+            <h4>Mi Rol &amp; Ejecución</h4>
+            <p id="modalRole"></p>
+          </div>
+        </div>
+        <div class="modal-block" style="margin-bottom: 22px;">
+          <h4>Resultado Entregado</h4>
+          <p id="modalImpact"></p>
+        </div>
+        <div class="btn-row" style="justify-content: flex-start;">
+          <a id="modalLiveBtn" href="#" target="_blank" rel="noopener" class="btn btn-primary">
+            <span>Abrir proyecto en vivo</span>
+            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js?v=55"></script>
+</body>
+</html>
