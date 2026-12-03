@@ -218,28 +218,37 @@ const CREATIVE_BRANDS = [
     impact:
       "Renovación visual integral que elevó la percepción institucional en materiales escolares, impresos y campañas de inscripción.",
     liveUrl: "https://www.behance.net/marvicjusto"
-  },
-  {
-    key: "social",
-    format: "scroll",
-    shortName: "Campañas & Social Media",
-    kicker: "08 · Dirección de Arte & Diseño Gráfico",
-    urlPill: "social-media · 18 Piezas Reales de Campaña",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E63946;font-weight:900;font-size:10px;color:#fff">DG</span><span>DISEÑO SOCIAL</span><span class="hw-brand-sub">SCROLL VERTICAL · 18 ARTES</span>`,
-    swatches: ["#00B4D8", "#F2C406", "#10B981", "#E63946"],
-    title: "Diseño Gráfico & Campañas Social Media Multi-Nicho",
-    desc: "Curaduría de 18 piezas gráficas para campañas reales en República Dominicana: odontología, fundación infantil, suplementos deportivos, fintech de préstamos, bebidas y retail.",
-    image: "assets/brand-social-full.jpg",
-    scrollImage: "assets/brand-social-full.jpg",
-    challenge:
-      "Adaptar el tono visual, fotomontaje publicitario y jerarquía tipográfica para 6 industrias distintas manteniendo alto CTR en Instagram, Facebook Ads y WhatsApp.",
-    role:
-      "Dirección de arte, recorte y composición en Photoshop, tipografía promocional de alto contraste y adaptación multiformato enfocada en conversión y claridad inmediata.",
-    stack: ["Fotomontaje Ads", "6 Nichos Comerciales", "Jerarquía Display", "Alto Contraste"],
-    impact:
-      "Colección de piezas publicitarias listas para pauta diaria en clínicas, fundaciones, consumo masivo y servicios financieros.",
-    liveUrl: "https://www.behance.net/marvicjusto"
   }
+];
+
+const SOCIAL_CAT_LABELS = {
+  salud: "Salud & Dental",
+  fundacion: "Fundación",
+  fitness: "Fitness & Ads",
+  fintech: "Fintech",
+  consumo: "Consumo",
+  ecommerce: "Retail & Puntos"
+};
+
+const CREATIVE_SOCIAL_POSTS = [
+  { id: 1, cat: "salud", client: "Odontología Exclusiva", title: "Campaña Preventiva · Salud Bucal", src: "assets/social-post-01.jpg" },
+  { id: 2, cat: "salud", client: "Odontología Exclusiva", title: "Aviso Consulta · Odontología", src: "assets/social-post-02.jpg" },
+  { id: 3, cat: "salud", client: "Odontología Exclusiva", title: "Carrusel Educativo · Higiene Dental", src: "assets/social-post-03.jpg" },
+  { id: 4, cat: "fundacion", client: "Milagros de Amor", title: "Música e Inclusión · Campaña Social", src: "assets/social-post-04.jpg" },
+  { id: 5, cat: "fundacion", client: "Milagros de Amor", title: "Una Forma Diferente · Concientización", src: "assets/social-post-05.jpg" },
+  { id: 6, cat: "fundacion", client: "Milagros de Amor", title: "Apoyo y Comprensión · Comunidad", src: "assets/social-post-06.jpg" },
+  { id: 7, cat: "fitness", client: "Club & Suplementos", title: "Edición Especial · Día del Trabajador", src: "assets/social-post-07.jpg" },
+  { id: 8, cat: "fitness", client: "Carnitine Shots", title: "Lanzamiento Producto · Fotomontaje 3D", src: "assets/social-post-08.jpg" },
+  { id: 9, cat: "fitness", client: "Entrenamiento & Fuerza", title: "Poster Tipográfico · Disciplina", src: "assets/social-post-09.jpg" },
+  { id: 10, cat: "fintech", client: "Financiera Comercial", title: "Alianzas y Crédito Personal", src: "assets/social-post-10.jpg" },
+  { id: 11, cat: "fintech", client: "Financiera Comercial", title: "Préstamos Rápidos · Oferta Directa", src: "assets/social-post-11.jpg" },
+  { id: 12, cat: "fintech", client: "Financiera Comercial", title: "Financiamiento a Tu Medida · Ads", src: "assets/social-post-12.jpg" },
+  { id: 13, cat: "consumo", client: "Jugos Don Miguel", title: "Producto Natural Fresa · Dirección Visual", src: "assets/social-post-13.jpg" },
+  { id: 14, cat: "consumo", client: "Jugos Don Miguel", title: "Vitrina Neón Nocturna · Composición", src: "assets/social-post-14.jpg" },
+  { id: 15, cat: "consumo", client: "Jugos Don Miguel", title: "Ilustración Mascota Botella · Campaña", src: "assets/social-post-15.jpg" },
+  { id: 16, cat: "ecommerce", client: "Mega Points", title: "Campaña Motivación · Retoque Luz Roja", src: "assets/social-post-16.jpg" },
+  { id: 17, cat: "ecommerce", client: "Mega Points", title: "¿Are You Ready? · Dinámica Promo", src: "assets/social-post-17.jpg" },
+  { id: 18, cat: "ecommerce", client: "Mega Points", title: "Acumula Puntos · Concepto Recompensa", src: "assets/social-post-18.jpg" }
 ];
 
 const CREATIVO_ARC_STEPS = [
@@ -5007,6 +5016,7 @@ function initBrandingShowcase() {
   const slidePane = document.getElementById("brandMacSlidePane");
   if (!stage || !scrollPane || !slidePane || !CREATIVE_BRANDS.length) return;
 
+  const selectorBar = document.getElementById("brandSelectorBar");
   const scrollImg = document.getElementById("brandMacScrollImg");
   const slideImg = document.getElementById("brandMacSlideImg");
   const macLid = document.getElementById("macLid");
@@ -5028,16 +5038,33 @@ function initBrandingShowcase() {
   const innerStatus = document.getElementById("hwInnerStatus");
 
   const swatchesEl = document.getElementById("brandSwatches");
-  const counterEl = document.getElementById("hwCounter");
   const titleEl = document.getElementById("hwTitle");
   const descEl = document.getElementById("hwDesc");
-  const prevBtn = document.getElementById("hwPrevBtn");
-  const nextBtn = document.getElementById("hwNextBtn");
   const modalBtn = document.getElementById("hwModalBtn");
   const zoomActionBtn = document.getElementById("hwScrollTopBtn");
 
   let activeBrandIdx = 0;
   let activeSlideIdx = 0;
+
+  // Build crisp named Brand Selector Tabs above MacBook (eliminates dual-arrow confusion!)
+  if (selectorBar) {
+    selectorBar.innerHTML = CREATIVE_BRANDS.map((b, i) => {
+      const fmtTag = b.format === "slides" ? "→" : "↓";
+      return (
+        `<button type="button" class="proj-tab brand-tab${i === 0 ? " active" : ""}" role="tab" aria-selected="${i === 0}" data-brand-idx="${i}">` +
+        `<span class="proj-tab-num">0${i + 1}</span>` +
+        `<span>${b.shortName}</span>` +
+        `<span class="brand-tab-fmt" aria-hidden="true">${fmtTag}</span>` +
+        `</button>`
+      );
+    }).join("");
+
+    selectorBar.addEventListener("click", (e) => {
+      const tab = e.target.closest("[data-brand-idx]");
+      if (!tab) return;
+      renderBrand(Number(tab.dataset.brandIdx));
+    });
+  }
 
   const flipZoom = createMacFlipZoomController({
     stage,
@@ -5063,9 +5090,9 @@ function initBrandingShowcase() {
     const statLabel = `${pct}%`;
     if (screenStatus) screenStatus.textContent = statLabel;
     if (innerStatus) innerStatus.textContent = `${statLabel} ${atEnd ? "↑" : "↓"}`;
-    if (screenNextTxt) screenNextTxt.textContent = atEnd ? "Inicio" : "Avanzar";
+    if (screenNextTxt) screenNextTxt.textContent = atEnd ? "Inicio" : "Bajar";
     if (screenNextArrow) screenNextArrow.textContent = atEnd ? "↑" : "↓";
-    if (innerNextTxt) innerNextTxt.textContent = atEnd ? "Inicio" : "Avanzar";
+    if (innerNextTxt) innerNextTxt.textContent = atEnd ? "Volver arriba" : "Bajar bloque";
   }
 
   function renderSlide(idx) {
@@ -5081,7 +5108,7 @@ function initBrandingShowcase() {
       slideImg.alt = `${brand.title} — ${slide.label}`;
     }
     const padNum = (n) => (n < 10 ? `0${n}` : `${n}`);
-    const stat = `${padNum(activeSlideIdx + 1)} / ${padNum(slides.length)}`;
+    const stat = `${padNum(activeSlideIdx + 1)}/${padNum(slides.length)}`;
     if (macProgress) macProgress.style.width = `${Math.round(((activeSlideIdx + 1) / slides.length) * 100)}%`;
     if (macUrlPill) macUrlPill.textContent = `${brand.urlPill || brand.shortName} · ${slide.label}`;
     if (screenStatus) screenStatus.textContent = stat;
@@ -5115,11 +5142,21 @@ function initBrandingShowcase() {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
     const isScroll = brand.format === "scroll";
 
+    if (selectorBar) {
+      selectorBar.querySelectorAll("[data-brand-idx]").forEach((t, ti) => {
+        const isAct = ti === activeBrandIdx;
+        t.classList.toggle("active", isAct);
+        t.setAttribute("aria-selected", String(isAct));
+        if (isAct && typeof t.scrollIntoView === "function") {
+          t.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
+        }
+      });
+    }
+
     if (brandLogoEl) brandLogoEl.innerHTML = brand.logoHtml;
-    if (counterEl) counterEl.textContent = `0${activeBrandIdx + 1} / 0${total}`;
     if (titleEl) titleEl.textContent = brand.title;
     if (descEl) descEl.textContent = brand.desc;
-    if (modeHintEl) modeHintEl.textContent = isScroll ? "SCROLL FLUIDO ↓" : "DIAPOSITIVAS 16:10 →";
+    if (modeHintEl) modeHintEl.textContent = isScroll ? "SCROLL FLUIDO ↓" : "PRESENTACIÓN 16:10 →";
 
     if (swatchesEl) {
       swatchesEl.innerHTML = brand.swatches
@@ -5134,8 +5171,13 @@ function initBrandingShowcase() {
     slidePane.hidden = isScroll;
     stage.dataset.brandFormat = brand.format;
 
-    if (screenPrevBtn) screenPrevBtn.textContent = isScroll ? "↑" : "←";
-    if (innerPrevIcon) innerPrevIcon.textContent = isScroll ? "↑" : "←";
+    if (screenPrevBtn) {
+      screenPrevBtn.textContent = isScroll ? "↑" : "←";
+      screenPrevBtn.title = isScroll ? "Subir bloque" : "Lámina anterior";
+    }
+    if (innerPrevIcon) {
+      innerPrevIcon.textContent = isScroll ? "↑" : "← Anterior";
+    }
 
     if (isScroll) {
       if (scrollImg) {
@@ -5144,17 +5186,17 @@ function initBrandingShowcase() {
       }
       if (macUrlPill) macUrlPill.textContent = brand.urlPill || brand.shortName;
       scrollPane.scrollTo({ top: 0, behavior: "instant" });
-      if (screenNextTxt) screenNextTxt.textContent = "Avanzar";
+      if (screenNextTxt) screenNextTxt.textContent = "Bajar";
       if (screenNextArrow) screenNextArrow.textContent = "↓";
-      if (innerNextTxt) innerNextTxt.textContent = "Avanzar";
+      if (innerNextTxt) innerNextTxt.textContent = "Bajar bloque";
       if (screenStatus) screenStatus.textContent = "0%";
       if (innerStatus) innerStatus.textContent = "0% ↓";
       if (macProgress) macProgress.style.width = "10%";
       requestAnimationFrame(updateScrollProgressUI);
     } else {
-      if (screenNextTxt) screenNextTxt.textContent = "Avanzar";
+      if (screenNextTxt) screenNextTxt.textContent = "Siguiente";
       if (screenNextArrow) screenNextArrow.textContent = "→";
-      if (innerNextTxt) innerNextTxt.textContent = "Avanzar";
+      if (innerNextTxt) innerNextTxt.textContent = "Siguiente lámina";
       renderSlide(0);
     }
   }
@@ -5186,8 +5228,6 @@ function initBrandingShowcase() {
     });
   }
 
-  if (prevBtn) prevBtn.addEventListener("click", () => renderBrand(activeBrandIdx - 1));
-  if (nextBtn) nextBtn.addEventListener("click", () => renderBrand(activeBrandIdx + 1));
   if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeBrandIdx].key));
   if (zoomActionBtn) zoomActionBtn.addEventListener("click", () => flipZoom.setZoom(!flipZoom.isZoomed()));
 
@@ -5206,6 +5246,150 @@ function initBrandingShowcase() {
 
   renderBrand(0);
   flipZoom.updateLidAngle();
+}
+
+/* 6C. Interactive Rebrand Before/After Curtain + Social Media Wall & Lightbox */
+function initSocialStudio() {
+  const compare = document.getElementById("rebrandCompare");
+  const grid = document.getElementById("socialWallGrid");
+  const filtersEl = document.getElementById("socialFilters");
+  const countEl = document.getElementById("socialCountBadge");
+
+  const lbEl = document.getElementById("socialLightbox");
+  const lbBadge = document.getElementById("socialLbBadge");
+  const lbTitle = document.getElementById("socialLbTitle");
+  const lbCount = document.getElementById("socialLbCount");
+  const lbImg = document.getElementById("socialLbImg");
+  const lbPrev = document.getElementById("socialLbPrev");
+  const lbNext = document.getElementById("socialLbNext");
+  const lbClose = document.getElementById("socialLbClose");
+
+  // 1. Tactile Before / After Rebrand Slider
+  if (compare) {
+    let dragging = false;
+    let pct = 50;
+
+    function setSplit(nextPct) {
+      pct = Math.max(8, Math.min(92, nextPct));
+      compare.style.setProperty("--split", `${pct.toFixed(1)}%`);
+      compare.setAttribute("aria-valuenow", String(Math.round(pct)));
+    }
+
+    function updateFromPointer(clientX) {
+      const rect = compare.getBoundingClientRect();
+      if (!rect.width) return;
+      setSplit(((clientX - rect.left) / rect.width) * 100);
+    }
+
+    compare.addEventListener("pointerdown", (e) => {
+      dragging = true;
+      compare.setPointerCapture(e.pointerId);
+      updateFromPointer(e.clientX);
+    });
+    compare.addEventListener("pointermove", (e) => {
+      if (dragging) updateFromPointer(e.clientX);
+    });
+    const endDrag = () => { dragging = false; };
+    compare.addEventListener("pointerup", endDrag);
+    compare.addEventListener("pointercancel", endDrag);
+    compare.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowLeft") { e.preventDefault(); setSplit(pct - 5); }
+      if (e.key === "ArrowRight") { e.preventDefault(); setSplit(pct + 5); }
+    });
+  }
+
+  // 2. Niche Filterable Social Media Grid + Lightbox
+  if (!grid || !CREATIVE_SOCIAL_POSTS.length) return;
+  let activeCat = "all";
+  let currentList = CREATIVE_SOCIAL_POSTS.slice();
+  let lbIdx = 0;
+
+  function renderPosts(cat) {
+    activeCat = cat;
+    currentList = cat === "all"
+      ? CREATIVE_SOCIAL_POSTS.slice()
+      : CREATIVE_SOCIAL_POSTS.filter((p) => p.cat === cat);
+
+    grid.classList.toggle("is-filtered", cat !== "all");
+    if (countEl) {
+      const catName = cat === "all" ? "ACTIVOS" : (SOCIAL_CAT_LABELS[cat] || cat).toUpperCase();
+      countEl.textContent = `${currentList.length} ARTES · ${catName}`;
+    }
+
+    grid.innerHTML = currentList
+      .map(
+        (p, i) =>
+          `<button type="button" class="social-tile" data-post-idx="${i}" aria-label="${p.client} — ${p.title}">` +
+          `<img src="${p.src}" alt="${p.client} — ${p.title}" loading="lazy" decoding="async" />` +
+          `<div class="social-tile-overlay">` +
+          `<span class="social-tile-client">${p.client}</span>` +
+          `<span class="social-tile-zoom">Ampliar ↗</span>` +
+          `</div>` +
+          `</button>`
+      )
+      .join("");
+  }
+
+  function showLightboxItem(idx) {
+    if (!lbEl || !currentList.length) return;
+    lbIdx = ((idx % currentList.length) + currentList.length) % currentList.length;
+    const item = currentList[lbIdx];
+    const pad = (n) => (n < 10 ? `0${n}` : `${n}`);
+    if (lbBadge) lbBadge.textContent = (SOCIAL_CAT_LABELS[item.cat] || item.cat).toUpperCase();
+    if (lbTitle) lbTitle.textContent = `${item.client} — ${item.title}`;
+    if (lbCount) lbCount.textContent = `${pad(lbIdx + 1)} / ${pad(currentList.length)}`;
+    if (lbImg) {
+      lbImg.src = item.src;
+      lbImg.alt = `${item.client} — ${item.title}`;
+    }
+  }
+
+  function openLightbox(idx) {
+    if (!lbEl) return;
+    showLightboxItem(idx);
+    lbEl.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (lbClose) requestAnimationFrame(() => lbClose.focus());
+  }
+
+  function closeLightbox() {
+    if (!lbEl || lbEl.hidden) return;
+    lbEl.hidden = true;
+    document.body.style.overflow = "";
+  }
+
+  if (filtersEl) {
+    filtersEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-social-filter]");
+      if (!btn) return;
+      filtersEl.querySelectorAll("[data-social-filter]").forEach((b) => b.classList.remove("active"));
+      btn.classList.add("active");
+      renderPosts(btn.dataset.socialFilter);
+    });
+  }
+
+  grid.addEventListener("click", (e) => {
+    const tile = e.target.closest("[data-post-idx]");
+    if (!tile) return;
+    openLightbox(Number(tile.dataset.postIdx));
+  });
+
+  if (lbPrev) lbPrev.addEventListener("click", () => showLightboxItem(lbIdx - 1));
+  if (lbNext) lbNext.addEventListener("click", () => showLightboxItem(lbIdx + 1));
+  if (lbClose) lbClose.addEventListener("click", closeLightbox);
+  if (lbEl) {
+    lbEl.addEventListener("click", (e) => {
+      if (e.target === lbEl) closeLightbox();
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (!lbEl || lbEl.hidden) return;
+    if (e.key === "Escape") closeLightbox();
+    if (e.key === "ArrowLeft") showLightboxItem(lbIdx - 1);
+    if (e.key === "ArrowRight") showLightboxItem(lbIdx + 1);
+  });
+
+  renderPosts("all");
 }
 
 /* 7. True-Physics Elastic 8-Handle Figma Bounding Box (Straight Edge Stretch + Opposite-Corner Anchor!) */
@@ -5738,6 +5922,7 @@ document.addEventListener("DOMContentLoaded", () => {
   initCurveGallery();
   initHardwareShowcase();
   initBrandingShowcase();
+  initSocialStudio();
   initRadialArc();
   initFigmaDeform();
   initKineticUI();
