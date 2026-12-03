@@ -54,14 +54,16 @@ const CASE_STUDIES = {
 const CREATIVE_BRANDS = [
   {
     key: "sig",
+    format: "slides",
     shortName: "SIG Terra Nova",
     kicker: "01 · Inmobiliaria & Urbanismo · 33 Láminas",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1a1a1a;border:1px solid rgba(127,255,0,0.45);font-weight:800;font-size:10px;color:#7FFF00">TN</span><span>SIG TERRA NOVA</span><span class="hw-brand-sub">IDENTIDAD VISUAL · 33 LÁMINAS</span>`,
+    urlPill: "sig-terra-nova · Presentación 16:10",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1a1a1a;border:1px solid rgba(127,255,0,0.45);font-weight:800;font-size:10px;color:#7FFF00">TN</span><span>SIG TERRA NOVA</span><span class="hw-brand-sub">DIAPOSITIVAS 16:10</span>`,
     swatches: ["#1A1A1A", "#7FFF00", "#C9CCCF", "#FFFFFF"],
     title: "SIG Terra Nova Developments",
-    desc: "Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué, flota y vallas.",
+    desc: "Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué y flota.",
     image: "assets/brand-sig-01.jpg",
-    plates: [
+    slides: [
       { src: "assets/brand-sig-01.jpg", label: "Portada" },
       { src: "assets/brand-sig-02.jpg", label: "Logotipo" },
       { src: "assets/brand-sig-03.jpg", label: "Paleta" },
@@ -79,146 +81,163 @@ const CREATIVE_BRANDS = [
     liveUrl: "https://www.behance.net/marvicjusto"
   },
   {
+    key: "miky",
+    format: "scroll",
+    shortName: "MIKY GH",
+    kicker: "02 · Streamer & Merchandising · Manual Completo",
+    urlPill: "miky-gh · Manual Scroll Completo",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#FE0606;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
+    swatches: ["#FE0606", "#111111", "#E5E5E5", "#FFFFFF"],
+    title: "MIKY — Identidad Stream, Esports & Merchandising",
+    desc: "Manual vertical completo: evolución de boceto e ilustración del creador, construcción sobre grilla roja, tipografía Long Shot + Poppins, overlays de Twitch y línea textil.",
+    image: "assets/brand-miky-full.jpg",
+    scrollImage: "assets/brand-miky-full.jpg",
+    challenge:
+      "Construir un universo visual completo para streamer y creador de contenido con identidad reconocible en overlays en vivo, miniaturas, banderas, t-shirts, gorras y coleccionables.",
+    role:
+      "Bocetado e ilustración del personaje, diseño de wordmark e ícono M, sistema tipográfico Long Shot + Poppins, escenas Offline/Stream, banners de canal y montajes reales de mercancía.",
+    stack: ["Ilustración Mascota", "Grilla Wordmark", "Stream Overlays", "Línea Merch"],
+    impact:
+      "Sistema de marca de alto contraste empleado en streams, banners multicanal y producción completa de mercancía oficial.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "cashoy",
+    format: "slides",
+    shortName: "Ca$hoy",
+    kicker: "03 · Movilidad & Fintech · 25 Páginas",
+    urlPill: "cashoy · Manual Uber Drivers 16:10",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#0a0e0a;border:1px solid #11EB01;font-weight:900;font-size:11px;color:#11EB01">C$</span><span>CA$HOY DRIVERS</span><span class="hw-brand-sub">DIAPOSITIVAS 16:10</span>`,
+    swatches: ["#11EB01", "#01BB02", "#000000", "#FFFFFF"],
+    title: "Ca$hoy · Liquidez Diaria para Conductores Uber",
+    desc: "Sistema visual de alto impacto urbano en verde neón #11EB01 y negro puro: concepto gráfico de calendario + ventana de vehículo, vallas, rotulación de oficinas, UI móvil y uniformes.",
+    image: "assets/brand-cashoy-01.jpg",
+    slides: [
+      { src: "assets/brand-cashoy-01.jpg", label: "Portada HOY" },
+      { src: "assets/brand-cashoy-02.jpg", label: "Logotipo Oficial" },
+      { src: "assets/brand-cashoy-03.jpg", label: "Concepto Ventana" },
+      { src: "assets/brand-cashoy-04.jpg", label: "Paleta & Tipografía" },
+      { src: "assets/brand-cashoy-05.jpg", label: "Usos & Retícula" },
+      { src: "assets/brand-cashoy-06.jpg", label: "Mupi Urbano" },
+      { src: "assets/brand-cashoy-07.jpg", label: "Carpeta Fecha" },
+      { src: "assets/brand-cashoy-08.jpg", label: "Tarjetas QR" },
+      { src: "assets/brand-cashoy-09.jpg", label: "Oficina Recepción" },
+      { src: "assets/brand-cashoy-10.jpg", label: "Recepción & Carnet" },
+      { src: "assets/brand-cashoy-11.jpg", label: "Uniforme Staff" },
+      { src: "assets/brand-cashoy-12.jpg", label: "App Cobro Diario" }
+    ],
+    challenge:
+      "Transmitir cobro inmediato y confianza financiera a conductores de Uber con un lenguaje directo de calle, cero tecnicismos bancarios y visibilidad nocturna extrema.",
+    role:
+      "Dirección creativa, logotipo Ca$hoy con símbolo de calendario diario, encuadre fotográfico en ventana de auto, mupis callejeros, papelería operativa, carnets, señalética de sucursal y UI.",
+    stack: ["Logo & Concepto", "Mupis & Vallas", "Señalética Sucursal", "UI & Uniformes"],
+    impact:
+      "Identidad comercial desplegada en vía pública, atención presencial y piezas digitales de adquisición con reconocimiento instantáneo.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
+    key: "milagros",
+    format: "scroll",
+    shortName: "Milagros de Amor",
+    kicker: "04 · Fundación & Impacto Social",
+    urlPill: "milagros-de-amor · Regalando Sonrisas",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#F2C406;font-weight:900;font-size:10px;color:#113A5C">MA</span><span>MILAGROS DE AMOR</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
+    swatches: ["#F2C406", "#1D71B8", "#F3A001", "#113A5C"],
+    title: "Milagros de Amor (MA) · Fundación Infantil",
+    desc: "Monograma continuo de corazón + iniciales MA en amarillo sol y azul calma, dirección fotográfica humana bajo el lema «Regalando sonrisas», paleta principal/secundaria y patrón gráfico.",
+    image: "assets/brand-milagros-full.jpg",
+    scrollImage: "assets/brand-milagros-full.jpg",
+    challenge:
+      "Crear una identidad cálida, optimista y memorable para fundación infantil, evitando clichés asistencialistas y generando cercanía real con donantes y familias.",
+    role:
+      "Diseño de isotipo enlace corazón MA, máscara orgánica para fotografía documental, sistema cromático dual amarillo/azul con gradientes, patrón de marca y piezas educativas.",
+    stack: ["Monograma Corazón", "Dirección Fotográfica", "Paleta & Degradados", "Patrón Visual"],
+    impact:
+      "Identidad unificada aplicada en campañas de sensibilización, redes sociales y material comunitario de la fundación.",
+    liveUrl: "https://www.behance.net/marvicjusto"
+  },
+  {
     key: "viral",
+    format: "scroll",
     shortName: "Viral Studio",
-    kicker: "02 · Agencia de Marketing Digital",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#111216;border:1px solid rgba(230,57,70,0.6);font-weight:800;font-size:11px;color:#E63946">V</span><span>VIRAL STUDIO</span><span class="hw-brand-sub">AGENCIA DE MARKETING</span>`,
+    kicker: "05 · Agencia de Marketing Digital",
+    urlPill: "viral-studio · Manual Scroll Continuo",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#111216;border:1px solid rgba(230,57,70,0.6);font-weight:800;font-size:11px;color:#E63946">V</span><span>VIRAL STUDIO</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#DC3B3B", "#00A8E2", "#F84776", "#2A2A2A"],
     title: "Viral · Agencia de Marketing Digital",
-    desc: "Manual vertical completo para agencia creativa: variaciones de isotipo con destello degradado, retícula de área de protección, usos incorrectos, merchandising, banners y kit social.",
-    image: "assets/brand-viral-01.jpg",
-    plates: [
-      { src: "assets/brand-viral-01.jpg", label: "Logo & Variaciones" },
-      { src: "assets/brand-viral-02.jpg", label: "Retícula & Paleta" },
-      { src: "assets/brand-viral-03.jpg", label: "Papelería & QR" },
-      { src: "assets/brand-viral-04.jpg", label: "Merchandising" },
-      { src: "assets/brand-viral-05.jpg", label: "Posts & Historias" },
-      { src: "assets/brand-viral-06.jpg", label: "Portadas & Firma" }
-    ],
+    desc: "Manual vertical continuo para agencia creativa: variaciones de isotipo con destello degradado, área de protección, usos incorrectos, merchandising, banners multicanal y kit social.",
+    image: "assets/brand-viral-full.jpg",
+    scrollImage: "assets/brand-viral-full.jpg",
     challenge:
       "Construir una identidad versátil y memorable para agencia digital que funcionara tanto en fondos claros como oscuros, textiles, señalética de estudio y portadas multicanal.",
     role:
       "Diseño integral del sistema visual, grillas constructivas, paleta de gradientes, papelería corporativa, firmas de correo, merchandising y plantillas para redes.",
     stack: ["Variaciones Isotipo", "Retícula & Usos", "Merch & Textiles", "Kit Redes Sociales"],
     impact:
-      "Identidad matriz utilizada activamente por la agencia para representar a más de 120 clientes en campañas digitales.",
+      "Identidad matriz utilizada activamente por la agencia en propuestas comerciales, redes oficiales y credenciales del equipo.",
     liveUrl: "https://www.behance.net/marvicjusto"
   },
   {
-    key: "miky",
-    shortName: "MIKY",
-    kicker: "03 · Marca Urbana & Merchandising",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E63946;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">BRANDING URBANO</span>`,
-    swatches: ["#D92323", "#141414", "#F4F4F4", "#C88A5B"],
-    title: "MIKY — Identidad Urbana & Merchandising",
-    desc: "Wordmark de alto impacto visual sobre grilla roja, ilustración de personaje, vasos coleccionables, t-shirt serigrafiada y gorra bordada para creador urbano.",
-    image: "assets/brand-miky-01.jpg",
-    plates: [
-      { src: "assets/brand-miky-01.jpg", label: "Logo & Personaje" },
-      { src: "assets/brand-miky-02.jpg", label: "Vaso Colección" },
-      { src: "assets/brand-miky-03.jpg", label: "Ropa & Gorra" }
-    ],
+    key: "ora",
+    format: "scroll",
+    shortName: "ORA Residences",
+    kicker: "06 · Real Estate de Lujo · Las Terrenas",
+    urlPill: "ora-residences · Las Terrenas Branding",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#016970;border:1px solid #B59A8C;font-weight:800;font-size:10px;color:#FFF">OR</span><span>ORA RESIDENCES</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
+    swatches: ["#016970", "#B59A8C", "#EEE3DF", "#8FD0D2"],
+    title: "ORA Residences · Arquitectura Costera Las Terrenas",
+    desc: "Manual inmobiliario completo: logotipo editorial Brolian Black + Raleway Light, paleta verde agua y arena coralina, set de iconografía de amenidades, señalética, uniformes y vallas.",
+    image: "assets/brand-ora-full.jpg",
+    scrollImage: "assets/brand-ora-full.jpg",
     challenge:
-      "Dotar a un creador de contenido de una marca con fuerza street-wear que destacara en miniaturas, ropa, accesorios y contenido vertical con sello propio.",
+      "Traducir la calma y exclusividad arquitectónica de Las Terrenas en un sistema visual elegante aplicable a rótulos arquitectónicos, llaves, uniformes y pauta exterior.",
     role:
-      "Diseño tipográfico custom de logotipo, versión positivo/negativo con textura, dirección visual de personaje y montaje realista de línea de productos.",
-    stack: ["Wordmark Custom", "Ilustración Mascota", "T-Shirts & Gorras", "Productos"],
+      "Wordmark tipográfico con acento de arco curvo, textura marina en patrón circular, familia de 9 íconos de amenidades, señalética de gimnasio/vías, papelería VIP y vallas.",
+    stack: ["Editorial & Wordmark", "9 Íconos Custom", "Señalética Obra", "Vallas & Papelería"],
     impact:
-      "Identidad de alto contraste lista para producción textil y posicionamiento visual en YouTube, Reels y TikTok.",
+      "Identidad arquitectónica completa lista para comercialización internacional de villas y desarrollo de señalética in situ.",
     liveUrl: "https://www.behance.net/marvicjusto"
   },
   {
-    key: "meggie",
-    shortName: "Meggie Rodríguez",
-    kicker: "04 · Fitness & Personal Training",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E11D48;font-weight:800;font-size:10px;color:#fff">MR</span><span>MEGGIE RODRÍGUEZ</span><span class="hw-brand-sub">PERSONAL TRAINER</span>`,
-    swatches: ["#F42535", "#2E2E2E", "#FFE7E9", "#FEF8F8"],
-    title: "Meggie Rodríguez · Personal Trainer",
-    desc: "Monograma dinámico MR en cinta continua, versiones cromáticas y sistema tipográfico enérgico para marca personal de entrenamiento y vida fitness.",
-    image: "assets/brand-meggie-01.jpg",
-    plates: [
-      { src: "assets/brand-meggie-01.jpg", label: "Logo & Variaciones" },
-      { src: "assets/brand-meggie-02.jpg", label: "Tipografía & Paleta" },
-      { src: "assets/brand-meggie-03.jpg", label: "Tarjetas & Carnets" },
-      { src: "assets/brand-meggie-04.jpg", label: "Hoodie & Gorra" }
-    ],
+    key: "poder",
+    format: "scroll",
+    shortName: "El Poder del Saber",
+    kicker: "07 · Rebrand Educativo · Infantil",
+    urlPill: "el-poder-del-saber · Rebrand Completo",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#5B217F;border:1px solid #E4007F;font-weight:800;font-size:10px;color:#FFD200">PS</span><span>EL PODER DEL SABER</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
+    swatches: ["#5B217F", "#E4007F", "#FFD200", "#1C1464"],
+    title: "El Poder del Saber · Transformación & Rebrand Educativo",
+    desc: "Comparativa Antiguo vs. Nuevo: evolución hacia mascota cerebro sonriente multicolor, sistema de patrones escolares, carnets estudiantiles/docentes, tazas, flyers y tarjetas QR.",
+    image: "assets/brand-poder-full.jpg",
+    scrollImage: "assets/brand-poder-full.jpg",
     challenge:
-      "Representar movimiento, disciplina y fuerza femenina mediante un isotipo memorable adaptable a ropa deportiva, flyers y reels de entrenamiento.",
+      "Modernizar la imagen tradicional de una institución educativa infantil para conectar con padres jóvenes y transmitir alegría de aprender sin perder seriedad académica.",
     role:
-      "Diseño de monograma caligráfico-vectorial MR, variaciones positivo/negativo, selección tipográfica, paleta carmesí/carbón y aplicaciones físicas.",
-    stack: ["Monograma MR", "Paleta & Tipografía", "Carnets & Tarjetas", "Indumentaria"],
+      "Rediseño completo de logotipo, creación de personaje cerebral colorido, patrones doodle educativos, portadas de matrícula, carnets institucionales y papelería corporativa.",
+    stack: ["Rebrand Antiguo/Nuevo", "Mascota Educativa", "Patrones Escolares", "Carnets & Flyers"],
     impact:
-      "Marca cohesionada utilizada también en campañas de animación IA, portadas de Reels y material promocional deportivo.",
+      "Renovación visual integral que elevó la percepción institucional en materiales escolares, impresos y campañas de inscripción.",
     liveUrl: "https://www.behance.net/marvicjusto"
   },
   {
-    key: "mingo",
-    shortName: "Mingo Hot-Dog",
-    kicker: "05 · Gastronomía · Desde 1998",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#591C2B;border:1px solid #C89B54;font-weight:800;font-size:10px;color:#F7F3E3">MH</span><span>MINGO HOT-DOG</span><span class="hw-brand-sub">DESDE 1998</span>`,
-    swatches: ["#5D1C2F", "#C39457", "#F9F7D9", "#FEF8F8"],
-    title: "Mingo Hot-Dog · Tradición desde 1998",
-    desc: "Diseño de mascota ilustrada y emblema clásico con rótulo histórico, variaciones cromáticas en vino tinto, crema y dorado para empaques, menú y rótulos de comida rápida.",
-    image: "assets/brand-mingo-01.jpg",
-    plates: [
-      { src: "assets/brand-mingo-01.jpg", label: "Emblema & Mascota" },
-      { src: "assets/brand-mingo-02.jpg", label: "Tipografía & Paleta" },
-      { src: "assets/brand-mingo-03.jpg", label: "Tarjetas & Carnets" },
-      { src: "assets/brand-mingo-04.jpg", label: "Uniformes & Gorra" }
-    ],
+    key: "social",
+    format: "scroll",
+    shortName: "Campañas & Social Media",
+    kicker: "08 · Dirección de Arte & Diseño Gráfico",
+    urlPill: "social-media · 18 Piezas Reales de Campaña",
+    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#E63946;font-weight:900;font-size:10px;color:#fff">DG</span><span>DISEÑO SOCIAL</span><span class="hw-brand-sub">SCROLL VERTICAL · 18 ARTES</span>`,
+    swatches: ["#00B4D8", "#F2C406", "#10B981", "#E63946"],
+    title: "Diseño Gráfico & Campañas Social Media Multi-Nicho",
+    desc: "Curaduría de 18 piezas gráficas para campañas reales en República Dominicana: odontología, fundación infantil, suplementos deportivos, fintech de préstamos, bebidas y retail.",
+    image: "assets/brand-social-full.jpg",
+    scrollImage: "assets/brand-social-full.jpg",
     challenge:
-      "Renovar una marca gastronómica con trayectoria desde 1998 manteniendo el carisma popular y logrando un emblema limpio para rótulos luminosos y redes.",
+      "Adaptar el tono visual, fotomontaje publicitario y jerarquía tipográfica para 6 industrias distintas manteniendo alto CTR en Instagram, Facebook Ads y WhatsApp.",
     role:
-      "Ilustración vectorial de mascota, emblema tipográfico curvo, versiones a una tinta para empaques y guía visual de aplicación.",
-    stack: ["Mascot Design", "Emblema Clásico", "Papelería & Carnets", "Uniformes"],
+      "Dirección de arte, recorte y composición en Photoshop, tipografía promocional de alto contraste y adaptación multiformato enfocada en conversión y claridad inmediata.",
+    stack: ["Fotomontaje Ads", "6 Nichos Comerciales", "Jerarquía Display", "Alto Contraste"],
     impact:
-      "Identidad con personalidad inmediata para puntos de venta físicos, envolturas y piezas promocionales.",
-    liveUrl: "https://www.behance.net/marvicjusto"
-  },
-  {
-    key: "retro",
-    shortName: "Retro Profit",
-    kicker: "06 · Academia Digital & Activos 3D",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:linear-gradient(135deg,#FF3D68,#F59E0B);font-weight:900;font-size:10px;color:#fff">RP</span><span>RETRO PROFIT</span><span class="hw-brand-sub">SISTEMA DIGITAL 3D</span>`,
-    swatches: ["#FF2E63", "#111216", "#F59E0B", "#2DD4BF"],
-    title: "Retro Profit (RP) · Academia & Trading",
-    desc: "Monograma geométrico RP, tipografía Outfit SemiBold, set de recursos e íconos 3D propios y aplicaciones en hoodies y promocionales para comunidad digital.",
-    image: "assets/brand-retro-01.jpg",
-    plates: [
-      { src: "assets/brand-retro-01.jpg", label: "Logo & Iconos 3D" },
-      { src: "assets/brand-retro-02.jpg", label: "Taza & Hoodie" }
-    ],
-    challenge:
-      "Alejar una marca de comunidad financiera digital de la estética oscura genérica, creando un sistema vibrante con activos 3D propios para anuncios.",
-    role:
-      "Diseño del monograma RP, dirección cromática neón-retro, librería modular de elementos 3D y mockups de indumentaria y merchandising.",
-    stack: ["Monograma RP", "Tipografía Outfit", "Pack Íconos 3D", "Merchandising"],
-    impact:
-      "Sistema visual listo para escalar creatividades en Meta Ads, miniaturas educativas y línea oficial de ropa.",
-    liveUrl: "https://www.behance.net/marvicjusto"
-  },
-  {
-    key: "crimaya",
-    shortName: "Crimaya",
-    kicker: "07 · Logística & Distribución B2B",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1A2232;border:1px solid #5B8BD0;font-weight:800;font-size:10px;color:#5B8BD0">CR</span><span>CRIMAYA DOMINICANA</span><span class="hw-brand-sub">DISTRIBUCIÓN · LOGÍSTICA</span>`,
-    swatches: ["#5D90CB", "#181C24", "#EDF4FB", "#F8F9FE"],
-    title: "Crimaya Dominicana · Distribución",
-    desc: "Isotipo funcional de caja en movimiento con flecha ascendente, sistema de contraste azul acero/marino y aplicaciones corporativas para distribuidora comercial.",
-    image: "assets/brand-crimaya-01.jpg",
-    plates: [
-      { src: "assets/brand-crimaya-01.jpg", label: "Logo & Variaciones" },
-      { src: "assets/brand-crimaya-02.jpg", label: "Tipografía & Paleta" },
-      { src: "assets/brand-crimaya-03.jpg", label: "Tarjetas & Carnets" },
-      { src: "assets/brand-crimaya-04.jpg", label: "Uniformes & Gorra" }
-    ],
-    challenge:
-      "Proyectar confianza, dinamismo logístico y solidez B2B para una empresa dominicana de distribución de productos.",
-    role:
-      "Diseño de isotipo sintético en caja + flecha, variantes monocromáticas para sellos/empaques, tipografía geométrica y aplicaciones operativas.",
-    stack: ["Isotipo B2B", "Sistema Acero", "Papelería & Carnets", "Uniformes"],
-    impact:
-      "Manual limpio aplicable a cajas de despacho, uniformes de reparto, facturas y presencia digital corporativa.",
+      "Colección de piezas publicitarias listas para pauta diaria en clínicas, fundaciones, consumo masivo y servicios financieros.",
     liveUrl: "https://www.behance.net/marvicjusto"
   }
 ];
@@ -4301,8 +4320,10 @@ function openCaseModal(caseKey) {
   lastModalTriggerEl = document.activeElement instanceof HTMLElement ? document.activeElement : null;
   document.getElementById("modalKicker").textContent = data.kicker;
   document.getElementById("modalTitle").textContent = data.title;
-  document.getElementById("modalImg").src = data.image;
-  document.getElementById("modalImg").alt = data.title;
+  const modalImg = document.getElementById("modalImg");
+  modalImg.src = data.image;
+  modalImg.alt = data.title;
+  modalImg.classList.toggle("is-scroll-cover", data.format === "scroll");
   document.getElementById("modalChallenge").textContent = data.challenge;
   document.getElementById("modalRole").textContent = data.role;
   document.getElementById("modalImpact").textContent = data.impact;
@@ -4441,13 +4462,161 @@ function initReveal() {
 }
 
 /* 6. Interactive 3D Hardware Showcase (Scroll-Opening MacBook <-> iPhone 16 Pro) */
+/* Shared True-FLIP MacBook Zoom & Scroll-Driven Clamshell Lid Controller */
+function createMacFlipZoomController({ stage, laptopWrap, macLid, zoomBtn, backdrop, canZoomIn, onBeforeZoom, onAfterRestore, onZoomStateChange }) {
+  let isZoomed = false;
+  let flipState = null;
+  let zoomTimer = null;
+  const hostSection = stage ? stage.closest(".section") : null;
+
+  function setZoom(zoom) {
+    if (!laptopWrap || !stage) return;
+    if (zoomTimer) { clearTimeout(zoomTimer); zoomTimer = null; }
+    if (zoom === isZoomed) return;
+    isZoomed = zoom;
+
+    if (zoom) {
+      if (canZoomIn) canZoomIn();
+      if (hostSection) hostSection.classList.add("is-mac-zoomed");
+      if (macLid) {
+        macLid.style.setProperty("--lid-angle", "0deg");
+        macLid.classList.add("is-flat");
+      }
+
+      const first = laptopWrap.getBoundingClientRect();
+      const sbw = window.innerWidth - document.documentElement.clientWidth;
+      const vw = document.documentElement.clientWidth;
+      const vh = window.innerHeight;
+      const zoomScale = Math.min((vw * 0.86) / first.width, (vh * 0.82) / first.height, 1.56);
+      const targetW = Math.round(first.width * zoomScale);
+
+      document.body.style.paddingRight = sbw > 0 ? `${sbw}px` : "";
+      document.body.style.overflow = "hidden";
+
+      laptopWrap.style.transition = "none";
+      stage.classList.add("is-zoomed", "phone-away");
+      laptopWrap.classList.add("is-zoomed");
+      laptopWrap.style.width = `${targetW}px`;
+      laptopWrap.style.maxWidth = `${targetW}px`;
+      laptopWrap.style.transform = "translate3d(-50%, -50%, 0) scale(1)";
+      if (onBeforeZoom) onBeforeZoom();
+
+      const last = laptopWrap.getBoundingClientRect();
+      const invX = (first.left + first.width / 2) - (last.left + last.width / 2);
+      const invY = (first.top + first.height / 2) - (last.top + last.height / 2);
+      const invScale = first.width / last.width;
+      flipState = { invX, invY, invScale };
+
+      laptopWrap.style.transform = `translate3d(calc(-50% + ${invX.toFixed(1)}px), calc(-50% + ${invY.toFixed(1)}px), 0) scale(${invScale.toFixed(4)})`;
+      void laptopWrap.offsetWidth;
+
+      if (backdrop) backdrop.classList.add("open");
+      laptopWrap.style.transition = "transform 0.52s cubic-bezier(0.22, 1, 0.36, 1)";
+      laptopWrap.style.transform = "translate3d(-50%, -50%, 0) scale(1)";
+    } else {
+      if (backdrop) backdrop.classList.remove("open");
+
+      const st = flipState || { invX: 0, invY: 0, invScale: 0.7 };
+      laptopWrap.style.transition = "transform 0.44s cubic-bezier(0.22, 1, 0.36, 1)";
+      laptopWrap.style.transform = `translate3d(calc(-50% + ${st.invX.toFixed(1)}px), calc(-50% + ${st.invY.toFixed(1)}px), 0) scale(${st.invScale.toFixed(4)})`;
+
+      setTimeout(() => {
+        if (!isZoomed) stage.classList.remove("phone-away");
+      }, 160);
+
+      zoomTimer = setTimeout(() => {
+        if (isZoomed) return;
+        laptopWrap.style.transition = "none";
+        laptopWrap.classList.remove("is-zoomed");
+        stage.classList.remove("is-zoomed", "phone-away");
+        if (hostSection) hostSection.classList.remove("is-mac-zoomed");
+        laptopWrap.style.width = "";
+        laptopWrap.style.maxWidth = "";
+        laptopWrap.style.transform = "";
+        document.body.style.overflow = "";
+        document.body.style.paddingRight = "";
+        if (onAfterRestore) onAfterRestore();
+        updateLidAngle();
+        void laptopWrap.offsetWidth;
+        laptopWrap.style.transition = "";
+      }, 450);
+    }
+
+    if (onZoomStateChange) onZoomStateChange(isZoomed);
+  }
+
+  function updateLidAngle() {
+    if (!macLid || !stage) return;
+    if (isZoomed || window.innerWidth <= 640 || window.innerHeight > 1400) {
+      macLid.style.setProperty("--lid-angle", "0deg");
+      macLid.classList.add("is-flat");
+      return;
+    }
+    const rect = stage.getBoundingClientRect();
+    const vh = window.innerHeight;
+    let openness = 1;
+
+    const enterStart = vh * 1.02;
+    const enterEnd = vh * 0.24;
+    if (rect.top > enterEnd) {
+      const t = Math.max(0, Math.min(1, (enterStart - rect.top) / (enterStart - enterEnd)));
+      openness = t * t * (3 - 2 * t);
+    }
+
+    const exitStart = vh * 0.54;
+    const exitEnd = -vh * 0.04;
+    if (rect.bottom < exitStart) {
+      const t = Math.max(0, Math.min(1, (rect.bottom - exitEnd) / (exitStart - exitEnd)));
+      const exitOpen = t * t * (3 - 2 * t);
+      openness = Math.min(openness, exitOpen);
+    }
+
+    const deg = -88 * (1 - openness);
+    macLid.style.setProperty("--lid-angle", `${deg.toFixed(2)}deg`);
+    macLid.classList.toggle("is-flat", openness >= 0.992);
+  }
+
+  if (zoomBtn) {
+    zoomBtn.addEventListener("click", (e) => {
+      e.stopPropagation();
+      setZoom(!isZoomed);
+    });
+  }
+  if (backdrop) {
+    backdrop.addEventListener("click", () => {
+      if (isZoomed) setZoom(false);
+    });
+  }
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && isZoomed) setZoom(false);
+  });
+
+  let lidTicking = false;
+  window.addEventListener("scroll", () => {
+    if (!lidTicking) {
+      lidTicking = true;
+      requestAnimationFrame(() => {
+        updateLidAngle();
+        lidTicking = false;
+      });
+    }
+  }, { passive: true });
+  window.addEventListener("resize", updateLidAngle);
+
+  return {
+    setZoom,
+    isZoomed: () => isZoomed,
+    updateLidAngle
+  };
+}
+
 function initHardwareShowcase() {
   const stage = document.getElementById("hardwareStage");
-  if (!stage) return;
+  const laptopFrame = document.getElementById("laptopFrame");
+  if (!stage || !laptopFrame) return;
 
   const macLid = document.getElementById("macLid");
   const macViewport = document.getElementById("macViewport");
-  const laptopFrame = document.getElementById("laptopFrame");
   const phoneFrame = document.getElementById("phoneFrame");
   const macUrlPill = document.getElementById("macUrlPill");
   const laptopLocal = document.getElementById("laptopLocalPreview");
@@ -4791,158 +4960,20 @@ function initHardwareShowcase() {
     hwModalBtn.addEventListener("click", () => openCaseModal(activeProj));
   }
 
-  const laptopWrap = document.getElementById("laptopWrap");
-  const macZoomBtn = document.getElementById("macZoomBtn");
-  const zoomBackdrop = document.getElementById("laptopZoomBackdrop");
-  let isZoomed = false;
-  let flipState = null;
-  let zoomTimer = null;
-
-  // Single-Stage True FLIP HD Zoom (Zero Phase-2 Swap, Zero Jump, Zero Scrollbar Shift, 1:1 Sharp!)
-  function setLaptopZoom(zoom) {
-    if (!laptopWrap) return;
-    if (zoomTimer) { clearTimeout(zoomTimer); zoomTimer = null; }
-    if (zoom === isZoomed) return;
-    isZoomed = zoom;
-    if (zoom && currentMode !== "laptop") setMode("laptop");
-
-    if (zoom) {
-      if (macLid) {
-        macLid.style.setProperty("--lid-angle", "0deg");
-        macLid.classList.add("is-flat");
-      }
-
-      // 1. Measure FIRST (exact resting position on screen before touching anything)
-      const first = laptopWrap.getBoundingClientRect();
-      const sbw = window.innerWidth - document.documentElement.clientWidth;
-      const vw = document.documentElement.clientWidth;
-      const vh = window.innerHeight;
-      const zoomScale = Math.min((vw * 0.86) / first.width, (vh * 0.82) / first.height, 1.52);
-      const targetW = Math.round(first.width * zoomScale);
-
-      // 2. Lock page scroll WITHOUT horizontal scrollbar shift
-      document.body.style.paddingRight = sbw > 0 ? `${sbw}px` : "";
-      document.body.style.overflow = "hidden";
-
-      // 3. Place directly into FINAL native 1:1 HD fixed box with transition: none
-      laptopWrap.style.transition = "none";
-      stage.classList.add("is-zoomed", "phone-away");
-      laptopWrap.classList.add("is-zoomed");
-      laptopWrap.style.width = `${targetW}px`;
-      laptopWrap.style.maxWidth = `${targetW}px`;
-      laptopWrap.style.transform = "translate3d(-50%, -50%, 0) scale(1)";
-      scaleLaptopIframe();
-
-      // 4. Measure LAST (exact centered HD box) & invert back to FIRST at 0.0px precision!
-      const last = laptopWrap.getBoundingClientRect();
-      const invX = (first.left + first.width / 2) - (last.left + last.width / 2);
-      const invY = (first.top + first.height / 2) - (last.top + last.height / 2);
-      const invScale = first.width / last.width;
-      flipState = { invX, invY, invScale };
-
-      laptopWrap.style.transform = `translate3d(calc(-50% + ${invX.toFixed(1)}px), calc(-50% + ${invY.toFixed(1)}px), 0) scale(${invScale.toFixed(4)})`;
-      void laptopWrap.offsetWidth; // commit exact starting pixel
-
-      // 5. PLAY straight glide to exact viewport center at native scale(1) — ZERO Phase-2 swap ever!
-      if (zoomBackdrop) zoomBackdrop.classList.add("open");
-      laptopWrap.style.transition = "transform 0.52s cubic-bezier(0.22, 1, 0.36, 1)";
-      laptopWrap.style.transform = "translate3d(-50%, -50%, 0) scale(1)";
-    } else {
-      if (zoomBackdrop) zoomBackdrop.classList.remove("open");
-
-      // Glide straight back along the exact inverse vector to the resting desk spot!
-      const st = flipState || { invX: 0, invY: 0, invScale: 0.7 };
-      laptopWrap.style.transition = "transform 0.44s cubic-bezier(0.22, 1, 0.36, 1)";
-      laptopWrap.style.transform = `translate3d(calc(-50% + ${st.invX.toFixed(1)}px), calc(-50% + ${st.invY.toFixed(1)}px), 0) scale(${st.invScale.toFixed(4)})`;
-
-      // Start gliding iPhone gently back in from the side partway through zoom-out (ZERO popping!)
-      setTimeout(() => {
-        if (!isZoomed) stage.classList.remove("phone-away");
-      }, 160);
-
-      zoomTimer = setTimeout(() => {
-        if (isZoomed) return;
-        laptopWrap.style.transition = "none";
-        laptopWrap.classList.remove("is-zoomed");
-        stage.classList.remove("is-zoomed", "phone-away");
-        laptopWrap.style.width = "";
-        laptopWrap.style.maxWidth = "";
-        laptopWrap.style.transform = "";
-        document.body.style.overflow = "";
-        document.body.style.paddingRight = "";
-        scaleLaptopIframe();
-        updateLidAngle();
-        void laptopWrap.offsetWidth;
-        laptopWrap.style.transition = "";
-      }, 450);
-    }
-  }
-
-  if (macZoomBtn) {
-    macZoomBtn.addEventListener("click", (e) => {
-      e.stopPropagation();
-      setLaptopZoom(!isZoomed);
-    });
-  }
-  if (zoomBackdrop) {
-    zoomBackdrop.addEventListener("click", () => {
-      if (isZoomed) setLaptopZoom(false);
-    });
-  }
-  document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && isZoomed) setLaptopZoom(false);
+  const flipZoom = createMacFlipZoomController({
+    stage,
+    laptopWrap: document.getElementById("laptopWrap"),
+    macLid,
+    zoomBtn: document.getElementById("macZoomBtn"),
+    backdrop: document.getElementById("laptopZoomBackdrop"),
+    canZoomIn: () => { if (currentMode !== "laptop") setMode("laptop"); },
+    onBeforeZoom: scaleLaptopIframe,
+    onAfterRestore: scaleLaptopIframe
   });
-
-  // Natural Continuous Scroll-Driven 3D MacBook Clamshell (Razor-Sharp Native 1:1 When Open!)
-  function updateLidAngle() {
-    if (!macLid) return;
-    if (isZoomed || window.innerWidth <= 640 || window.innerHeight > 1400) {
-      macLid.style.setProperty("--lid-angle", "0deg");
-      macLid.classList.add("is-flat");
-      return;
-    }
-    const rect = stage.getBoundingClientRect();
-    const vh = window.innerHeight;
-    let openness = 1;
-
-    // 1. Opening smoothly as MacBook scrolls up from bottom of viewport into center
-    const enterStart = vh * 1.02;
-    const enterEnd = vh * 0.24;
-    if (rect.top > enterEnd) {
-      const t = Math.max(0, Math.min(1, (enterStart - rect.top) / (enterStart - enterEnd)));
-      openness = t * t * (3 - 2 * t);
-    }
-
-    // 2. Closing smoothly as MacBook scrolls away upward past the center (max -88deg so it NEVER passes through the base!)
-    const exitStart = vh * 0.54;
-    const exitEnd = -vh * 0.04;
-    if (rect.bottom < exitStart) {
-      const t = Math.max(0, Math.min(1, (rect.bottom - exitEnd) / (exitStart - exitEnd)));
-      const exitOpen = t * t * (3 - 2 * t);
-      openness = Math.min(openness, exitOpen);
-    }
-
-    const deg = -88 * (1 - openness);
-    macLid.style.setProperty("--lid-angle", `${deg.toFixed(2)}deg`);
-    // Remove 3D rasterization layer once fully open so iframe text is 100% sharp!
-    macLid.classList.toggle("is-flat", openness >= 0.992);
-  }
-
-  let ticking = false;
-  window.addEventListener("scroll", () => {
-    if (!ticking) {
-      ticking = true;
-      requestAnimationFrame(() => {
-        updateLidAngle();
-        ticking = false;
-      });
-    }
-  }, { passive: true });
 
   window.addEventListener("resize", () => {
     scaleLaptopIframe();
     scaleMobileIframe();
-    updateLidAngle();
   });
 
   if ("IntersectionObserver" in window) {
@@ -4966,54 +4997,115 @@ function initHardwareShowcase() {
   if (modeMobileBtn) modeMobileBtn.classList.toggle("active", currentMode === "mobile");
   scaleLaptopIframe();
   scaleMobileIframe();
-  updateLidAngle();
+  flipZoom.updateLidAngle();
 }
 
-/* 6B. Double Editorial Spread + Fullscreen Reader Lightbox (creativo-ia.html) */
+/* 6B. 3D MacBook Pro Nature-Aware Visual Identity Showcase (creativo-ia.html) */
 function initBrandingShowcase() {
-  const stage = document.getElementById("brandScrollStage");
-  const mainImg = document.getElementById("brandMainPlate");
-  if (!stage || !mainImg || !CREATIVE_BRANDS.length) return;
+  const stage = document.getElementById("hardwareStage");
+  const scrollPane = document.getElementById("brandMacScrollPane");
+  const slidePane = document.getElementById("brandMacSlidePane");
+  if (!stage || !scrollPane || !slidePane || !CREATIVE_BRANDS.length) return;
 
-  const platePrevBtn = document.getElementById("brandPlatePrev");
-  const plateNextBtn = document.getElementById("brandPlateNext");
-  const plateBadge = document.getElementById("brandPlateCounter");
-  const expandBtn = document.getElementById("brandExpandBtn");
-  const kickerEl = document.getElementById("brandIndustryKicker");
-  const swatchesEl = document.getElementById("brandSwatches");
-  const thumbsEl = document.getElementById("brandThumbs");
-  const delivEl = document.getElementById("brandDeliverables");
+  const scrollImg = document.getElementById("brandMacScrollImg");
+  const slideImg = document.getElementById("brandMacSlideImg");
+  const macLid = document.getElementById("macLid");
+  const macUrlPill = document.getElementById("macUrlPill");
+  const macProgress = document.getElementById("macProgressBar");
+  const modeHintEl = document.getElementById("brandModeHint");
+  const quickFlipBtn = document.getElementById("brandQuickFlipBtn");
+
+  const screenPrevBtn = document.getElementById("brandScreenPrevBtn");
+  const screenStatus = document.getElementById("brandScreenStatus");
+  const screenNextTxt = document.getElementById("brandScreenNextTxt");
+  const screenNextArrow = document.getElementById("brandScreenNextArrow");
+
   const brandLogoEl = document.getElementById("hwBrandLogo");
+  const innerPrevBtn = document.getElementById("hwInnerPrevBtn");
+  const innerPrevIcon = document.getElementById("hwInnerPrevIcon");
+  const innerNextBtn = document.getElementById("hwInnerNextBtn");
+  const innerNextTxt = document.getElementById("hwInnerNextTxt");
+  const innerStatus = document.getElementById("hwInnerStatus");
+
+  const swatchesEl = document.getElementById("brandSwatches");
   const counterEl = document.getElementById("hwCounter");
   const titleEl = document.getElementById("hwTitle");
   const descEl = document.getElementById("hwDesc");
   const prevBtn = document.getElementById("hwPrevBtn");
   const nextBtn = document.getElementById("hwNextBtn");
   const modalBtn = document.getElementById("hwModalBtn");
-  const fullViewBtn = document.getElementById("hwScrollTopBtn");
-
-  const lbEl = document.getElementById("brandLightbox");
-  const lbCounter = document.getElementById("lbCounter");
-  const lbTitle = document.getElementById("lbTitle");
-  const lbFeed = document.getElementById("lbFeed");
-  const lbScroll = document.getElementById("lbScroll");
-  const lbCloseBtn = document.getElementById("lbCloseBtn");
+  const zoomActionBtn = document.getElementById("hwScrollTopBtn");
 
   let activeBrandIdx = 0;
-  let activePlateIdx = 0;
+  let activeSlideIdx = 0;
 
-  function selectPlate(plateIdx) {
+  const flipZoom = createMacFlipZoomController({
+    stage,
+    laptopWrap: document.getElementById("laptopWrap"),
+    macLid,
+    zoomBtn: document.getElementById("macZoomBtn"),
+    backdrop: document.getElementById("laptopZoomBackdrop"),
+    onZoomStateChange: (zoomed) => {
+      if (zoomActionBtn) {
+        zoomActionBtn.textContent = zoomed ? "Reducir vista ↙" : "Ampliar laptop ⛶";
+      }
+    }
+  });
+
+  function updateScrollProgressUI() {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
-    const totalP = brand.plates.length;
-    activePlateIdx = ((plateIdx % totalP) + totalP) % totalP;
-    const plate = brand.plates[activePlateIdx];
-    mainImg.src = plate.src;
-    mainImg.alt = `${brand.title} — ${plate.label}`;
-    if (plateBadge) plateBadge.textContent = `0${activePlateIdx + 1} / 0${totalP} · ${plate.label}`;
-    if (thumbsEl) {
-      thumbsEl.querySelectorAll(".brand-thumb-card").forEach((card, i) => {
-        card.classList.toggle("active", i === activePlateIdx);
-      });
+    if (!brand || brand.format !== "scroll") return;
+    const maxScroll = Math.max(0, scrollPane.scrollHeight - scrollPane.clientHeight);
+    const pct = maxScroll > 4 ? Math.min(100, Math.round((scrollPane.scrollTop / maxScroll) * 100)) : 0;
+    const atEnd = maxScroll > 4 && pct >= 96;
+
+    if (macProgress) macProgress.style.width = `${Math.max(8, pct)}%`;
+    const statLabel = `${pct}%`;
+    if (screenStatus) screenStatus.textContent = statLabel;
+    if (innerStatus) innerStatus.textContent = `${statLabel} ${atEnd ? "↑" : "↓"}`;
+    if (screenNextTxt) screenNextTxt.textContent = atEnd ? "Inicio" : "Avanzar";
+    if (screenNextArrow) screenNextArrow.textContent = atEnd ? "↑" : "↓";
+    if (innerNextTxt) innerNextTxt.textContent = atEnd ? "Inicio" : "Avanzar";
+  }
+
+  function renderSlide(idx) {
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    if (!brand || brand.format !== "slides") return;
+    const slides = brand.slides || [];
+    if (!slides.length) return;
+    activeSlideIdx = ((idx % slides.length) + slides.length) % slides.length;
+    const slide = slides[activeSlideIdx];
+
+    if (slideImg) {
+      slideImg.src = slide.src;
+      slideImg.alt = `${brand.title} — ${slide.label}`;
+    }
+    const padNum = (n) => (n < 10 ? `0${n}` : `${n}`);
+    const stat = `${padNum(activeSlideIdx + 1)} / ${padNum(slides.length)}`;
+    if (macProgress) macProgress.style.width = `${Math.round(((activeSlideIdx + 1) / slides.length) * 100)}%`;
+    if (macUrlPill) macUrlPill.textContent = `${brand.urlPill || brand.shortName} · ${slide.label}`;
+    if (screenStatus) screenStatus.textContent = stat;
+    if (innerStatus) innerStatus.textContent = `${stat} →`;
+  }
+
+  function stepInside(dir) {
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    if (!brand) return;
+    if (brand.format === "slides") {
+      renderSlide(activeSlideIdx + dir);
+      return;
+    }
+    const maxScroll = Math.max(0, scrollPane.scrollHeight - scrollPane.clientHeight);
+    if (maxScroll <= 4) return;
+    const stepPx = Math.max(180, Math.round(scrollPane.clientHeight * 0.82));
+    if (dir > 0) {
+      if (scrollPane.scrollTop >= maxScroll - 16) {
+        scrollPane.scrollTo({ top: 0, behavior: "smooth" });
+      } else {
+        scrollPane.scrollTo({ top: Math.min(maxScroll, scrollPane.scrollTop + stepPx), behavior: "smooth" });
+      }
+    } else {
+      scrollPane.scrollTo({ top: Math.max(0, scrollPane.scrollTop - stepPx), behavior: "smooth" });
     }
   }
 
@@ -5021,76 +5113,61 @@ function initBrandingShowcase() {
     const total = CREATIVE_BRANDS.length;
     activeBrandIdx = ((idx % total) + total) % total;
     const brand = CREATIVE_BRANDS[activeBrandIdx];
+    const isScroll = brand.format === "scroll";
 
-    if (kickerEl) kickerEl.textContent = brand.kicker;
     if (brandLogoEl) brandLogoEl.innerHTML = brand.logoHtml;
     if (counterEl) counterEl.textContent = `0${activeBrandIdx + 1} / 0${total}`;
     if (titleEl) titleEl.textContent = brand.title;
     if (descEl) descEl.textContent = brand.desc;
+    if (modeHintEl) modeHintEl.textContent = isScroll ? "SCROLL FLUIDO ↓" : "DIAPOSITIVAS 16:10 →";
 
     if (swatchesEl) {
       swatchesEl.innerHTML = brand.swatches
         .map(
           (hex) =>
-            `<button type="button" class="brand-swatch-btn" data-hex="${hex}" title="Copiar ${hex}">` +
-            `<span class="brand-swatch-fill" style="background:${hex}"></span>` +
-            `<span class="brand-swatch-hex">${hex}</span>` +
-            `</button>`
+            `<button type="button" class="brand-dot-swatch" data-hex="${hex}" title="Copiar color ${hex}" aria-label="Color ${hex}" style="background:${hex}"></button>`
         )
         .join("");
     }
 
-    if (thumbsEl) {
-      thumbsEl.innerHTML = brand.plates
-        .map(
-          (p, pIdx) =>
-            `<button type="button" class="brand-thumb-card${pIdx === 0 ? " active" : ""}" data-plate-idx="${pIdx}">` +
-            `<img src="${p.src}" alt="${p.label}" loading="lazy" decoding="async" />` +
-            `<span class="brand-thumb-cap">${p.label}</span>` +
-            `</button>`
-        )
-        .join("");
+    scrollPane.hidden = !isScroll;
+    slidePane.hidden = isScroll;
+    stage.dataset.brandFormat = brand.format;
+
+    if (screenPrevBtn) screenPrevBtn.textContent = isScroll ? "↑" : "←";
+    if (innerPrevIcon) innerPrevIcon.textContent = isScroll ? "↑" : "←";
+
+    if (isScroll) {
+      if (scrollImg) {
+        scrollImg.src = brand.scrollImage;
+        scrollImg.alt = `${brand.title} — Manual completo`;
+      }
+      if (macUrlPill) macUrlPill.textContent = brand.urlPill || brand.shortName;
+      scrollPane.scrollTo({ top: 0, behavior: "instant" });
+      if (screenNextTxt) screenNextTxt.textContent = "Avanzar";
+      if (screenNextArrow) screenNextArrow.textContent = "↓";
+      if (innerNextTxt) innerNextTxt.textContent = "Avanzar";
+      if (screenStatus) screenStatus.textContent = "0%";
+      if (innerStatus) innerStatus.textContent = "0% ↓";
+      if (macProgress) macProgress.style.width = "10%";
+      requestAnimationFrame(updateScrollProgressUI);
+    } else {
+      if (screenNextTxt) screenNextTxt.textContent = "Avanzar";
+      if (screenNextArrow) screenNextArrow.textContent = "→";
+      if (innerNextTxt) innerNextTxt.textContent = "Avanzar";
+      renderSlide(0);
     }
-
-    if (delivEl) {
-      delivEl.innerHTML = brand.stack.map((s) => `<span class="stack-chip">${s}</span>`).join("");
-    }
-
-    selectPlate(0);
   }
 
-  function openBrandLightbox() {
-    if (!lbEl || !lbFeed) return;
-    const brand = CREATIVE_BRANDS[activeBrandIdx];
-    if (lbCounter) lbCounter.textContent = `0${activeBrandIdx + 1} / 0${CREATIVE_BRANDS.length}`;
-    if (lbTitle) lbTitle.textContent = brand.title;
-    lbFeed.classList.toggle("is-slides", brand.key === "sig");
-    lbFeed.innerHTML = brand.plates
-      .map((p, idx) => `<img src="${p.src}" alt="${brand.title} — ${p.label}" data-lb-idx="${idx}" loading="${idx <= 1 ? "eager" : "lazy"}" />`)
-      .join("");
-    lbEl.hidden = false;
-    document.body.style.overflow = "hidden";
-    if (lbScroll) lbScroll.scrollTop = 0;
-    const targetImg = lbFeed.querySelector(`[data-lb-idx="${activePlateIdx}"]`);
-    if (targetImg && activePlateIdx > 0) {
-      requestAnimationFrame(() => targetImg.scrollIntoView({ behavior: "instant", block: "start" }));
-    }
-    if (lbCloseBtn) requestAnimationFrame(() => lbCloseBtn.focus());
-  }
+  scrollPane.addEventListener("scroll", updateScrollProgressUI, { passive: true });
+  if (scrollImg) scrollImg.addEventListener("load", updateScrollProgressUI);
 
-  function closeBrandLightbox() {
-    if (!lbEl || lbEl.hidden) return;
-    lbEl.hidden = true;
-    document.body.style.overflow = "";
-  }
+  if (screenPrevBtn) screenPrevBtn.addEventListener("click", (e) => { e.stopPropagation(); stepInside(-1); });
+  if (innerPrevBtn) innerPrevBtn.addEventListener("click", () => stepInside(-1));
+  if (innerNextBtn) innerNextBtn.addEventListener("click", () => stepInside(1));
+  if (quickFlipBtn) quickFlipBtn.addEventListener("click", (e) => { e.stopPropagation(); stepInside(1); });
+  slidePane.addEventListener("click", () => stepInside(1));
 
-  if (thumbsEl) {
-    thumbsEl.addEventListener("click", (e) => {
-      const btn = e.target.closest("[data-plate-idx]");
-      if (!btn) return;
-      selectPlate(Number(btn.dataset.plateIdx));
-    });
-  }
   if (swatchesEl) {
     swatchesEl.addEventListener("click", async (e) => {
       const btn = e.target.closest("[data-hex]");
@@ -5098,35 +5175,37 @@ function initBrandingShowcase() {
       const hex = btn.dataset.hex;
       try {
         await navigator.clipboard.writeText(hex);
-        const lbl = btn.querySelector(".brand-swatch-hex");
-        if (lbl) {
-          lbl.textContent = "✓ Copiado";
-          setTimeout(() => { lbl.textContent = hex; }, 1200);
-        }
+        const origTitle = btn.title;
+        btn.title = `Copiado ${hex}`;
+        btn.style.outline = "2px solid #ffffff";
+        setTimeout(() => {
+          btn.title = origTitle;
+          btn.style.outline = "";
+        }, 1100);
       } catch {}
     });
   }
 
-  if (platePrevBtn) platePrevBtn.addEventListener("click", () => selectPlate(activePlateIdx - 1));
-  if (plateNextBtn) plateNextBtn.addEventListener("click", () => selectPlate(activePlateIdx + 1));
   if (prevBtn) prevBtn.addEventListener("click", () => renderBrand(activeBrandIdx - 1));
   if (nextBtn) nextBtn.addEventListener("click", () => renderBrand(activeBrandIdx + 1));
   if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeBrandIdx].key));
-  if (expandBtn) expandBtn.addEventListener("click", openBrandLightbox);
-  if (fullViewBtn) fullViewBtn.addEventListener("click", openBrandLightbox);
-  mainImg.addEventListener("click", openBrandLightbox);
+  if (zoomActionBtn) zoomActionBtn.addEventListener("click", () => flipZoom.setZoom(!flipZoom.isZoomed()));
 
-  if (lbCloseBtn) lbCloseBtn.addEventListener("click", closeBrandLightbox);
-  if (lbEl) {
-    lbEl.addEventListener("click", (e) => {
-      if (e.target === lbEl || e.target === lbScroll) closeBrandLightbox();
-    });
-  }
   document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && lbEl && !lbEl.hidden) closeBrandLightbox();
+    const isVisible = stage.getBoundingClientRect().top < window.innerHeight && stage.getBoundingClientRect().bottom > 0;
+    if (!flipZoom.isZoomed() && !isVisible) return;
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    if (!brand) return;
+    if (brand.format === "slides" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+      stepInside(e.key === "ArrowRight" ? 1 : -1);
+    } else if (brand.format === "scroll" && flipZoom.isZoomed() && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
+      e.preventDefault();
+      stepInside(e.key === "ArrowDown" ? 1 : -1);
+    }
   });
 
   renderBrand(0);
+  flipZoom.updateLidAngle();
 }
 
 /* 7. True-Physics Elastic 8-Handle Figma Bounding Box (Straight Edge Stretch + Opposite-Corner Anchor!) */

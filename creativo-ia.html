@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=58" />
+  <link rel="stylesheet" href="styles.css?v=59" />
 </head>
 <body class="is-ready" data-page="creativo">
   <a href="#main-content" class="skip-link">Saltar al contenido</a>
@@ -398,86 +398,126 @@
     </section>
 
     <!-- ================================================================
-         IDENTIDAD VISUAL & BRANDING (Pliego Editorial + Dossier + Lightbox)
+         MACBOOK PRO 3D — VISOR INTERACTIVO DE IDENTIDAD VISUAL & BRANDING
          ================================================================ -->
     <section id="casos" class="section brand-cases-section">
       <div class="container">
-        <div class="section-head reveal" style="margin-bottom: 18px;">
+        <div class="section-head reveal brand-cases-head">
           <div>
             <h2 class="section-title">Identidad <span class="serif-italic">visual</span>.</h2>
           </div>
+          <div class="brand-mode-hint" id="brandModeHint">DIAPOSITIVAS 16:10</div>
         </div>
 
-        <div id="brandScrollStage" class="brand-spread reveal">
-          <!-- Left Column: Crisp Artwork Stage (Zero clipping, full visual breathing room) -->
-          <div id="brandCanvasWrap" class="brand-canvas">
-            <img id="brandMainPlate" class="brand-main-plate" src="assets/brand-sig-01.jpg" alt="SIG Terra Nova — Lámina 1" />
-            <button type="button" id="brandPlatePrev" class="brand-canvas-nav prev" aria-label="Lámina anterior">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
-            </button>
-            <button type="button" id="brandPlateNext" class="brand-canvas-nav next" aria-label="Siguiente lámina">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-            </button>
-            <div class="brand-canvas-bar">
-              <span id="brandPlateCounter" class="brand-plate-badge">01 / 06 · PORTADA</span>
-              <button type="button" id="brandExpandBtn" class="brand-expand-chip" aria-label="Abrir manual completo en scroll">
-                <span>Ampliar manual</span>
-                <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/></svg>
-              </button>
-            </div>
-          </div>
+        <div class="laptop-scroll-track">
+          <div class="laptop-sticky-view">
+            <!-- Smooth Zoom Cinema Backdrop -->
+            <div id="laptopZoomBackdrop" class="laptop-zoom-backdrop" aria-hidden="true"></div>
 
-          <!-- Right Column: Architectural Brand Dossier -->
-          <aside class="brand-dossier" aria-label="Ficha y láminas de identidad">
-            <div class="brand-dossier-head">
-              <span id="brandIndustryKicker" class="brand-dossier-kicker">01 · INMOBILIARIA &amp; URBANISMO</span>
-            </div>
-            <div class="brand-dossier-block">
-              <div class="brand-dossier-lbl">Paleta de color</div>
-              <div id="brandSwatches" class="brand-swatches"></div>
-            </div>
-            <div class="brand-dossier-block brand-dossier-thumbs-block">
-              <div class="brand-dossier-lbl">Explorar láminas</div>
-              <div id="brandThumbs" class="brand-thumbs-grid"></div>
-            </div>
-            <div class="brand-dossier-block brand-dossier-deliv">
-              <div class="brand-dossier-lbl">Sistema entregado</div>
-              <div id="brandDeliverables" class="brand-deliv-tags"></div>
-            </div>
-          </aside>
-        </div>
-
-        <!-- Unified Swiss Editorial Control & Caption Strip -->
-        <div class="hardware-caption reveal">
-          <div class="hw-bar-top">
-            <div id="hwBrandLogo" class="hw-brand-logo" aria-label="Marca del proyecto"></div>
-            <div class="hw-controls-right">
-              <div class="hw-pager" aria-label="Cambiar marca">
-                <button type="button" id="hwPrevBtn" class="hw-pager-btn" aria-label="Marca anterior">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+            <!-- Centered 3D MacBook Pro Stage (Single Screen Fit) -->
+            <div id="hardwareStage" class="hardware-stage brand-hardware-stage" data-mode="laptop">
+              <div id="laptopWrap" class="device-laptop-wrap">
+                <!-- Hand-Drawn Sketch Outward (Expand) / Inward (Minimize) Arrows Above MacBook -->
+                <button type="button" id="macZoomBtn" class="mac-hand-zoom" aria-label="Ampliar o alejar vista" title="Ampliar o alejar vista del portátil">
+                  <svg class="ico-expand" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M16.5 11.5C18.5 9.2 21 7 23.5 4.8" />
+                    <path d="M18.2 4.6C20.3 4.3 22.1 4.4 23.8 4.7C23.5 6.4 23.5 8.2 23.8 10.1" />
+                    <path d="M11.5 16.5C9.4 18.8 7 21 4.5 23.2" />
+                    <path d="M9.8 23.4C7.7 23.7 5.9 23.6 4.2 23.3C4.5 21.6 4.5 19.8 4.2 17.9" />
+                  </svg>
+                  <svg class="ico-shrink" width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.85" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M23.5 4.5C21 6.8 18.5 9.2 16 12" />
+                    <path d="M21.4 12.2C19.4 12.4 17.6 12.3 15.8 12.1C16 10.3 16.1 8.5 15.8 6.6" />
+                    <path d="M4.5 23.5C7 21.2 9.5 18.8 12 16" />
+                    <path d="M6.6 15.8C8.6 15.6 10.4 15.7 12.2 15.9C12 17.7 11.9 19.5 12.2 21.4" />
+                  </svg>
                 </button>
-                <span id="hwCounter" class="hw-pager-count">01 / 07</span>
-                <button type="button" id="hwNextBtn" class="hw-pager-btn" aria-label="Marca siguiente">
-                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
-                </button>
+                <div class="mac-lid-stage">
+                  <div id="macLid" class="mac-lid">
+                    <div class="mac-lid-front">
+                      <div class="mac-notch"><span class="mac-camera"></span></div>
+                      <div class="mac-screen">
+                        <div class="mac-chrome-bar">
+                          <div class="mac-dots"><span></span><span></span><span></span></div>
+                          <div id="macUrlPill" class="mac-url-pill">sig-terra-nova · 06 láminas</div>
+                          <div class="mac-chrome-actions" role="group" aria-label="Navegar dentro del manual">
+                            <button type="button" id="brandScreenPrevBtn" class="mac-chrome-step-btn" aria-label="Retroceder">←</button>
+                            <span id="brandScreenStatus" class="mac-chrome-stat">01/06</span>
+                            <button type="button" id="brandQuickFlipBtn" class="mac-chrome-action" title="Avanzar según el formato">
+                              <span id="brandScreenNextTxt">Avanzar</span>
+                              <span id="brandScreenNextArrow">→</span>
+                            </button>
+                          </div>
+                        </div>
+                        <div id="macProgressBar" class="mac-progress-bar" aria-hidden="true"></div>
+                        <div id="macViewport" class="mac-screen-viewport brand-mac-viewport">
+                          <!-- Modo Scroll Continuo Vertical (MIKY, Milagros, Viral, ORA, Saber, Social) -->
+                          <div id="brandMacScrollPane" class="brand-mac-scroll-pane" hidden>
+                            <img id="brandMacScrollImg" class="brand-mac-scroll-img" src="" alt="" loading="eager" decoding="async" />
+                          </div>
+                          <!-- Modo Diapositivas 16:10 (SIG Terra Nova, Ca$hoy) -->
+                          <div id="brandMacSlidePane" class="brand-mac-slide-pane">
+                            <img id="brandMacSlideImg" class="brand-mac-slide-img" src="assets/brand-sig-01.jpg" alt="SIG Terra Nova — Lámina 1" loading="eager" decoding="async" />
+                          </div>
+                        </div>
+                      </div>
+                    </div>
+                    <div class="mac-lid-back" aria-hidden="true">
+                      <span class="mac-lid-logo" style="font-size: 20px; letter-spacing: 0.08em;">MARVIC JUSTO <span class="brand-accent">CALDERÓN</span></span>
+                    </div>
+                  </div>
+                </div>
+                <div class="mac-base"><div class="mac-thumb-groove"></div></div>
+                <div class="mac-shadow"></div>
               </div>
             </div>
-          </div>
 
-          <div class="hw-bar-main">
-            <div class="hardware-caption-info">
-              <h3 id="hwTitle" class="hardware-caption-title">SIG Terra Nova Developments</h3>
-              <p id="hwDesc" class="hardware-caption-desc">
-                Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué, flota y vallas.
-              </p>
-            </div>
-            <div class="hardware-caption-actions">
-              <button type="button" id="hwModalBtn" class="btn btn-oli-primary">
-                Ver ficha completa
-              </button>
-              <button type="button" id="hwScrollTopBtn" class="btn btn-oli-secondary">
-                Ver manual ↗
-              </button>
+            <!-- Unified Swiss Editorial Control & Caption Strip -->
+            <div class="hardware-caption brand-hw-caption">
+              <div class="hw-bar-top">
+                <div id="hwBrandLogo" class="hw-brand-logo" aria-label="Marca del proyecto"></div>
+                <div class="hw-controls-right">
+                  <!-- Nature Stepper (Diapositivas → / Scroll ↓) -->
+                  <div class="brand-nature-pager" role="group" aria-label="Navegar dentro de la identidad">
+                    <button type="button" id="hwInnerPrevBtn" class="hw-pager-btn" aria-label="Retroceder dentro de la identidad">
+                      <span id="hwInnerPrevIcon">←</span>
+                    </button>
+                    <button type="button" id="hwInnerNextBtn" class="brand-nature-next-btn" aria-label="Avanzar dentro de la identidad">
+                      <span id="hwInnerNextTxt">Avanzar</span>
+                      <span id="hwInnerStatus" class="brand-nature-stat">01/06 →</span>
+                    </button>
+                  </div>
+                  <!-- Color Swatches Inline -->
+                  <div id="brandSwatches" class="brand-inline-swatches" aria-label="Paleta cromática"></div>
+                  <!-- Switch entre las 8 marcas -->
+                  <div class="hw-pager" aria-label="Cambiar identidad">
+                    <button type="button" id="hwPrevBtn" class="hw-pager-btn" aria-label="Marca anterior">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m15 18-6-6 6-6"/></svg>
+                    </button>
+                    <span id="hwCounter" class="hw-pager-count">01 / 08</span>
+                    <button type="button" id="hwNextBtn" class="hw-pager-btn" aria-label="Marca siguiente">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m9 18 6-6-6-6"/></svg>
+                    </button>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hw-bar-main brand-hw-bar-main">
+                <div class="hardware-caption-info">
+                  <h3 id="hwTitle" class="hardware-caption-title">SIG Terra Nova Developments</h3>
+                  <p id="hwDesc" class="hardware-caption-desc">
+                    Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué y flota.
+                  </p>
+                </div>
+                <div class="hardware-caption-actions">
+                  <button type="button" id="hwModalBtn" class="btn btn-oli-primary">
+                    Ver ficha completa
+                  </button>
+                  <button type="button" id="hwScrollTopBtn" class="btn btn-oli-secondary">
+                    Ampliar laptop ⛶
+                  </button>
+                </div>
+              </div>
             </div>
           </div>
         </div>
@@ -676,23 +716,6 @@
     </div>
   </div>
 
-  <!-- Fullscreen Behance-Style Manual Reader Lightbox -->
-  <div id="brandLightbox" class="brand-lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
-    <div class="brand-lb-bar">
-      <div class="brand-lb-meta">
-        <span id="lbCounter" class="brand-lb-idx">01 / 07</span>
-        <strong id="lbTitle">SIG Terra Nova Developments</strong>
-      </div>
-      <button type="button" id="lbCloseBtn" class="cz-exit-btn" aria-label="Cerrar visor completo">
-        <span>Cerrar (Esc)</span>
-        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
-      </button>
-    </div>
-    <div id="lbScroll" class="brand-lb-scroll">
-      <div id="lbFeed" class="brand-lb-feed"></div>
-    </div>
-  </div>
-
-  <script src="app.js?v=58"></script>
+  <script src="app.js?v=59"></script>
 </body>
 </html>
