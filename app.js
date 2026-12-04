@@ -58,7 +58,6 @@ const CREATIVE_BRANDS = [
     shortName: "SIG Terra Nova",
     kicker: "01 · Inmobiliaria & Urbanismo · 33 Láminas",
     urlPill: "sig-terra-nova · Presentación 16:10",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#1a1a1a;border:1px solid rgba(127,255,0,0.45);font-weight:800;font-size:10px;color:#7FFF00">TN</span><span>SIG TERRA NOVA</span><span class="hw-brand-sub">DIAPOSITIVAS 16:10</span>`,
     swatches: ["#1A1A1A", "#7FFF00", "#C9CCCF", "#FFFFFF"],
     title: "SIG Terra Nova Developments",
     desc: "Manual de identidad corporativa completo para desarrolladora inmobiliaria: monograma geométrico, paleta tierra/lima, planos topográficos, papelería, bordado piqué y flota.",
@@ -86,7 +85,6 @@ const CREATIVE_BRANDS = [
     shortName: "MIKY GH",
     kicker: "02 · Streamer & Merchandising",
     urlPill: "miky-gh · Manual Scroll Completo",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#FE0606;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#FE0606", "#111111", "#E5E5E5", "#FFFFFF"],
     title: "MIKY — Identidad Stream, Esports & Merchandising",
     desc: "Manual vertical completo: evolución de boceto e ilustración del creador, construcción sobre grilla roja, tipografía Long Shot + Poppins, overlays de Twitch y línea textil.",
@@ -107,7 +105,6 @@ const CREATIVE_BRANDS = [
     shortName: "Ca$hoy",
     kicker: "03 · Movilidad & Fintech · 25 Páginas",
     urlPill: "cashoy · Manual Uber Drivers 16:10",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#0a0e0a;border:1px solid #11EB01;font-weight:900;font-size:11px;color:#11EB01">C$</span><span>CA$HOY DRIVERS</span><span class="hw-brand-sub">DIAPOSITIVAS 16:10</span>`,
     swatches: ["#11EB01", "#01BB02", "#000000", "#FFFFFF"],
     title: "Ca$hoy · Liquidez Diaria para Conductores Uber",
     desc: "Sistema visual de alto impacto urbano en verde neón #11EB01 y negro puro: concepto gráfico de calendario + ventana de vehículo, vallas, rotulación de oficinas, UI móvil y uniformes.",
@@ -141,7 +138,6 @@ const CREATIVE_BRANDS = [
     shortName: "Milagros de Amor",
     kicker: "04 · Fundación & Impacto Social",
     urlPill: "milagros-de-amor · Regalando Sonrisas",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#F2C406;font-weight:900;font-size:10px;color:#113A5C">MA</span><span>MILAGROS DE AMOR</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#F2C406", "#1D71B8", "#F3A001", "#113A5C"],
     title: "Milagros de Amor (MA) · Fundación Infantil",
     desc: "Monograma continuo de corazón + iniciales MA en amarillo sol y azul calma, dirección fotográfica humana bajo el lema «Regalando sonrisas», paleta principal/secundaria y patrón gráfico.",
@@ -162,12 +158,11 @@ const CREATIVE_BRANDS = [
     shortName: "Viral Studio",
     kicker: "05 · Agencia de Marketing Digital",
     urlPill: "viral-studio · Manual Scroll Continuo",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#111216;border:1px solid rgba(230,57,70,0.6);font-weight:800;font-size:11px;color:#E63946">V</span><span>VIRAL STUDIO</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#DC3B3B", "#00A8E2", "#F84776", "#2A2A2A"],
     title: "Viral · Agencia de Marketing Digital",
     desc: "Manual vertical continuo para agencia creativa: variaciones de isotipo con destello degradado, área de protección, usos incorrectos, merchandising, banners multicanal y kit social.",
-    image: "assets/brand-viral-full.jpg",
-    scrollImage: "assets/brand-viral-full.jpg",
+    image: "assets/brand-viral-full.jpg?v=2",
+    scrollImage: "assets/brand-viral-full.jpg?v=2",
     challenge:
       "Construir una identidad versátil y memorable para agencia digital que funcionara tanto en fondos claros como oscuros, textiles, señalética de estudio y portadas multicanal.",
     role:
@@ -183,7 +178,6 @@ const CREATIVE_BRANDS = [
     shortName: "ORA Residences",
     kicker: "06 · Real Estate de Lujo · Las Terrenas",
     urlPill: "ora-residences · Las Terrenas Branding",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#016970;border:1px solid #B59A8C;font-weight:800;font-size:10px;color:#FFF">OR</span><span>ORA RESIDENCES</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#016970", "#B59A8C", "#EEE3DF", "#8FD0D2"],
     title: "ORA Residences · Arquitectura Costera Las Terrenas",
     desc: "Manual inmobiliario completo: logotipo editorial Brolian Black + Raleway Light, paleta verde agua y arena coralina, set de iconografía de amenidades, señalética, uniformes y vallas.",
@@ -204,7 +198,6 @@ const CREATIVE_BRANDS = [
     shortName: "El Poder del Saber",
     kicker: "07 · Rebrand Educativo · Infantil",
     urlPill: "el-poder-del-saber · Rebrand Completo",
-    logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#5B217F;border:1px solid #E4007F;font-weight:800;font-size:10px;color:#FFD200">PS</span><span>EL PODER DEL SABER</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#5B217F", "#E4007F", "#FFD200", "#1C1464"],
     title: "El Poder del Saber · Transformación & Rebrand Educativo",
     desc: "Comparativa Antiguo vs. Nuevo: evolución hacia mascota cerebro sonriente multicolor, sistema de patrones escolares, carnets estudiantiles/docentes, tazas, flyers y tarjetas QR.",
@@ -5018,7 +5011,6 @@ function initBrandingShowcase() {
   const progressEl = document.getElementById("brandFsProgress");
   const backBtn = document.getElementById("brandFsBackBtn");
   const closeBtn = document.getElementById("brandFsCloseBtn");
-  const logoEl = document.getElementById("brandFsLogo");
   const titleEl = document.getElementById("brandFsTitle");
   const kickerEl = document.getElementById("brandFsKicker");
 
@@ -5103,7 +5095,7 @@ function initBrandingShowcase() {
         <div class="brand-cover-body">
           <div>
             <div class="brand-cover-meta-row">
-              <div class="brand-cover-brandmark">${brand.logoHtml}</div>
+              <div class="brand-cover-brandmark"><span>${brand.shortName.toUpperCase()}</span></div>
               <div class="brand-inline-swatches" aria-label="Paleta de color">${swatchesHtml}</div>
             </div>
             <h3 class="brand-cover-title">${brand.title}</h3>
@@ -5191,7 +5183,6 @@ function initBrandingShowcase() {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
     const isScroll = brand.format === "scroll";
 
-    if (logoEl) logoEl.innerHTML = brand.logoHtml;
     if (titleEl) titleEl.textContent = brand.title;
     if (kickerEl) kickerEl.textContent = brand.kicker;
     if (dockNameEl) dockNameEl.textContent = brand.shortName.toUpperCase();
