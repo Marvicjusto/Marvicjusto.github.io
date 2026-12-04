@@ -256,7 +256,7 @@ const CREATIVO_ARC_STEPS = [
     id: "visual",
     color: "#31A8FF",
     titleHtml: `Dirección visual en <span style="color:#31A8FF">Photoshop</span>`,
-    desc: "Mi base de 5 años en Artes Visuales y +120 clientes garantiza fotomontajes, retoque comercial y anuncios con cero estética genérica.",
+    desc: "Mi base de 5 años en Artes Visuales garantiza fotomontajes, retoque comercial y anuncios con cero estética genérica.",
     toolsHtml: `<span class="brand-kw" style="color:#31A8FF">Photoshop</span> · Retoque · Dirección de Arte · Meta Ads`
   },
   {
@@ -350,7 +350,7 @@ const ARC_STEPS = [
     id: "visual",
     color: "#31A8FF",
     titleHtml: `Dirección visual con <span style="color:#31A8FF">Photoshop</span>`,
-    desc: "Mi base artística y más de 120 clientes en diseño gráfico garantizan composición limpia y cero estética genérica de plantilla.",
+    desc: "Mi base artística y experiencia práctica en diseño gráfico garantizan composición limpia y cero estética genérica de plantilla.",
     toolsHtml: `<span class="brand-kw" style="color:#31A8FF">Photoshop</span> · Composición · Dirección de Arte`
   },
   {
