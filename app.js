@@ -84,7 +84,7 @@ const CREATIVE_BRANDS = [
     key: "miky",
     format: "scroll",
     shortName: "MIKY GH",
-    kicker: "02 · Streamer & Merchandising · Manual Completo",
+    kicker: "02 · Streamer & Merchandising",
     urlPill: "miky-gh · Manual Scroll Completo",
     logoHtml: `<span style="display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;background:#FE0606;font-weight:900;font-size:10px;color:#fff">MK</span><span>MIKY STUDIO</span><span class="hw-brand-sub">SCROLL VERTICAL</span>`,
     swatches: ["#FE0606", "#111111", "#E5E5E5", "#FFFFFF"],
@@ -5009,113 +5009,283 @@ function initHardwareShowcase() {
   flipZoom.updateLidAngle();
 }
 
-/* 6B. 3D MacBook Pro Nature-Aware Visual Identity Showcase (creativo-ia.html) */
+/* 6B. Brand Covers Grid + Fullscreen Presentation Viewer (creativo-ia.html) */
 function initBrandingShowcase() {
-  const stage = document.getElementById("hardwareStage");
-  const scrollPane = document.getElementById("brandMacScrollPane");
-  const slidePane = document.getElementById("brandMacSlidePane");
-  if (!stage || !scrollPane || !slidePane || !CREATIVE_BRANDS.length) return;
+  const coversGrid = document.getElementById("brandCoversGrid");
+  const viewer = document.getElementById("brandFsViewer");
+  if (!coversGrid || !viewer || !CREATIVE_BRANDS.length) return;
 
-  const selectorBar = document.getElementById("brandSelectorBar");
-  const scrollImg = document.getElementById("brandMacScrollImg");
-  const slideImg = document.getElementById("brandMacSlideImg");
-  const macLid = document.getElementById("macLid");
-  const macUrlPill = document.getElementById("macUrlPill");
-  const macProgress = document.getElementById("macProgressBar");
-  const modeHintEl = document.getElementById("brandModeHint");
-  const quickFlipBtn = document.getElementById("brandQuickFlipBtn");
+  const progressEl = document.getElementById("brandFsProgress");
+  const backBtn = document.getElementById("brandFsBackBtn");
+  const closeBtn = document.getElementById("brandFsCloseBtn");
+  const logoEl = document.getElementById("brandFsLogo");
+  const titleEl = document.getElementById("brandFsTitle");
+  const kickerEl = document.getElementById("brandFsKicker");
 
-  const screenPrevBtn = document.getElementById("brandScreenPrevBtn");
-  const screenStatus = document.getElementById("brandScreenStatus");
-  const screenNextTxt = document.getElementById("brandScreenNextTxt");
-  const screenNextArrow = document.getElementById("brandScreenNextArrow");
+  const scrollPane = document.getElementById("brandFsScrollPane");
+  const scrollImg = document.getElementById("brandFsScrollImg");
+  const nextBrandScrollBtn = document.getElementById("brandFsNextBrandScroll");
+  const nextBrandScrollTxt = document.getElementById("brandFsNextBrandScrollTxt");
 
-  const brandLogoEl = document.getElementById("hwBrandLogo");
-  const innerPrevBtn = document.getElementById("hwInnerPrevBtn");
-  const innerPrevIcon = document.getElementById("hwInnerPrevIcon");
-  const innerNextBtn = document.getElementById("hwInnerNextBtn");
-  const innerNextTxt = document.getElementById("hwInnerNextTxt");
-  const innerStatus = document.getElementById("hwInnerStatus");
+  const slidePane = document.getElementById("brandFsSlidePane");
+  const slideImg = document.getElementById("brandFsSlideImg");
+  const slideCaption = document.getElementById("brandFsSlideCaption");
+  const stagePrevBtn = document.getElementById("brandFsStagePrev");
+  const stageNextBtn = document.getElementById("brandFsStageNext");
 
-  const swatchesEl = document.getElementById("brandSwatches");
-  const titleEl = document.getElementById("hwTitle");
-  const descEl = document.getElementById("hwDesc");
-  const modalBtn = document.getElementById("hwModalBtn");
-  const zoomActionBtn = document.getElementById("hwScrollTopBtn");
+  const infoToggleBtn = document.getElementById("brandFsInfoToggle");
+  const infoPlusEl = document.getElementById("brandFsInfoPlus");
+  const drawerEl = document.getElementById("brandFsDrawer");
+  const drawerCloseBtn = document.getElementById("brandFsDrawerClose");
+  const descEl = document.getElementById("brandFsDesc");
+  const drawerSwatchesEl = document.getElementById("brandFsSwatches");
+  const drawerStackEl = document.getElementById("brandFsStack");
+  const challengeEl = document.getElementById("brandFsChallenge");
+  const roleEl = document.getElementById("brandFsRole");
+  const impactEl = document.getElementById("brandFsImpact");
+  const behanceLink = document.getElementById("brandFsBehanceLink");
+
+  const dockPrevBtn = document.getElementById("brandFsDockPrev");
+  const dockChaptersBtn = document.getElementById("brandFsDockChaptersBtn");
+  const dockNameEl = document.getElementById("brandFsDockName");
+  const dockCounterEl = document.getElementById("brandFsDockCounter");
+  const dockNextBtn = document.getElementById("brandFsDockNext");
+  const dockNextTxtEl = document.getElementById("brandFsDockNextTxt");
+  const dockNextArrowEl = document.getElementById("brandFsDockNextArrow");
+
+  const indexPop = document.getElementById("brandFsIndexPop");
+  const indexCloseBtn = document.getElementById("brandFsIndexClose");
+  const indexBrandsEl = document.getElementById("brandFsIndexBrands");
+  const indexSlidesWrap = document.getElementById("brandFsIndexSlidesWrap");
+  const indexSlidesEl = document.getElementById("brandFsIndexSlides");
 
   let activeBrandIdx = 0;
   let activeSlideIdx = 0;
+  let lastTriggerEl = null;
+  let historyPushed = false;
+  let ignoringPop = false;
 
-  // Build crisp named Brand Selector Tabs above MacBook (eliminates dual-arrow confusion!)
-  if (selectorBar) {
-    selectorBar.innerHTML = CREATIVE_BRANDS.map((b, i) => {
-      const fmtTag = b.format === "slides" ? "→" : "↓";
-      return (
-        `<button type="button" class="proj-tab brand-tab${i === 0 ? " active" : ""}" role="tab" aria-selected="${i === 0}" data-brand-idx="${i}">` +
-        `<span class="proj-tab-num">0${i + 1}</span>` +
-        `<span>${b.shortName}</span>` +
-        `<span class="brand-tab-fmt" aria-hidden="true">${fmtTag}</span>` +
-        `</button>`
-      );
-    }).join("");
+  const pad2 = (n) => (n < 10 ? `0${n}` : String(n));
 
-    selectorBar.addEventListener("click", (e) => {
-      const tab = e.target.closest("[data-brand-idx]");
-      if (!tab) return;
-      renderBrand(Number(tab.dataset.brandIdx));
-    });
+  async function copyHexColor(hex, el) {
+    try {
+      await navigator.clipboard.writeText(hex);
+      const prevTitle = el.title;
+      el.title = `Copiado ${hex}`;
+      el.style.outline = "2px solid #ffffff";
+      setTimeout(() => {
+        el.title = prevTitle;
+        el.style.outline = "";
+      }, 1100);
+    } catch {}
   }
 
-  const flipZoom = createMacFlipZoomController({
-    stage,
-    laptopWrap: document.getElementById("laptopWrap"),
-    macLid,
-    zoomBtn: document.getElementById("macZoomBtn"),
-    backdrop: document.getElementById("laptopZoomBackdrop"),
-    onZoomStateChange: (zoomed) => {
-      if (zoomActionBtn) {
-        zoomActionBtn.textContent = zoomed ? "Reducir vista ↙" : "Ampliar laptop ⛶";
-      }
-    }
-  });
+  function renderCoverCards() {
+    coversGrid.innerHTML = CREATIVE_BRANDS.map((brand, idx) => {
+      const isScroll = brand.format === "scroll";
+      const fmtBadge = isScroll ? "MANUAL COMPLETO ↓" : `${pad2((brand.slides || []).length)} LÁMINAS →`;
+      const swatchesHtml = (brand.swatches || [])
+        .map(
+          (hex) =>
+            `<button type="button" class="brand-dot-swatch" data-copy-hex="${hex}" title="Copiar color ${hex}" aria-label="Copiar color ${hex}" style="background:${hex}"></button>`
+        )
+        .join("");
+      const visualBlock = `
+        <div class="brand-cover-top">
+          <span class="brand-cover-kicker">${brand.kicker}</span>
+          <span class="brand-cover-fmt">${fmtBadge}</span>
+        </div>
+        <div class="brand-cover-media">
+          <img class="brand-cover-img${isScroll ? " is-scroll-cover" : ""}" src="${brand.image}" alt="${brand.title} — Portada" loading="eager" decoding="async" />
+          <span class="brand-cover-fs-badge">Pantalla completa ⛶</span>
+        </div>`;
+      const infoBlock = `
+        <div class="brand-cover-body">
+          <div>
+            <div class="brand-cover-meta-row">
+              <div class="brand-cover-brandmark">${brand.logoHtml}</div>
+              <div class="brand-inline-swatches" aria-label="Paleta de color">${swatchesHtml}</div>
+            </div>
+            <h3 class="brand-cover-title">${brand.title}</h3>
+            <p class="brand-cover-desc">${brand.desc}</p>
+          </div>
+          <div class="brand-cover-actions">
+            <button type="button" class="brand-cover-open-btn" data-open-brand="${idx}">
+              <span>Abrir presentación</span>
+              <span aria-hidden="true">⛶</span>
+            </button>
+          </div>
+        </div>`;
 
-  function updateScrollProgressUI() {
+      return idx === 0
+        ? `<article class="brand-cover-card is-featured" data-brand-card="${idx}"><div class="brand-cover-visual-col">${visualBlock}</div>${infoBlock}</article>`
+        : `<article class="brand-cover-card" data-brand-card="${idx}">${visualBlock}${infoBlock}</article>`;
+    }).join("");
+  }
+
+  function setDrawerOpen(open) {
+    if (!drawerEl || !infoToggleBtn) return;
+    drawerEl.hidden = !open;
+    infoToggleBtn.setAttribute("aria-expanded", String(open));
+    if (infoPlusEl) infoPlusEl.textContent = open ? "−" : "+";
+  }
+
+  function setIndexOpen(open) {
+    if (!indexPop || !dockChaptersBtn) return;
+    indexPop.hidden = !open;
+    dockChaptersBtn.setAttribute("aria-expanded", String(open));
+  }
+
+  function updateScrollProgress() {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
-    if (!brand || brand.format !== "scroll") return;
+    if (!brand || brand.format !== "scroll" || !scrollPane) return;
     const maxScroll = Math.max(0, scrollPane.scrollHeight - scrollPane.clientHeight);
     const pct = maxScroll > 4 ? Math.min(100, Math.round((scrollPane.scrollTop / maxScroll) * 100)) : 0;
-    const atEnd = maxScroll > 4 && pct >= 96;
+    const atEnd = maxScroll > 4 && pct >= 95;
+    if (progressEl) progressEl.style.width = `${Math.max(8, pct)}%`;
+    if (dockCounterEl) dockCounterEl.textContent = `MANUAL · ${pct}%`;
+    if (dockNextTxtEl) dockNextTxtEl.textContent = atEnd ? "Inicio" : "Bajar";
+    if (dockNextArrowEl) dockNextArrowEl.textContent = atEnd ? "↑" : "↓";
+  }
 
-    if (macProgress) macProgress.style.width = `${Math.max(8, pct)}%`;
-    const statLabel = `${pct}%`;
-    if (screenStatus) screenStatus.textContent = statLabel;
-    if (innerStatus) innerStatus.textContent = `${statLabel} ${atEnd ? "↑" : "↓"}`;
-    if (screenNextTxt) screenNextTxt.textContent = atEnd ? "Inicio" : "Bajar";
-    if (screenNextArrow) screenNextArrow.textContent = atEnd ? "↑" : "↓";
-    if (innerNextTxt) innerNextTxt.textContent = atEnd ? "Volver arriba" : "Bajar bloque";
+  function renderIndexPopover() {
+    if (indexBrandsEl) {
+      indexBrandsEl.innerHTML = CREATIVE_BRANDS.map((b, i) => {
+        const tag = b.format === "scroll" ? "↓" : `${pad2((b.slides || []).length)}p`;
+        return `<button type="button" class="brand-fs-idx-brand${i === activeBrandIdx ? " active" : ""}" data-jump-brand="${i}"><span>${pad2(i + 1)} · ${b.shortName}</span><span>${tag}</span></button>`;
+      }).join("");
+    }
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    const hasSlides = brand && brand.format === "slides" && (brand.slides || []).length > 0;
+    if (indexSlidesWrap) indexSlidesWrap.hidden = !hasSlides;
+    if (hasSlides && indexSlidesEl) {
+      indexSlidesEl.innerHTML = brand.slides
+        .map(
+          (s, si) =>
+            `<button type="button" class="brand-fs-idx-slide${si === activeSlideIdx ? " active" : ""}" data-jump-slide="${si}">${pad2(si + 1)} · ${s.label}</button>`
+        )
+        .join("");
+    }
   }
 
   function renderSlide(idx) {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
-    if (!brand || brand.format !== "slides") return;
-    const slides = brand.slides || [];
+    const slides = (brand && brand.slides) || [];
     if (!slides.length) return;
     activeSlideIdx = ((idx % slides.length) + slides.length) % slides.length;
     const slide = slides[activeSlideIdx];
-
     if (slideImg) {
       slideImg.src = slide.src;
       slideImg.alt = `${brand.title} — ${slide.label}`;
     }
-    const padNum = (n) => (n < 10 ? `0${n}` : `${n}`);
-    const stat = `${padNum(activeSlideIdx + 1)}/${padNum(slides.length)}`;
-    if (macProgress) macProgress.style.width = `${Math.round(((activeSlideIdx + 1) / slides.length) * 100)}%`;
-    if (macUrlPill) macUrlPill.textContent = `${brand.urlPill || brand.shortName} · ${slide.label}`;
-    if (screenStatus) screenStatus.textContent = stat;
-    if (innerStatus) innerStatus.textContent = `${stat} →`;
+    const statText = `${pad2(activeSlideIdx + 1)} / ${pad2(slides.length)} · ${slide.label.toUpperCase()}`;
+    if (slideCaption) slideCaption.textContent = statText;
+    if (dockCounterEl) dockCounterEl.textContent = statText;
+    if (progressEl) progressEl.style.width = `${Math.round(((activeSlideIdx + 1) / slides.length) * 100)}%`;
+    renderIndexPopover();
   }
 
-  function stepInside(dir) {
+  function loadBrandInViewer(brandIdx, slideIdx = 0) {
+    const total = CREATIVE_BRANDS.length;
+    activeBrandIdx = ((brandIdx % total) + total) % total;
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    const isScroll = brand.format === "scroll";
+
+    if (logoEl) logoEl.innerHTML = brand.logoHtml;
+    if (titleEl) titleEl.textContent = brand.title;
+    if (kickerEl) kickerEl.textContent = brand.kicker;
+    if (dockNameEl) dockNameEl.textContent = brand.shortName.toUpperCase();
+
+    if (descEl) descEl.textContent = brand.desc;
+    if (challengeEl) challengeEl.textContent = brand.challenge;
+    if (roleEl) roleEl.textContent = brand.role;
+    if (impactEl) impactEl.textContent = brand.impact;
+    if (drawerStackEl) {
+      drawerStackEl.innerHTML = (brand.stack || []).map((s) => `<span class="stack-chip">${s}</span>`).join("");
+    }
+    if (drawerSwatchesEl) {
+      drawerSwatchesEl.innerHTML = (brand.swatches || [])
+        .map((hex) => `<button type="button" class="brand-fs-swatch-pill" data-copy-hex="${hex}" title="Copiar ${hex}"><i style="background:${hex}"></i><span>${hex}</span></button>`)
+        .join("");
+    }
+    if (behanceLink) {
+      behanceLink.href = brand.liveUrl || "https://www.behance.net/marvicjusto";
+    }
+
+    scrollPane.hidden = !isScroll;
+    slidePane.hidden = isScroll;
+    setIndexOpen(false);
+
+    const nextBrand = CREATIVE_BRANDS[(activeBrandIdx + 1) % total];
+    if (nextBrandScrollTxt && nextBrand) nextBrandScrollTxt.textContent = `${nextBrand.shortName} · ${nextBrand.title}`;
+
+    if (isScroll) {
+      if (dockPrevBtn) {
+        dockPrevBtn.textContent = "↑";
+        dockPrevBtn.title = "Subir bloque";
+      }
+      if (dockNextTxtEl) dockNextTxtEl.textContent = "Bajar";
+      if (dockNextArrowEl) dockNextArrowEl.textContent = "↓";
+      if (scrollImg) {
+        scrollImg.src = brand.scrollImage || brand.image;
+        scrollImg.alt = `${brand.title} — Manual completo`;
+      }
+      scrollPane.scrollTo({ top: 0, behavior: "instant" });
+      if (dockCounterEl) dockCounterEl.textContent = "MANUAL · 0%";
+      if (progressEl) progressEl.style.width = "8%";
+      renderIndexPopover();
+      requestAnimationFrame(updateScrollProgress);
+    } else {
+      if (dockPrevBtn) {
+        dockPrevBtn.textContent = "←";
+        dockPrevBtn.title = "Lámina anterior";
+      }
+      if (dockNextTxtEl) dockNextTxtEl.textContent = "Siguiente";
+      if (dockNextArrowEl) dockNextArrowEl.textContent = "→";
+      renderSlide(slideIdx);
+    }
+  }
+
+  function openViewer(brandIdx, triggerEl = null) {
+    lastTriggerEl = triggerEl instanceof HTMLElement ? triggerEl : document.activeElement;
+    setDrawerOpen(false);
+    setIndexOpen(false);
+    loadBrandInViewer(brandIdx, 0);
+    viewer.hidden = false;
+    document.body.style.overflow = "hidden";
+    if (!historyPushed) {
+      try {
+        history.pushState({ __brandFsViewer: true }, "");
+        historyPushed = true;
+      } catch {}
+    }
+    if (closeBtn) requestAnimationFrame(() => closeBtn.focus());
+  }
+
+  function closeViewer(fromPopstate = false) {
+    if (viewer.hidden) return;
+    setDrawerOpen(false);
+    setIndexOpen(false);
+    viewer.hidden = true;
+    document.body.style.overflow = "";
+    if (!fromPopstate && historyPushed) {
+      historyPushed = false;
+      try {
+        if (history.state && history.state.__brandFsViewer) {
+          ignoringPop = true;
+          history.back();
+        }
+      } catch {}
+    } else {
+      historyPushed = false;
+    }
+    if (lastTriggerEl && typeof lastTriggerEl.focus === "function") {
+      lastTriggerEl.focus();
+      lastTriggerEl = null;
+    }
+  }
+
+  function stepViewer(dir) {
     const brand = CREATIVE_BRANDS[activeBrandIdx];
     if (!brand) return;
     if (brand.format === "slides") {
@@ -5124,7 +5294,7 @@ function initBrandingShowcase() {
     }
     const maxScroll = Math.max(0, scrollPane.scrollHeight - scrollPane.clientHeight);
     if (maxScroll <= 4) return;
-    const stepPx = Math.max(180, Math.round(scrollPane.clientHeight * 0.82));
+    const stepPx = Math.max(200, Math.round(scrollPane.clientHeight * 0.78));
     if (dir > 0) {
       if (scrollPane.scrollTop >= maxScroll - 16) {
         scrollPane.scrollTo({ top: 0, behavior: "smooth" });
@@ -5136,116 +5306,123 @@ function initBrandingShowcase() {
     }
   }
 
-  function renderBrand(idx) {
-    const total = CREATIVE_BRANDS.length;
-    activeBrandIdx = ((idx % total) + total) % total;
-    const brand = CREATIVE_BRANDS[activeBrandIdx];
-    const isScroll = brand.format === "scroll";
+  renderCoverCards();
 
-    if (selectorBar) {
-      selectorBar.querySelectorAll("[data-brand-idx]").forEach((t, ti) => {
-        const isAct = ti === activeBrandIdx;
-        t.classList.toggle("active", isAct);
-        t.setAttribute("aria-selected", String(isAct));
-        if (isAct && typeof t.scrollIntoView === "function") {
-          t.scrollIntoView({ behavior: "smooth", block: "nearest", inline: "nearest" });
-        }
-      });
+  coversGrid.addEventListener("click", (e) => {
+    const swatch = e.target.closest("[data-copy-hex]");
+    if (swatch) {
+      e.stopPropagation();
+      copyHexColor(swatch.dataset.copyHex, swatch);
+      return;
     }
+    const card = e.target.closest("[data-brand-card]");
+    if (!card) return;
+    openViewer(Number(card.dataset.brandCard), e.target.closest("button") || card);
+  });
 
-    if (brandLogoEl) brandLogoEl.innerHTML = brand.logoHtml;
-    if (titleEl) titleEl.textContent = brand.title;
-    if (descEl) descEl.textContent = brand.desc;
-    if (modeHintEl) modeHintEl.textContent = isScroll ? "SCROLL FLUIDO ↓" : "PRESENTACIÓN 16:10 →";
+  if (scrollPane) scrollPane.addEventListener("scroll", updateScrollProgress, { passive: true });
+  if (scrollImg) scrollImg.addEventListener("load", updateScrollProgress);
 
-    if (swatchesEl) {
-      swatchesEl.innerHTML = brand.swatches
-        .map(
-          (hex) =>
-            `<button type="button" class="brand-dot-swatch" data-hex="${hex}" title="Copiar color ${hex}" aria-label="Color ${hex}" style="background:${hex}"></button>`
-        )
-        .join("");
-    }
-
-    scrollPane.hidden = !isScroll;
-    slidePane.hidden = isScroll;
-    stage.dataset.brandFormat = brand.format;
-
-    if (screenPrevBtn) {
-      screenPrevBtn.textContent = isScroll ? "↑" : "←";
-      screenPrevBtn.title = isScroll ? "Subir bloque" : "Lámina anterior";
-    }
-    if (innerPrevIcon) {
-      innerPrevIcon.textContent = isScroll ? "↑" : "← Anterior";
-    }
-
-    if (isScroll) {
-      if (scrollImg) {
-        scrollImg.src = brand.scrollImage;
-        scrollImg.alt = `${brand.title} — Manual completo`;
-      }
-      if (macUrlPill) macUrlPill.textContent = brand.urlPill || brand.shortName;
-      scrollPane.scrollTo({ top: 0, behavior: "instant" });
-      if (screenNextTxt) screenNextTxt.textContent = "Bajar";
-      if (screenNextArrow) screenNextArrow.textContent = "↓";
-      if (innerNextTxt) innerNextTxt.textContent = "Bajar bloque";
-      if (screenStatus) screenStatus.textContent = "0%";
-      if (innerStatus) innerStatus.textContent = "0% ↓";
-      if (macProgress) macProgress.style.width = "10%";
-      requestAnimationFrame(updateScrollProgressUI);
-    } else {
-      if (screenNextTxt) screenNextTxt.textContent = "Siguiente";
-      if (screenNextArrow) screenNextArrow.textContent = "→";
-      if (innerNextTxt) innerNextTxt.textContent = "Siguiente lámina";
-      renderSlide(0);
-    }
-  }
-
-  scrollPane.addEventListener("scroll", updateScrollProgressUI, { passive: true });
-  if (scrollImg) scrollImg.addEventListener("load", updateScrollProgressUI);
-
-  if (screenPrevBtn) screenPrevBtn.addEventListener("click", (e) => { e.stopPropagation(); stepInside(-1); });
-  if (innerPrevBtn) innerPrevBtn.addEventListener("click", () => stepInside(-1));
-  if (innerNextBtn) innerNextBtn.addEventListener("click", () => stepInside(1));
-  if (quickFlipBtn) quickFlipBtn.addEventListener("click", (e) => { e.stopPropagation(); stepInside(1); });
-  slidePane.addEventListener("click", () => stepInside(1));
-
-  if (swatchesEl) {
-    swatchesEl.addEventListener("click", async (e) => {
-      const btn = e.target.closest("[data-hex]");
-      if (!btn) return;
-      const hex = btn.dataset.hex;
-      try {
-        await navigator.clipboard.writeText(hex);
-        const origTitle = btn.title;
-        btn.title = `Copiado ${hex}`;
-        btn.style.outline = "2px solid #ffffff";
-        setTimeout(() => {
-          btn.title = origTitle;
-          btn.style.outline = "";
-        }, 1100);
-      } catch {}
+  if (backBtn) backBtn.addEventListener("click", () => closeViewer(false));
+  if (closeBtn) closeBtn.addEventListener("click", () => closeViewer(false));
+  if (infoToggleBtn) infoToggleBtn.addEventListener("click", () => setDrawerOpen(drawerEl.hidden));
+  if (drawerCloseBtn) drawerCloseBtn.addEventListener("click", () => setDrawerOpen(false));
+  if (drawerSwatchesEl) {
+    drawerSwatchesEl.addEventListener("click", (e) => {
+      const btn = e.target.closest("[data-copy-hex]");
+      if (btn) copyHexColor(btn.dataset.copyHex, btn);
     });
   }
 
-  if (modalBtn) modalBtn.addEventListener("click", () => openCaseModal(CREATIVE_BRANDS[activeBrandIdx].key));
-  if (zoomActionBtn) zoomActionBtn.addEventListener("click", () => flipZoom.setZoom(!flipZoom.isZoomed()));
+  if (stagePrevBtn) stagePrevBtn.addEventListener("click", () => stepViewer(-1));
+  if (stageNextBtn) stageNextBtn.addEventListener("click", () => stepViewer(1));
+  if (slideImg) slideImg.addEventListener("click", () => stepViewer(1));
+  if (dockPrevBtn) dockPrevBtn.addEventListener("click", () => stepViewer(-1));
+  if (dockNextBtn) dockNextBtn.addEventListener("click", () => stepViewer(1));
+  if (nextBrandScrollBtn) {
+    nextBrandScrollBtn.addEventListener("click", () => loadBrandInViewer(activeBrandIdx + 1, 0));
+  }
 
-  document.addEventListener("keydown", (e) => {
-    const isVisible = stage.getBoundingClientRect().top < window.innerHeight && stage.getBoundingClientRect().bottom > 0;
-    if (!flipZoom.isZoomed() && !isVisible) return;
-    const brand = CREATIVE_BRANDS[activeBrandIdx];
-    if (!brand) return;
-    if (brand.format === "slides" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
-      stepInside(e.key === "ArrowRight" ? 1 : -1);
-    } else if (brand.format === "scroll" && flipZoom.isZoomed() && (e.key === "ArrowDown" || e.key === "ArrowUp")) {
-      e.preventDefault();
-      stepInside(e.key === "ArrowDown" ? 1 : -1);
+  if (dockChaptersBtn) dockChaptersBtn.addEventListener("click", () => setIndexOpen(indexPop.hidden));
+  if (indexCloseBtn) indexCloseBtn.addEventListener("click", () => setIndexOpen(false));
+  if (indexPop) {
+    indexPop.addEventListener("click", (e) => {
+      const bBtn = e.target.closest("[data-jump-brand]");
+      if (bBtn) {
+        loadBrandInViewer(Number(bBtn.dataset.jumpBrand), 0);
+        return;
+      }
+      const sBtn = e.target.closest("[data-jump-slide]");
+      if (sBtn) {
+        renderSlide(Number(sBtn.dataset.jumpSlide));
+        setIndexOpen(false);
+      }
+    });
+  }
+
+  // Horizontal touch swipe inside slide presentation only
+  if (slidePane) {
+    let sx = 0;
+    let sy = 0;
+    slidePane.addEventListener("touchstart", (e) => {
+      if (e.touches.length !== 1) return;
+      sx = e.touches[0].clientX;
+      sy = e.touches[0].clientY;
+    }, { passive: true });
+    slidePane.addEventListener("touchend", (e) => {
+      if (!e.changedTouches.length) return;
+      const dx = e.changedTouches[0].clientX - sx;
+      const dy = e.changedTouches[0].clientY - sy;
+      if (Math.abs(dx) > 46 && Math.abs(dx) > Math.abs(dy) * 1.3) {
+        stepViewer(dx < 0 ? 1 : -1);
+      }
+    }, { passive: true });
+  }
+
+  window.addEventListener("popstate", () => {
+    if (ignoringPop) {
+      ignoringPop = false;
+      return;
+    }
+    if (!viewer.hidden) {
+      if (indexPop && !indexPop.hidden) {
+        setIndexOpen(false);
+        try {
+          history.pushState({ __brandFsViewer: true }, "");
+          historyPushed = true;
+        } catch {}
+        return;
+      }
+      if (drawerEl && !drawerEl.hidden) {
+        setDrawerOpen(false);
+        try {
+          history.pushState({ __brandFsViewer: true }, "");
+          historyPushed = true;
+        } catch {}
+        return;
+      }
+      closeViewer(true);
     }
   });
 
-  renderBrand(0);
-  flipZoom.updateLidAngle();
+  document.addEventListener("keydown", (e) => {
+    if (viewer.hidden) return;
+    if (e.key === "Escape") {
+      if (indexPop && !indexPop.hidden) { setIndexOpen(false); return; }
+      if (drawerEl && !drawerEl.hidden) { setDrawerOpen(false); return; }
+      closeViewer(false);
+      return;
+    }
+    const brand = CREATIVE_BRANDS[activeBrandIdx];
+    if (!brand) return;
+    if (brand.format === "slides" && (e.key === "ArrowRight" || e.key === "ArrowLeft")) {
+      e.preventDefault();
+      stepViewer(e.key === "ArrowRight" ? 1 : -1);
+    } else if (brand.format === "scroll" && (e.key === "ArrowDown" || e.key === "ArrowUp" || e.key === "PageDown" || e.key === "PageUp")) {
+      e.preventDefault();
+      stepViewer(e.key === "ArrowDown" || e.key === "PageDown" ? 1 : -1);
+    }
+  });
 }
 
 /* 6C. Interactive Rebrand Before/After Curtain + Social Media Wall & Lightbox */
