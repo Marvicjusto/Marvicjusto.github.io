@@ -5,49 +5,55 @@
 
 const CASE_STUDIES = {
   corales: {
-    kicker: "01 · App Móvil UI & Sistema de Diseño",
-    shortName: "Corales App UI",
-    logoHtml: `<img src="assets/logo-corales-isotipo.png" alt="Corales de Cucama" class="hw-brand-img" /><span>CORALES DE CUCAMA</span><span class="hw-brand-sub">APP UI · FIGMA</span>`,
+    kicker: "01 · Residencial Boutique & Inversión · Playa Cucama",
+    shortName: "Corales de Cucama",
+    logoHtml: `<img src="assets/logo-corales-isotipo.png" alt="Corales de Cucama" class="hw-brand-img" /><span>CORALES DE CUCAMA</span><span class="hw-brand-sub">WEB · RESERVA &amp; ROI</span>`,
     title: "Corales de Cucama Residences",
     liveUrl: "https://corales-de-cucama.vercel.app",
-    image: "assets/proj-corales-system.png",
+    image: "assets/case-corales-desk.jpg",
+    deskImg: "assets/case-corales-desk.jpg",
+    mobImg: "assets/case-corales-mob.jpg",
     challenge:
-      "Diseñar una aplicación residencial de alta gama que transmitiera calidez arquitectónica y permitiera a residentes gestionar accesos, invitaciones, reservaciones y mantenimiento sin fricción desde el teléfono.",
+      "Transmitir el lujo sereno y orgánico de 48 residencias frente al mar en Costa Este RD, equilibrando narrativa arquitectónica, detalles de inversión y captura directa de reservas.",
     role:
-      "Diseño UI/UX completo en Figma (5 flujos principales, iconografía consistente, sistema cromático marfil/verde bosque) + construcción web interactiva desplegada en Vercel.",
-    stack: ["Figma", "Design System", "React + Tailwind", "Vercel"],
+      "Dirección de diseño UI/UX, arquitectura visual editorial, sistema cromático marfil/terracota, secciones de residencias e inversión ROI y desarrollo frontend desplegado en Vercel.",
+    stack: ["UI/UX Editorial", "Diseño Web", "Responsive Mobile", "Vercel"],
     impact:
-      "Sistema visual limpio de 5 pantallas consistentes con jerarquía editorial clara, navegación inferior ergonómica y prototipo navegable real en producción."
+      "Experiencia web cálida de alta conversión con jerarquía tipográfica editorial, navegación fluida en escritorio y móvil y contacto directo para preventa."
   },
-  doblea: {
-    kicker: "02 · Plataforma Comercial con IA & Firebase",
-    shortName: "DobleA Rent Car",
-    logoHtml: `<svg viewBox="0 0 28 28" fill="none"><path d="M3 22L10.5 6h3.2L21.2 22h-3.4l-1.6-3.8H8L6.4 22H3zm6.2-6.6h5.8L12.1 9.6 9.2 15.4z" fill="#F3F1EC"/><path d="M16.2 6h3.2L26 22h-3.4l-6.4-16z" fill="#E63946"/></svg><span>DOBLE A RENT CAR</span><span class="hw-brand-sub">WEB · FIREBASE</span>`,
-    title: "DobleA Rent Car",
-    liveUrl: "https://doble-a-rent-car.vercel.app",
-    image: "assets/proj-doblea-1.png",
+  sig: {
+    kicker: "02 · Grupo de Inversión & Desarrollo Inmobiliario",
+    shortName: "SIG Investment",
+    logoHtml: `<svg viewBox="0 0 28 28" fill="none"><rect x="2.5" y="2.5" width="23" height="23" stroke="#F59E0B" stroke-width="1.6"/><path d="M8 19.5V8.5h4.5c2.2 0 3.6 1.1 3.6 2.8 0 1.3-.8 2.2-2.1 2.5 1.5.3 2.5 1.3 2.5 2.8 0 1.9-1.5 2.9-3.9 2.9H8z" fill="#F3F1EC"/><circle cx="20.2" cy="8.8" r="1.8" fill="#F59E0B"/></svg><span>SIG INVESTMENT</span><span class="hw-brand-sub">WEB CORPORATIVA</span>`,
+    title: "SIG · Santana Investment Group",
+    liveUrl: "https://sig-santana-investment-group.vercel.app",
+    image: "assets/case-sig-desk.jpg",
+    deskImg: "assets/case-sig-desk.jpg",
+    mobImg: "assets/case-sig-mob.jpg",
     challenge:
-      "Posicionar una flota de alquiler vehicular con estética premium e integrar un flujo digital funcional respaldado por base de datos en la nube y asistencia inteligente.",
+      "Proyectar solidez institucional y confianza financiera para un grupo dominicano dedicado al desarrollo inmobiliario, alianzas de capital y financiamiento con Crefinsa.",
     role:
-      "Dirección visual, creación de visuales hero de alto contraste, interfaz web responsiva y conexión de datos con Firebase y despliegue en Vercel.",
-    stack: ["Figma", "Firebase", "Gemini AI", "React", "Vercel"],
+      "Diseño UI corporativo oscuro con acentos áureos, arquitectura multipunto (Nosotros, Negocios, Método, Proyectos, Inversión y Crefinsa) e implementación web responsiva en Vercel.",
+    stack: ["UI Corporativo", "Identidad Digital", "React + CSS", "Vercel"],
     impact:
-      "Sitio comercial con identidad automotriz de lujo, catálogo de flota claro y arquitectura lista para captar reservas digitales."
+      "Portal ejecutivo de alto contraste con narrativa clara de inversión y financiamiento, tiempos de carga rápidos y lectura impecable en teléfono y escritorio."
   },
-  orbita: {
-    kicker: "03 · Catálogo Web Interactivo & UI",
-    shortName: "Marbi Tech Room",
-    logoHtml: `<svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="9.5" stroke="#3B82F6" stroke-width="1.8"/><ellipse cx="14" cy="14" rx="12" ry="4.5" transform="rotate(-24 14 14)" stroke="#F3F1EC" stroke-width="1.4"/><circle cx="14" cy="14" r="2.6" fill="#E63946"/></svg><span>MARBI TECH ROOM</span><span class="hw-brand-sub">E-COMMERCE UI</span>`,
-    title: "Marbi Technology Room (Órbita)",
-    liveUrl: "https://marbi-technology-room.vercel.app",
-    image: "assets/proj-orbita-1.png",
+  hotel_luca: {
+    kicker: "03 · Hospitalidad Boutique & Motor de Reservas",
+    shortName: "Hotel Luca",
+    logoHtml: `<svg viewBox="0 0 28 28" fill="none"><path d="M7 6v16M21 6v16M7 14h14M11.5 9.5v9M16.5 9.5v9" stroke="#C5A869" stroke-width="1.7" stroke-linecap="square"/></svg><span>HOTEL LUCA</span><span class="hw-brand-sub">HOSPITALIDAD · RESERVAS</span>`,
+    title: "Hotel Luca — Life Tasting Hotel",
+    liveUrl: "https://hotel-luca.vercel.app",
+    image: "assets/case-luca-desk.jpg",
+    deskImg: "assets/case-luca-desk.jpg",
+    mobImg: "assets/case-luca-mob.jpg",
     challenge:
-      "Crear una vitrina digital de tecnología y smartphones que permitiera explorar inventario, comparar modelos y consultar precios en RD$ con la limpieza visual de una tienda Apple.",
+      "Capturar la atmósfera colonial histórica de un hotel boutique y convertir esa experiencia sensorial en un flujo directo de cotización y reserva de habitaciones.",
     role:
-      "Arquitectura visual, diseño de tarjetas de producto, modal de catálogo interactivo y despliegue optimizado para móvil y escritorio.",
-    stack: ["UI Web", "Catálogo Interactivo", "IA Asistida", "Vercel"],
+      "Diseño UI/UX bilingüe, barra de reserva interactiva en primer pantallazo, fichas de habitaciones con galería y formulario directo integrado.",
+    stack: ["UX Hospitalidad", "Booking Flow UI", "Bilingüe ES/EN", "Vercel"],
     impact:
-      "Experiencia rápida de exploración de productos con navegación clara por categorías, ficha modal directa y contacto inmediato a tienda."
+      "Sitio web elegante con jerarquía fotográfica inmersiva, selector directo de fechas/huéspedes y conversión inmediata sin pasos innecesarios."
   }
 };
 
@@ -4657,12 +4663,56 @@ function initHardwareShowcase() {
   const modeBtns = Array.from(document.querySelectorAll("[data-set-mode]"));
   const modeLaptopBtn = document.getElementById("modeLaptopBtn");
   const modeMobileBtn = document.getElementById("modeMobileBtn");
+  const mClayDeskImg = document.getElementById("mClayDeskImg");
+  const mClayMobImg = document.getElementById("mClayMobImg");
+  const mClayUrl = document.getElementById("mClayUrl");
+  const shieldBtns = Array.from(stage.querySelectorAll("[data-hw-shield]"));
+  const shieldExitBtns = Array.from(stage.querySelectorAll("[data-hw-shield-exit]"));
 
-  const PROJECT_ORDER = ["corales"];
+  const isCompactMobile = () => window.innerWidth <= 768;
+  const PROJECT_ORDER = ["corales", "sig", "hotel_luca"];
   let activeProj = "corales";
-  let currentMode = window.innerWidth <= 640 ? "mobile" : "laptop";
+  let currentMode = isCompactMobile() ? "mobile" : "laptop";
   let hwVisible = false;
   let navToken = 0;
+
+  // Eagerly preload compact desktop/mobile captures so mobile tab swaps have zero blank frame
+  PROJECT_ORDER.forEach((k) => {
+    const item = CASE_STUDIES[k];
+    if (!item) return;
+    [item.deskImg, item.mobImg].forEach((src) => {
+      if (!src) return;
+      const pre = new Image();
+      pre.src = src;
+    });
+  });
+
+  function lockIframeInteraction() {
+    stage.classList.remove("is-iframe-interactive");
+    shieldExitBtns.forEach((btn) => { btn.hidden = true; });
+  }
+
+  function unlockIframeInteraction() {
+    stage.classList.add("is-iframe-interactive");
+    shieldExitBtns.forEach((btn) => { btn.hidden = false; });
+  }
+
+  shieldBtns.forEach((btn) => {
+    btn.addEventListener("click", unlockIframeInteraction);
+  });
+  shieldExitBtns.forEach((btn) => {
+    btn.addEventListener("click", lockIframeInteraction);
+  });
+  document.addEventListener("pointerdown", (e) => {
+    if (stage.classList.contains("is-iframe-interactive") && !stage.contains(e.target)) {
+      lockIframeInteraction();
+    }
+  });
+  document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && stage.classList.contains("is-iframe-interactive")) {
+      lockIframeInteraction();
+    }
+  });
 
   const pagerEl = document.querySelector(".hw-pager");
   if (pagerEl) pagerEl.hidden = PROJECT_ORDER.length <= 1;
@@ -4869,7 +4919,7 @@ function initHardwareShowcase() {
   const mobileUrlPill = document.getElementById("mobileUrlPill");
 
   function hydrateActiveIframe(url) {
-    if (!url || !hwVisible) return;
+    if (!url || !hwVisible || isCompactMobile()) return;
     if (currentMode === "mobile") {
       if (phoneFrame && phoneFrame.src !== url && phoneFrame.src !== url + "/") phoneFrame.src = url;
     } else {
@@ -4880,11 +4930,12 @@ function initHardwareShowcase() {
   function setMode(mode) {
     currentMode = mode;
     stage.dataset.mode = mode;
+    lockIframeInteraction();
     if (modeLaptopBtn) modeLaptopBtn.classList.toggle("active", mode === "laptop");
     if (modeMobileBtn) modeMobileBtn.classList.toggle("active", mode === "mobile");
     hwVisible = true;
     const data = CASE_STUDIES[activeProj];
-    if (data && data.liveUrl) hydrateActiveIframe(data.liveUrl);
+    if (data && data.liveUrl && !isCompactMobile()) hydrateActiveIframe(data.liveUrl);
     if (mode === "laptop") requestAnimationFrame(scaleLaptopIframe);
     if (mode === "mobile") requestAnimationFrame(scaleMobileIframe);
   }
@@ -4895,6 +4946,7 @@ function initHardwareShowcase() {
     const isSame = activeProj === key;
     activeProj = key;
     const orderIdx = PROJECT_ORDER.indexOf(key);
+    lockIframeInteraction();
 
     projTabs.forEach((t) => {
       const isActive = t.dataset.proj === key;
@@ -4912,7 +4964,17 @@ function initHardwareShowcase() {
     if (phoneSideTitle) phoneSideTitle.textContent = data.title;
     if (phoneSideDesc) phoneSideDesc.textContent = data.role;
 
+    if (mClayDeskImg && data.deskImg) {
+      mClayDeskImg.src = data.deskImg;
+      mClayDeskImg.alt = `Vista escritorio — ${data.title}`;
+    }
+    if (mClayMobImg && data.mobImg) {
+      mClayMobImg.src = data.mobImg;
+      mClayMobImg.alt = `Vista móvil — ${data.title}`;
+    }
+
     const cleanUrl = data.liveUrl ? data.liveUrl.replace(/^https?:\/\//, "") : "";
+    if (mClayUrl) mClayUrl.textContent = cleanUrl;
     if (mobileUrlPill) mobileUrlPill.textContent = cleanUrl;
 
     if (data.liveUrl) {
@@ -4921,7 +4983,7 @@ function initHardwareShowcase() {
         hwLiveLink.style.display = "inline-flex";
       }
 
-      if (animateNav && !isSame) {
+      if (!isCompactMobile() && animateNav && !isSame) {
         navToken += 1;
         if (currentMode === "mobile") {
           runPhoneNavSequence(cleanUrl, data.liveUrl, navToken);
@@ -4931,13 +4993,9 @@ function initHardwareShowcase() {
       } else {
         navToken += 1;
         resetNavOverlays();
-        hydrateActiveIframe(data.liveUrl);
+        if (!isCompactMobile()) hydrateActiveIframe(data.liveUrl);
         if (macUrlPill) macUrlPill.textContent = cleanUrl;
       }
-    }
-
-    if (autoSwitchDevice && window.innerWidth <= 640) {
-      setMode("mobile");
     }
   }
 
@@ -4974,8 +5032,14 @@ function initHardwareShowcase() {
   });
 
   window.addEventListener("resize", () => {
-    scaleLaptopIframe();
-    scaleMobileIframe();
+    if (isCompactMobile()) {
+      lockIframeInteraction();
+    } else {
+      const data = CASE_STUDIES[activeProj];
+      if (hwVisible && data && data.liveUrl) hydrateActiveIframe(data.liveUrl);
+      scaleLaptopIframe();
+      scaleMobileIframe();
+    }
   });
 
   if ("IntersectionObserver" in window) {
@@ -4983,7 +5047,7 @@ function initHardwareShowcase() {
       if (entries.some((e) => e.isIntersecting)) {
         hwVisible = true;
         const data = CASE_STUDIES[activeProj];
-        if (data && data.liveUrl) hydrateActiveIframe(data.liveUrl);
+        if (!isCompactMobile() && data && data.liveUrl) hydrateActiveIframe(data.liveUrl);
         hwIo.disconnect();
       }
     }, { rootMargin: "350px 0px" });
@@ -4993,13 +5057,15 @@ function initHardwareShowcase() {
   }
 
   selectProject(activeProj, false);
-  currentMode = window.innerWidth <= 640 ? "mobile" : "laptop";
+  currentMode = isCompactMobile() ? "mobile" : "laptop";
   stage.dataset.mode = currentMode;
   if (modeLaptopBtn) modeLaptopBtn.classList.toggle("active", currentMode === "laptop");
   if (modeMobileBtn) modeMobileBtn.classList.toggle("active", currentMode === "mobile");
-  scaleLaptopIframe();
-  scaleMobileIframe();
-  flipZoom.updateLidAngle();
+  if (!isCompactMobile()) {
+    scaleLaptopIframe();
+    scaleMobileIframe();
+    flipZoom.updateLidAngle();
+  }
 }
 
 /* 6B. Brand Covers Grid + Fullscreen Presentation Viewer (creativo-ia.html) */
@@ -6050,6 +6116,9 @@ function initNavScrollSpyAndDrawer() {
     document.addEventListener("keydown", (e) => {
       if (e.key === "Escape" && !drawer.hidden) closeDrawer();
     });
+    document.addEventListener("click", (e) => {
+      if (!drawer.hidden && !e.target.closest(".editorial-nav")) closeDrawer();
+    });
   }
 
   const secIds = ["portada", "galeria", "casos", "proceso", "contacto"];
@@ -6068,6 +6137,7 @@ function initNavScrollSpyAndDrawer() {
     const marker = window.scrollY + Math.min(260, window.innerHeight * 0.35);
     let current = sections[0].id;
     sections.forEach((sec) => {
+      if (sec.offsetParent === null) return;
       const top = sec.getBoundingClientRect().top + window.scrollY;
       if (marker >= top - 40) current = sec.id;
     });

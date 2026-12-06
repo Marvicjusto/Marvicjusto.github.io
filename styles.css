@@ -9829,6 +9829,48 @@ body.intro-complete .zine-skill-grid .app-tile,
   overflow: visible;
 }
 
+.web-cases-section {
+  padding: 42px 0 46px;
+}
+
+.web-section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.web-proj-tabs {
+  border: 1px solid var(--border-strong);
+  background: rgba(8, 9, 12, 0.94);
+}
+
+.web-proj-tabs .proj-tab:last-child {
+  border-right: none;
+}
+
+.m-web-showcase {
+  display: none;
+}
+
+.web-cases-section .hardware-stage {
+  min-height: 555px;
+  padding: 8px 0 12px;
+}
+
+.web-cases-section .device-laptop-wrap {
+  max-width: 615px;
+}
+
+.web-cases-section .hardware-stage[data-mode="mobile"] .iphone-chassis {
+  transform: translate3d(0, 0, 0) scale(0.88) rotateY(0deg);
+}
+
+.web-cases-section .hardware-caption {
+  margin-top: 8px;
+}
+
 .laptop-scroll-track {
   position: relative;
   height: auto;
@@ -10471,6 +10513,84 @@ body.intro-complete .zine-skill-grid .app-tile,
   transform-origin: top left;
   border: none;
   background: #0b0d12;
+}
+
+.web-cases-section .mac-iframe-scaler,
+.web-cases-section .iphone-iframe-scaler {
+  pointer-events: none;
+}
+
+.web-cases-section .hardware-stage.is-iframe-interactive .mac-iframe-scaler,
+.web-cases-section .hardware-stage.is-iframe-interactive .iphone-iframe-scaler,
+.web-cases-section .device-laptop-wrap.is-zoomed .mac-iframe-scaler {
+  pointer-events: auto;
+}
+
+.hw-scroll-shield {
+  position: absolute;
+  inset: 0;
+  z-index: 9;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 12px;
+  transition: opacity 0.22s var(--ease-out);
+}
+
+.hw-scroll-shield-phone {
+  z-index: 4;
+  padding: 10px;
+  justify-content: center;
+}
+
+.hw-shield-pill {
+  padding: 7px 11px;
+  border: 1px solid rgba(255, 255, 255, 0.24);
+  background: rgba(8, 9, 12, 0.86);
+  backdrop-filter: blur(8px);
+  color: #f3f1ec;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+.hw-scroll-shield:hover .hw-shield-pill {
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff;
+  transform: translateY(-1px);
+}
+
+.hardware-stage.is-iframe-interactive .hw-scroll-shield,
+.device-laptop-wrap.is-zoomed .hw-scroll-shield {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.hw-shield-exit {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  z-index: 15;
+  padding: 6px 10px;
+  border: 1px solid rgba(230, 57, 70, 0.65);
+  background: rgba(8, 9, 12, 0.92);
+  color: #ffffff;
+  font-family: var(--font-mono);
+  font-size: 9.5px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.hw-shield-exit:hover {
+  background: var(--accent);
 }
 
 /* Aluminum MacBook Base Deck (z-index: 6 -> ALWAYS hides screen hinge cleanly behind base bar!) */
@@ -12112,6 +12232,192 @@ footer {
 }
 
 /* ==========================================================================
+   MOBILE & COMPACT TABLET SHOWCASE (<= 768px · Clay Visual Dual-Screen Stage)
+   ========================================================================== */
+@media (max-width: 768px) {
+  .web-cases-section {
+    padding: 36px 0 38px;
+  }
+  .web-cases-section .web-section-head {
+    margin-bottom: 12px !important;
+    gap: 12px;
+    align-items: stretch;
+  }
+  .web-cases-section .web-proj-tabs {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .web-cases-section .proj-tab {
+    padding: 11px 6px;
+    justify-content: center;
+    gap: 5px;
+    font-size: 9.5px;
+    letter-spacing: 0.05em;
+  }
+  .web-cases-section .hardware-stage {
+    width: 100%;
+    margin-left: 0;
+    min-height: 0;
+    padding: 0;
+    display: block;
+    overflow: visible;
+  }
+  .web-cases-section .hardware-stage::before,
+  .web-cases-section .device-laptop-wrap,
+  .web-cases-section .device-phone-wrap,
+  .web-cases-section .device-toggle,
+  .web-cases-section .laptop-zoom-backdrop {
+    display: none !important;
+  }
+  .web-cases-section .m-web-showcase {
+    display: block;
+  }
+  .m-clay-stage {
+    position: relative;
+    padding: 18px 14px 26px;
+    border: 1px solid var(--border-strong);
+    background:
+      radial-gradient(circle at 22% 18%, rgba(230, 57, 70, 0.14), transparent 56%),
+      linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+      #0b0d12;
+    background-size: auto, 24px 24px, 24px 24px, auto;
+    overflow: hidden;
+  }
+  .m-clay-desk-frame {
+    width: 86%;
+    border: 1px solid rgba(255, 255, 255, 0.18);
+    background: #07080b;
+    box-shadow: 0 22px 48px rgba(0, 0, 0, 0.72);
+  }
+  .m-clay-bar {
+    height: 20px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 0 9px;
+    background: #14171f;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+  }
+  .m-clay-dots {
+    display: inline-flex;
+    gap: 4px;
+    flex-shrink: 0;
+  }
+  .m-clay-dots i {
+    width: 5px;
+    height: 5px;
+    border-radius: 50%;
+    display: block;
+  }
+  .m-clay-dots i:nth-child(1) { background: #ff5f56; }
+  .m-clay-dots i:nth-child(2) { background: #ffbd2e; }
+  .m-clay-dots i:nth-child(3) { background: #27c93f; }
+  .m-clay-url {
+    font-family: var(--font-mono);
+    font-size: 8.5px;
+    color: var(--text-muted);
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .m-clay-desk-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+    object-position: top center;
+  }
+  .m-clay-mob-frame {
+    position: absolute;
+    right: 14px;
+    bottom: 12px;
+    width: 28%;
+    max-width: 104px;
+    border-radius: 14px;
+    padding: 4px;
+    background: linear-gradient(155deg, #434957 0%, #161820 55%, #2d323e 100%);
+    border: 1px solid rgba(255, 255, 255, 0.28);
+    box-shadow: 0 20px 44px rgba(0, 0, 0, 0.86);
+    overflow: hidden;
+  }
+  .m-clay-mob-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 390 / 800;
+    border-radius: 10px;
+    object-fit: cover;
+    object-position: top center;
+    background: #07080b;
+  }
+  .web-cases-section .hardware-caption {
+    margin-top: 10px;
+  }
+  .web-cases-section .hw-bar-top {
+    flex-wrap: nowrap;
+  }
+  .web-cases-section .hw-brand-logo {
+    padding: 8px;
+    font-size: 8.8px;
+    letter-spacing: 0.03em;
+    gap: 5px;
+    min-width: 0;
+    white-space: nowrap;
+  }
+  .web-cases-section .hw-brand-logo svg,
+  .web-cases-section .hw-brand-logo .hw-brand-img {
+    width: 17px;
+    height: 17px;
+  }
+  .web-cases-section .hw-brand-sub {
+    display: none;
+  }
+  .web-cases-section .hw-pager-count {
+    padding: 0 7px;
+    font-size: 9px;
+    letter-spacing: 0.06em;
+  }
+  .web-cases-section .hw-pager-btn {
+    width: 30px;
+  }
+  .web-cases-section .hw-bar-main {
+    padding: 12px;
+    gap: 12px;
+  }
+  .web-cases-section .hardware-caption-info {
+    padding-left: 10px;
+    max-width: 100%;
+  }
+  .web-cases-section .hardware-caption-title {
+    font-size: 15.5px;
+    margin-bottom: 4px;
+  }
+  .web-cases-section .hardware-caption-desc {
+    font-size: 12px;
+    line-height: 1.44;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+  .web-cases-section .hardware-caption-actions {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1.35fr 1fr;
+    gap: 8px;
+  }
+  .web-cases-section .hardware-caption-actions .btn {
+    width: 100%;
+    min-height: 44px;
+    padding: 10px 8px;
+    font-size: 10px;
+    justify-content: center;
+    text-align: center;
+  }
+}
+
+/* ==========================================================================
    BESPOKE MOBILE-FIRST REDESIGN (<= 640px · 1 SECTION = 1 PHONE SCREEN 390x844)
    100% Isolated Inside @media (max-width: 640px) — Desktop PC Untouched!
    ========================================================================== */
@@ -12415,11 +12721,10 @@ footer {
   .curve-nav-mini { flex-shrink: 0; }
   #curveActiveTag { display: none; }
 
-  /* ---- SCREEN 3: CASOS EN VIVO MOBILE (Temporarily Hidden on <=640px; Desktop MacBook Untouched!) ---- */
+  /* ---- SCREEN 3: CASOS EN VIVO MOBILE (Clean Responsive Clay Visual Showcase <= 768px) ---- */
   .section { padding: 44px 0; }
   .section-head { margin-bottom: 14px !important; }
   .section-title { font-size: clamp(1.55rem, 7.2vw, 2.05rem); line-height: 1.1; }
-  .cases-section { display: none !important; }
   .pc-only-cta { display: none !important; }
   .m-only-cta { display: inline-flex; justify-content: center; }
 

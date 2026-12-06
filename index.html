@@ -34,7 +34,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Syne:wght@600;700;800&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="styles.css?v=60" />
+  <link rel="stylesheet" href="styles.css?v=64" />
 </head>
 <body class="is-ready">
   <a href="#main-content" class="skip-link">Saltar al contenido</a>
@@ -64,6 +64,7 @@
     <div id="mNavDrawer" class="nav-mobile-drawer" hidden>
       <a href="#portada" class="nav-m-link active">Perfil</a>
       <a href="#galeria" class="nav-m-link">UI Lab</a>
+      <a href="#casos" class="nav-m-link">Caso</a>
       <a href="#proceso" class="nav-m-link">Proceso</a>
       <a href="#contacto" class="nav-m-link">Contacto</a>
     </div>
@@ -127,7 +128,7 @@
             </div>
             <div class="zine-hero-ctas">
               <a href="#casos" class="btn-zine-solid pc-only-cta">Ver caso ↓</a>
-              <a href="#galeria" class="btn-zine-solid m-only-cta">Ver UI Lab ↓</a>
+              <a href="#casos" class="btn-zine-solid m-only-cta">Ver webs ↓</a>
               <a href="#contacto" class="btn-zine-outline">Contactar</a>
             </div>
 
@@ -1164,11 +1165,25 @@
     <!-- ================================================================
          APPLE-STYLE STICKY SCROLL-SCRUBBED 3D MACBOOK PRO <-> IPHONE 16 PRO
          ================================================================ -->
-    <section id="casos" class="section cases-section">
+    <section id="casos" class="section cases-section web-cases-section">
       <div class="container">
-        <div class="section-head reveal" style="margin-bottom: 18px;">
+        <div class="section-head web-section-head reveal" style="margin-bottom: 18px;">
           <div>
             <h2 class="section-title">Pruébalo <span class="serif-italic">en vivo</span>.</h2>
+          </div>
+          <div id="webProjTabs" class="proj-tabs web-proj-tabs" role="tablist" aria-label="Proyectos web en vivo">
+            <button type="button" class="proj-tab active" data-proj="corales" role="tab" aria-selected="true">
+              <span class="proj-tab-num">01</span>
+              <span>Corales</span>
+            </button>
+            <button type="button" class="proj-tab" data-proj="sig" role="tab" aria-selected="false">
+              <span class="proj-tab-num">02</span>
+              <span>SIG Group</span>
+            </button>
+            <button type="button" class="proj-tab" data-proj="hotel_luca" role="tab" aria-selected="false">
+              <span class="proj-tab-num">03</span>
+              <span>Hotel Luca</span>
+            </button>
           </div>
         </div>
 
@@ -1177,8 +1192,24 @@
             <!-- Smooth Zoom Cinema Backdrop -->
             <div id="laptopZoomBackdrop" class="laptop-zoom-backdrop" aria-hidden="true"></div>
 
-            <!-- Centered Peek-a-boo 3D Stage (Click Peeking Device to Swap Smoothly!) -->
+            <!-- Centered Peek-a-boo 3D Stage (Desktop) + Clay Layered Showcase (Mobile <= 768px) -->
             <div id="hardwareStage" class="hardware-stage" data-mode="laptop">
+              <!-- Mobile-First Clay Dual-Screen Visual Showcase (Shown ONLY <= 768px — Zero Iframe Scroll Trap!) -->
+              <div id="mWebShowcase" class="m-web-showcase">
+                <div class="m-clay-stage">
+                  <div class="m-clay-desk-frame">
+                    <div class="m-clay-bar">
+                      <span class="m-clay-dots"><i></i><i></i><i></i></span>
+                      <span id="mClayUrl" class="m-clay-url">corales-de-cucama.vercel.app</span>
+                    </div>
+                    <img id="mClayDeskImg" class="m-clay-desk-img" src="assets/case-corales-desk.jpg" alt="Vista escritorio — Corales de Cucama Residences" decoding="async" />
+                  </div>
+                  <div class="m-clay-mob-frame">
+                    <img id="mClayMobImg" class="m-clay-mob-img" src="assets/case-corales-mob.jpg" alt="Vista móvil — Corales de Cucama Residences" decoding="async" />
+                  </div>
+                </div>
+              </div>
+
               <!-- Device A: Dual-Sided 3D MacBook Pro Clamshell -->
               <div id="laptopWrap" class="device-laptop-wrap">
                 <div class="device-peek-cover" data-set-mode="laptop" title="Cambiar a vista Laptop (Horizontal)"></div>
@@ -1210,6 +1241,12 @@
                         <div id="macProgressBar" class="mac-progress-bar" aria-hidden="true"></div>
                         <div id="macViewport" class="mac-screen-viewport">
                           <iframe id="laptopFrame" class="mac-iframe-scaler" data-src="https://corales-de-cucama.vercel.app" title="Vista interactiva Horizontal en Laptop" loading="lazy"></iframe>
+                          <button type="button" class="hw-scroll-shield" data-hw-shield="true" aria-label="Activar exploración interactiva de la web">
+                            <span class="hw-shield-pill">Clic para explorar web ↗</span>
+                          </button>
+                          <button type="button" class="hw-shield-exit" data-hw-shield-exit="true" aria-label="Salir de la vista interactiva" hidden>
+                            <span>Salir de vista</span>
+                          </button>
                           <div id="macNavCurtain" class="mac-nav-curtain" aria-hidden="true">
                             <div class="mac-newtab-box">
                               <span id="macCurtainUrl" class="mac-curtain-url"></span>
@@ -1218,7 +1255,7 @@
                           </div>
                           <div id="macSleepOverlay" class="mac-sleep-overlay" aria-hidden="true">
                             <div id="macSleepClock" class="mac-sleep-clock">9:41</div>
-                            <div id="macSleepProject" class="mac-sleep-proj">Corales App UI</div>
+                            <div id="macSleepProject" class="mac-sleep-proj">Corales de Cucama</div>
                           </div>
                         </div>
                         <div id="macGhostCursor" class="mac-ghost-cursor" aria-hidden="true">
@@ -1246,14 +1283,14 @@
                       <div class="iphone-island"><span class="iphone-island-cam"></span></div>
                       <span>5G</span>
                     </div>
-                    <!-- Mobile-Only Frameless Browser Bar (Hidden on PC — Eliminates Double-Notch on Real Phones!) -->
-                    <div class="m-live-bar" aria-hidden="true">
-                      <div class="mac-dots"><span></span><span></span><span></span></div>
-                      <span id="mobileUrlPill" class="m-live-url">corales-de-cucama.vercel.app</span>
-                      <span class="m-live-dot"></span>
-                    </div>
                     <div class="iphone-viewport">
                       <iframe id="phoneFrame" class="iphone-iframe-scaler" data-src="https://corales-de-cucama.vercel.app" title="Vista interactiva Vertical en Móvil" loading="lazy"></iframe>
+                      <button type="button" class="hw-scroll-shield hw-scroll-shield-phone" data-hw-shield="true" aria-label="Activar exploración interactiva móvil">
+                        <span class="hw-shield-pill">Explorar ↗</span>
+                      </button>
+                      <button type="button" class="hw-shield-exit" data-hw-shield-exit="true" aria-label="Salir de la vista móvil" hidden>
+                        <span>Salir</span>
+                      </button>
                       <div id="phoneNavOverlay" class="phone-nav-overlay" aria-hidden="true">
                         <div id="phoneProgressBar" class="phone-progress-bar"></div>
                         <div class="phone-safari-card">
@@ -1265,7 +1302,7 @@
                       </div>
                       <div class="iphone-sleep-overlay" aria-hidden="true">
                         <div id="iphoneSleepClock" class="iphone-sleep-clock">9:41</div>
-                        <div id="iphoneSleepProject" class="iphone-sleep-proj">Corales App UI</div>
+                        <div id="iphoneSleepProject" class="iphone-sleep-proj">Corales de Cucama</div>
                         <span class="iphone-sleep-cta">Tocar para despertar ↗</span>
                       </div>
                     </div>
@@ -1307,16 +1344,16 @@
                 <div class="hardware-caption-info">
                   <h3 id="hwTitle" class="hardware-caption-title">Corales de Cucama Residences</h3>
                   <p id="hwDesc" class="hardware-caption-desc">
-                    Sistema visual limpio de 5 pantallas consistentes con jerarquía editorial clara, navegación inferior ergonómica y prototipo navegable real en producción.
+                    Experiencia web cálida de alta conversión con jerarquía tipográfica editorial, navegación fluida en escritorio y móvil y contacto directo para preventa.
                   </p>
                 </div>
                 <div class="hardware-caption-actions">
-                  <button type="button" id="hwModalBtn" class="btn btn-oli-primary">
-                    Ver ficha completa
-                  </button>
-                  <a id="hwLiveLink" href="https://corales-de-cucama.vercel.app" target="_blank" rel="noopener" class="btn btn-oli-secondary">
-                    Abrir en vivo ↗
+                  <a id="hwLiveLink" href="https://corales-de-cucama.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-oli-primary">
+                    Abrir web en vivo ↗
                   </a>
+                  <button type="button" id="hwModalBtn" class="btn btn-oli-secondary">
+                    Ver ficha
+                  </button>
                 </div>
               </div>
             </div>
@@ -1481,10 +1518,6 @@
           <h3 id="modalTitle" style="font-family: var(--font-display); font-size: 20px;">Proyecto</h3>
         </div>
         <div class="modal-top-actions">
-          <a id="modalTopLiveBtn" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-primary modal-top-cta">
-            <span>Ver en vivo</span>
-            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
-          </a>
           <button type="button" id="modalCloseBtn" class="icon-btn" aria-label="Cerrar">
             <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 6 6 18"/><path d="m6 6 12 12"/></svg>
           </button>
@@ -1517,6 +1550,6 @@
     </div>
   </div>
 
-  <script src="app.js?v=60"></script>
+  <script src="app.js?v=64"></script>
 </body>
 </html>
